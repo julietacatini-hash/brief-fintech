@@ -216,93 +216,6 @@
       "filtro": "tema_banca"
     },
     {
-      "nombre": "Open banking y APIs LATAM (Google News)",
-      "tipo": "google",
-      "idioma": "en",
-      "categoria": "auto",
-      "region": "global",
-      "q": "(\"open banking\" OR \"open finance\" OR \"banking API\" OR \"embedded finance\" OR \"ATM network\") (Latin America OR Brazil OR Pix OR Argentina)",
-      "filtro": "tema_banca"
-    },
-    {
-      "nombre": "Malware bancario (Google News)",
-      "tipo": "google",
-      "idioma": "en",
-      "categoria": "reg",
-      "q": "\"banking trojan\" OR \"banking malware\" OR \"mobile banking\" (vulnerability OR attack)",
-      "region": "global",
-      "filtro": "tema_banca"
-    },
-    {
-      "nombre": "Krebs on Security",
-      "tipo": "rss",
-      "categoria": "reg",
-      "url": "https://krebsonsecurity.com/feed/",
-      "filtro": [
-        "bank",
-        "fraud",
-        "card",
-        "payment",
-        "phish",
-        "scam",
-        "fintech",
-        "crypto"
-      ],
-      "region": "global"
-    },
-    {
-      "nombre": "BleepingComputer",
-      "tipo": "rss",
-      "categoria": "reg",
-      "url": "https://www.bleepingcomputer.com/feed/",
-      "filtro": [
-        "bank",
-        "banking",
-        "fintech",
-        "payment",
-        "android",
-        "ios",
-        "iphone",
-        "phishing",
-        "passkey"
-      ],
-      "region": "global"
-    },
-    {
-      "nombre": "Pagos agénticos (Google News)",
-      "tipo": "google",
-      "idioma": "en",
-      "categoria": "emp",
-      "q": "\"agentic payments\" OR \"agentic commerce\" OR \"AI agent\" (bank OR payments)",
-      "region": "global",
-      "filtro": "tema_banca"
-    },
-    {
-      "nombre": "FinTech Futures",
-      "tipo": "rss",
-      "categoria": "emp",
-      "url": "https://www.fintechfutures.com/feed/",
-      "filtro": [
-        " ai ",
-        "ai-",
-        "artificial intelligence",
-        "agent",
-        "genai",
-        "machine learning",
-        "llm"
-      ],
-      "region": "global"
-    },
-    {
-      "nombre": "Wallets y pagos mobile (Google News)",
-      "tipo": "google",
-      "idioma": "en",
-      "categoria": "emp",
-      "q": "(\"Apple Wallet\" OR \"Google Wallet\" OR \"Apple Pay\" OR \"Google Pay\") (new OR feature OR launch)",
-      "region": "global",
-      "filtro": "tema_banca"
-    },
-    {
       "nombre": "Apple Developer News",
       "tipo": "rss",
       "categoria": "ten",
@@ -358,15 +271,6 @@
       "region": "global"
     },
     {
-      "nombre": "UX fintech (Google News)",
-      "tipo": "google",
-      "idioma": "en",
-      "categoria": "ux",
-      "q": "(fintech OR \"banking app\") (UX OR \"user experience\" OR redesign)",
-      "region": "global",
-      "filtro": "tema_banca"
-    },
-    {
       "nombre": "Nielsen Norman Group",
       "tipo": "rss",
       "categoria": "ten",
@@ -393,42 +297,6 @@
         "feedback"
       ],
       "region": "global"
-    },
-    {
-      "nombre": "Bancos del mundo (Google News)",
-      "tipo": "google",
-      "idioma": "en",
-      "categoria": "auto",
-      "region": "global",
-      "q": "(JPMorgan OR \"Bank of America\" OR HSBC OR BBVA OR Santander OR Barclays OR ING OR Citi OR \"Wells Fargo\" OR \"Deutsche Bank\") (app OR digital OR launches OR AI OR customers OR fraud)",
-      "filtro": "tema_banca"
-    },
-    {
-      "nombre": "Fintech del mundo (Google News)",
-      "tipo": "google",
-      "idioma": "en",
-      "categoria": "auto",
-      "region": "global",
-      "q": "(Revolut OR Nubank OR Monzo OR Chime OR Klarna OR Wise OR N26 OR Starling OR \"Cash App\" OR SoFi OR Robinhood)",
-      "filtro": "tema_banca"
-    },
-    {
-      "nombre": "Proveedores de pagos del mundo (Google News)",
-      "tipo": "google",
-      "idioma": "en",
-      "categoria": "auto",
-      "region": "global",
-      "q": "(Visa OR Mastercard OR Stripe OR Adyen OR PayPal OR Plaid OR Fiserv OR FIS OR Temenos OR Thales) (payments OR launches OR announces OR bank OR fintech)",
-      "filtro": "tema_banca"
-    },
-    {
-      "nombre": "Customer experience en banca (Google News)",
-      "tipo": "google",
-      "idioma": "en",
-      "categoria": "ux",
-      "region": "global",
-      "q": "(\"customer experience\" OR \"user experience\" OR \"app ratings\" OR \"J.D. Power\" OR usability) (\"banking app\" OR \"mobile banking\" OR fintech)",
-      "filtro": "tema_banca"
     },
     {
       "nombre": "Sistemas de diseño (Google News)",
@@ -582,6 +450,60 @@
       "region": "global",
       "q": "site:linkedin.com (\"diseño UX\" OR \"diseño UI\" OR \"UX writing\" OR \"sistema de diseño\" OR \"diseño de producto\") (Argentina OR México OR Colombia OR Chile OR Latam OR banco OR fintech)",
       "filtro": "tema_diseno"
+    },
+    {
+      "nombre": "Pagos instantáneos en Latinoamérica",
+      "tipo": "google",
+      "idioma": "es",
+      "categoria": "reg",
+      "region": "latam",
+      "q": "(Pix OR SPEI OR CoDi OR \"Bre-B\" OR Yape OR Plin OR Nequi OR \"Transferencias 3.0\" OR interoperabilidad) (bancos OR pagos OR billeteras)",
+      "filtro": "tema_banca"
+    },
+    {
+      "nombre": "Regulación financiera en Latinoamérica",
+      "tipo": "google",
+      "idioma": "es",
+      "categoria": "reg",
+      "region": "latam",
+      "q": "(\"Banco Central\" OR \"Banco Central do Brasil\" OR Banxico OR \"Superintendencia Financiera\" OR CMF OR SBS) (pagos OR fintech OR billeteras OR \"open finance\" OR ciberseguridad)",
+      "filtro": "tema_banca"
+    },
+    {
+      "nombre": "Fraude y ciberseguridad bancaria en Latinoamérica",
+      "tipo": "google",
+      "idioma": "es",
+      "categoria": "reg",
+      "region": "latam",
+      "q": "(fraude OR phishing OR ciberataque OR malware OR estafa) (banca OR bancos OR \"app bancaria\" OR billetera) (Brasil OR México OR Colombia OR Chile OR Perú OR Uruguay OR Latinoamérica)",
+      "filtro": "tema_banca"
+    },
+    {
+      "nombre": "Cajeros y redes de pago en Latinoamérica",
+      "tipo": "google",
+      "idioma": "es",
+      "categoria": "reg",
+      "region": "latam",
+      "q": "(\"cajeros automáticos\" OR \"red de cajeros\" OR ATM OR \"redes de pago\" OR Prosa OR Transbank OR Redeban OR Credibanco OR Banred) (Latinoamérica OR México OR Chile OR Colombia OR Uruguay OR Perú)",
+      "filtro": "tema_banca"
+    },
+    {
+      "nombre": "Experiencia en banca digital en Latinoamérica",
+      "tipo": "google",
+      "idioma": "es",
+      "categoria": "ux",
+      "region": "latam",
+      "q": "(\"experiencia de usuario\" OR \"experiencia del cliente\" OR \"banca digital\" OR \"app bancaria\" OR rediseño OR accesibilidad) (Latinoamérica OR México OR Colombia OR Chile OR Brasil OR Perú)",
+      "filtro": "tema_banca"
+    },
+    {
+      "nombre": "Open finance en Latinoamérica",
+      "tipo": "google",
+      "idioma": "es",
+      "categoria": "reg",
+      "region": "latam",
+      "q": "(\"open finance\" OR \"open banking\" OR \"finanzas abiertas\" OR \"banca abierta\") (Latinoamérica OR Brasil OR México OR Colombia OR Chile)",
+      "filtro": "tema_banca"
     }
   ],
   "excluir": [

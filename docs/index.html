@@ -309,7 +309,7 @@ const GLOBE = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" strok
 const TICK = '<svg class="tick" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>';
 const REGIONS = {
   ar:{name:"Argentina", desc:"Medios, organismos y empresas argentinas", icon:PIN},
-  world:{name:"Todo el mundo", desc:"Suma fuentes internacionales", icon:GLOBE}
+  world:{name:"Latinoamérica", desc:"Suma el resto de la región (Bancos y fintech sigue siendo solo Argentina)", icon:GLOBE}
 };
 const ICON = {
   oficial:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M2 10l10-7 10 7z"/></svg>',
@@ -486,9 +486,9 @@ function renderFeed(list, nuevas){
     const canWorld = prefs.region==="ar" && NEWS.some(n=>n.region!=="ar" && matchesQ(n) && inCats(n));
     feed.innerHTML = `<div class="empty">
       <h3>No hay novedades con estos filtros</h3>
-      <p>${canWorld ? "En fuentes de todo el mundo sí hay resultados." : "Probá sacar algún filtro o cambiar la búsqueda."}</p>
+      <p>${canWorld ? "En fuentes de Latinoamérica sí hay resultados." : "Probá sacar algún filtro o cambiar la búsqueda."}</p>
       <div class="actions">
-        ${canWorld?'<button class="btn-lime" type="button" data-act="world">Ver todo el mundo</button>':""}
+        ${canWorld?'<button class="btn-lime" type="button" data-act="world">Ver Latinoamérica</button>':""}
         ${!isDefault()?'<button class="btn-ghost" type="button" data-act="clear">Limpiar filtros</button>':""}
       </div></div>`;
     return;
@@ -514,7 +514,7 @@ function renderFeed(list, nuevas){
 function renderStatus(list, nuevas){
   const parts=[];
   if(UPDATED) parts.push("Actualizado "+rel(UPDATED));
-  if(NEWS.length) parts.push(`${list.length} ${list.length===1?"noticia":"noticias"} de los últimos 7 días${prefs.region==="ar"?(list.some(n=>n.region!=="ar")?" (Argentina y el mundo, por haber pocas locales)":" en Argentina"):""}`);
+  if(NEWS.length) parts.push(`${list.length} ${list.length===1?"noticia":"noticias"} de los últimos 7 días${prefs.region==="ar"?(list.some(n=>n.region!=="ar")?" (Argentina y Latinoamérica, por haber pocas locales)":" en Argentina"):""}`);
   $("status").textContent = parts.join(" · ");
 }
 
@@ -572,7 +572,7 @@ function loadData(data){
   NEWS = (Array.isArray(data.noticias)?data.noticias:[]).filter(n=>CATS[n.categoria] && n.titulo).map(n=>{
     const links = (Array.isArray(n.enlaces)&&n.enlaces.length ? n.enlaces : [{nombre:n.fuente,url:n.url,tipo:"nota"}]).filter(l=>l && l.url);
     const o = { id:String(n.id), cat:n.categoria, d:toDate(n.fecha), title:String(n.titulo), body:String(n.resumen||""),
-      source:String(n.fuente||""), region:n.region==="ar"?"ar":"global", links,
+      source:String(n.fuente||""), region:n.region==="ar"?"ar":"latam", links,
       en:n.idioma_original==="en", orig:String(n.titulo_original||"") };
     o.hay = norm(`${o.title} ${o.body} ${o.source} ${links.map(l=>l.nombre).join(" ")}`);
     return o;

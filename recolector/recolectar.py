@@ -187,6 +187,10 @@ def leer_fuente(f, desde):
         categoria = f["categoria"]
         if categoria == "auto":
             categoria = categorizar(f"{titulo} {resumen}")
+        region = "ar" if (f.get("region") == "ar" or dominio(link).endswith(".ar")) else f.get("region", "latam")
+        # Bancos y fintech: solo Argentina.
+        if categoria == "emp" and region != "ar":
+            continue
         items.append({
             "id": hashlib.sha1(link.encode()).hexdigest()[:12],
             "categoria": categoria,
@@ -196,7 +200,7 @@ def leer_fuente(f, desde):
             "fuente": fuente,
             "url": link,
             "enlaces": enlaces,
-            "region": "ar" if (f.get("region") == "ar" or dominio(link).endswith(".ar")) else "global",
+            "region": region,
         })
     return items
 

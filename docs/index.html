@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es" data-theme="dark">
+<html lang="es" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -205,13 +205,14 @@ h1{margin:0;font-weight:600;font-size:clamp(2.2rem,4.6vw,3.9rem);line-height:1.0
 .why{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px;font-size:.78rem;color:var(--dark-muted)}
 .why span:not(:last-child){border:1px solid var(--glass-line);border-radius:999px;padding:1px 8px}
 .why .hot{background:#FF8A75;border-color:#FF8A75!important;color:#3A0E05;font-weight:600}
-.feed{background:var(--dark)!important;color:var(--dark-ink)}
-.feed .item{background:var(--glass);border:1px solid var(--glass-line);border-radius:20px;padding:16px 18px;margin-bottom:10px}
-.feed .item p,.feed .meta{color:var(--dark-muted)}
+.feed{background:var(--card)}
+.feed .item{background:var(--dark);color:var(--dark-ink);border:1px solid var(--dark);border-radius:20px;padding:16px 18px;margin-bottom:10px}
+.feed .item p,.feed .item .meta{color:var(--dark-muted)}
 .feed .item .cat{color:var(--cd,var(--c))}
 .feed .srcs a{background:transparent;border-color:var(--glass-line);color:var(--dark-ink)}
-.feed .older-btn{background:var(--glass);border-color:var(--glass-line);color:var(--dark-ink)}
-.feed .day-h{border-color:var(--glass-line)}
+
+.feed .item h3{color:var(--dark-ink)}
+.feed .item .lang{color:var(--dark-muted)}
 .fab{display:none!important}
 .shell{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 110px)!important}
 body.v-ten .top,body.v-ten #feed{display:none}

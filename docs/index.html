@@ -438,7 +438,7 @@ function metaHTML(n, isNew){
   return `<div class="meta">${isNew?'<span class="badge">Nueva</span>':""}<span class="cat">${CATS[n.cat].name}</span>${n.region==="ar"&&prefs.region==="world"?'<span class="ar" title="Argentina">AR</span>':""}<span>${esc(n.links[0]?.nombre||n.source)}</span><span>${rel(n.d)}</span>${langHTML(n)}</div>`;
 }
 function itemHTML(n, isNew){
-  return `<li class="item" style="--c:${CATS[n.cat].c}">${metaHTML(n,isNew)}<h3>${esc(n.title)}</h3>${n.body?`<p>${esc(n.body)}</p>`:""}${linksHTML(n)}</li>`;
+  return `<li class="item" style="--c:${CATS[n.cat].c};--cd:${CATS[n.cat].cd}">${metaHTML(n,isNew)}<h3>${esc(n.title)}</h3>${n.body?`<p>${esc(n.body)}</p>`:""}${linksHTML(n)}</li>`;
 }
 function glassHTML(n){
   return `<li class="glass" style="--cd:${CATS[n.cat].cd}"><div class="meta"><span class="cat">${CATS[n.cat].name}</span>${n.region==="ar"&&prefs.region==="world"?'<span class="ar">AR</span>':""}<span>${esc(n.links[0]?.nombre||n.source)}</span><span>${rel(n.d)}</span>${langHTML(n)}</div><h3>${esc(n.title)}</h3>${n.body?`<p>${esc(n.body)}</p>`:""}${linksHTML(n)}</li>`;

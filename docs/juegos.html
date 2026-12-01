@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Juegos · Brief fintech</title>
+<meta name="theme-color" content="#2A2B42">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#2A2B42;--frame:#E9EAEE;--card:#fff;--ink:#23243A;--muted:#5F6278;--line:#DCDFE7;--field:#F1F2F5;
+--dark:#23243A;--dark-ink:#F1F2F7;--dark-muted:#A9ACC2;--glass:rgba(255,255,255,.07);--glass-line:rgba(255,255,255,.14);
+--lime:#C8E97E;--lime-ink:#1E2610;--hot:#FF8A75;--hot-ink:#3A0E05;--font:"Outfit",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);font-family:var(--font);color:var(--ink);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.appbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--night) 90%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:calc(env(safe-area-inset-top,0px) + 10px) 16px 10px}
+.appbar-in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:12px;color:var(--dark-ink)}
+.back{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:12px;background:var(--lime);color:var(--lime-ink);text-decoration:none;font-weight:600;font-size:.9rem}
+.appbar h1{margin:0;font-size:1.1rem;font-weight:600;flex:1}
+.shell{padding:16px 16px calc(env(safe-area-inset-bottom,0px) + 110px)}
+.frame{max-width:1180px;margin:0 auto;background:var(--frame);border-radius:30px;padding:10px;display:flex;flex-direction:column;gap:10px}
+.card{background:var(--card);border-radius:24px;padding:clamp(20px,3.4vw,40px)}
+.dark{background:var(--dark);color:var(--dark-ink);border-radius:24px;padding:clamp(20px,3.4vw,40px)}
+.kicker{margin:0 0 6px;font-size:.8rem;font-weight:500;letter-spacing:.28em;color:var(--muted)}
+.dark .kicker{color:var(--dark-muted)}
+h2{margin:0 0 8px;font-size:clamp(1.6rem,3.4vw,2.4rem);font-weight:600;letter-spacing:-.025em;line-height:1.05}
+h3{margin:0 0 6px;font-size:1.1rem;font-weight:600}
+p{margin:0 0 10px;line-height:1.5}
+.muted{color:var(--muted)}.dark .muted{color:var(--dark-muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:14px;border:0;background:var(--lime);color:var(--lime-ink);font:inherit;font-weight:600;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;border:1.5px solid var(--glass-line);color:var(--dark-ink)}
+.card .btn.ghost{border-color:var(--line);color:var(--ink)}
+.btn.hot{background:var(--hot);color:var(--hot-ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
+.tile{background:var(--glass);border:1px solid var(--glass-line);border-radius:18px;padding:14px 16px}
+.card .tile{background:var(--field);border-color:var(--line)}
+.tile h4{margin:0 0 8px;font-size:1rem;font-weight:600;display:flex;justify-content:space-between;gap:8px}
+.tile h4 .n{color:var(--muted);font-weight:500}
+.tile ul{margin:0;padding:0 0 0 18px;display:flex;flex-direction:column;gap:6px;font-size:.92rem}
+.tile a{text-decoration:none}.tile a:hover{text-decoration:underline}
+.pill{display:inline-flex;align-items:center;height:24px;padding:0 10px;border-radius:999px;font-size:.78rem;font-weight:600;background:var(--glass);border:1px solid var(--glass-line)}
+.pill.lime{background:var(--lime);color:var(--lime-ink);border-color:var(--lime)}
+.pill.hot{background:var(--hot);color:var(--hot-ink);border-color:var(--hot)}
+textarea{width:100%;min-height:110px;border-radius:14px;border:1.5px solid var(--line);background:var(--field);padding:12px 14px;font:inherit;color:var(--ink);resize:vertical}
+/* Real o Fake */
+.stage{min-height:380px;display:flex;flex-direction:column;justify-content:center;gap:18px;text-align:center;align-items:center}
+.headline{font-size:clamp(1.5rem,4vw,2.6rem);font-weight:600;letter-spacing:-.02em;line-height:1.15;max-width:24ch;margin:0}
+.count{font-size:clamp(4rem,10vw,7rem);font-weight:600;color:var(--lime);line-height:1;font-variant-numeric:tabular-nums}
+.verdict{font-size:clamp(2.4rem,7vw,4.4rem);font-weight:700;letter-spacing:-.03em;margin:0}
+.verdict.real{color:var(--lime)}.verdict.fake{color:var(--hot)}
+.score{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.big2{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.big2 .btn{min-height:64px;min-width:170px;font-size:1.2rem}
+/* Crisis */
+.alarm{border:2px solid var(--hot);border-radius:20px;padding:18px 20px;background:rgba(255,138,117,.08)}
+.alarm .kicker{color:var(--hot)}
+.timer{font-size:clamp(3.6rem,10vw,6.4rem);font-weight:600;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.timer.low{color:var(--hot)}
+.checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.checks label{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:14px;background:var(--glass);border:1px solid var(--glass-line);cursor:pointer;line-height:1.35}
+.checks input{width:20px;height:20px;accent-color:var(--lime);flex:0 0 auto;margin-top:1px}
+.twist{margin-top:12px;padding:14px 16px;border-radius:16px;background:var(--hot);color:var(--hot-ink);font-weight:600}
+.rubric{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.rubric .tile p{margin:0;font-size:.88rem}
+/* Barra */
+.tabbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:60;display:flex;gap:4px;padding:6px;border-radius:999px;background:#1B1C30;box-shadow:0 14px 34px rgba(0,0,0,.35);max-width:calc(100vw - 20px);overflow-x:auto}
+.tab{min-height:44px;padding:0 16px;border-radius:999px;border:0;background:transparent;color:#F1F2F7;font:inherit;font-weight:500;white-space:nowrap;cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--lime);color:var(--lime-ink)}
+[hidden]{display:none!important}
+@media (max-width:600px){.frame{border-radius:22px;padding:8px}.card,.dark{border-radius:18px}}
+</style>
+</head>
+<body>
+<header class="appbar"><div class="appbar-in">
+  <a class="back" href="./">← Noticias</a>
+  <h1>Juegos del equipo</h1>
+</div></header>
+
+<div class="shell"><div class="frame">
+
+<!-- RELEVAMIENTO -->
+<section id="v-rel">
+  <div class="card">
+    <p class="kicker">/ RELEVAMIENTO DE MERCADO</p>
+    <h2>Qué lanzó la competencia esta semana</h2>
+    <p class="muted" id="rel-sub">Novedades de los últimos 7 días, agrupadas por empresa. Es la materia prima de Real o Fake.</p>
+  </div>
+  <div class="dark" style="margin-top:10px"><div class="grid" id="rel-grid"></div></div>
+</section>
+
+<!-- REAL O FAKE -->
+<section id="v-rof" hidden>
+  <div class="dark">
+    <div class="stage" id="rof-stage"></div>
+  </div>
+  <div class="card" style="margin-top:10px">
+    <h3>Los fakes del equipo</h3>
+    <p class="muted">Escribí titulares inventados pero creíbles, uno por línea. Se mezclan con novedades reales del relevamiento. Se guardan en este dispositivo: el juego se proyecta en una pantalla y el equipo vota levantando la mano.</p>
+    <textarea id="rof-fakes" placeholder="MODO habilita extracción en cajeros Banelco con reconocimiento facial"></textarea>
+    <div class="row" style="margin-top:10px">
+      <button class="btn" type="button" id="rof-start">Empezar partida (10 rondas)</button>
+      <button class="btn ghost" type="button" id="rof-gen">Sumar fakes automáticos</button>
+    </div>
+  </div>
+</section>
+
+<!-- SIMULACRO -->
+<section id="v-sim" hidden>
+  <div class="dark" id="sim-box"></div>
+  <div class="dark" style="margin-top:10px">
+    <p class="kicker">/ CASOS REALES PARA COMPARAR</p>
+    <h3>Así se habló de las últimas caídas</h3>
+    <p class="muted">Después del simulacro, comparen su comunicación con lo que salió en los medios.</p>
+    <div class="grid" id="sim-refs"></div>
+  </div>
+  <div class="card" style="margin-top:10px">
+    <h3>Cómo se puntúa (1 a 5 cada uno)</h3>
+    <div class="rubric">
+      <div class="tile"><h4>Claridad</h4><p>¿Se entiende qué pasa y a quién afecta en 5 segundos?</p></div>
+      <div class="tile"><h4>Qué hacer ahora</h4><p>¿Le da al usuario una alternativa: cajero, otra app, esperar?</p></div>
+      <div class="tile"><h4>Tono</h4><p>¿Es empático y sin tecnicismos? ¿Asume la responsabilidad?</p></div>
+      <div class="tile"><h4>Tiempos</h4><p>¿Dice cuándo vuelve o cuándo se va a actualizar la info?</p></div>
+      <div class="tile"><h4>Consistencia</h4><p>¿App, redes y bancos dicen lo mismo?</p></div>
+      <div class="tile"><h4>Cierre</h4><p>¿Hay mensaje de servicio restablecido y disculpa?</p></div>
+    </div>
+  </div>
+</section>
+
+</div></div>
+
+<nav class="tabbar" id="tabs" aria-label="Juegos">
+  <button class="tab" type="button" data-v="rel" aria-pressed="true">Relevamiento</button>
+  <button class="tab" type="button" data-v="rof" aria-pressed="false">Real o Fake</button>
+  <button class="tab" type="button" data-v="sim" aria-pressed="false">Simulacro de crisis</button>
+</nav>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+
+/* ---------- Navegación ---------- */
+function show(v){
+  for(const s of ["rel","rof","sim"]) $("v-"+s).hidden = s!==v;
+  document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.v===v)));
+  history.replaceState(null,"","#"+v); window.scrollTo({top:0});
+}
+$("tabs").addEventListener("click",e=>{const b=e.target.closest("[data-v]"); if(b) show(b.dataset.v);});
+
+/* ---------- Datos ---------- */
+const EMPRESAS=[
+ ["Red Link",["red link","link celular","home banking link"]],
+ ["MODO",["modo "," modo"]],
+ ["Mercado Pago",["mercado pago"]],
+ ["Ualá",["uala"]],
+ ["Naranja X",["naranja x"]],
+ ["Cuenta DNI / Banco Provincia",["cuenta dni","banco provincia"]],
+ ["Banelco / Prisma / Newpay",["banelco","prisma","newpay","payway"]],
+ ["Coelsa / Interbanking",["coelsa","interbanking"]],
+ ["Personal Pay / Claro Pay",["personal pay","claro pay"]],
+ ["Bancos",["banco nacion","bna","galicia","santander","bbva","macro","banco ciudad","icbc","supervielle","brubank","bancor","credicoop"]],
+ ["BCRA",["bcra","banco central"]]
+];
+const NOVEDAD=["lanz","nueva","nuevo","present","habilit","suma","permite","incorpor","ahora","anunci","estren","llega","activ","agrega","amplia","integr"];
+let NEWS=[], REAL=[];
+async function load(){
+  try{
+    const r=await fetch("data/noticias.json",{cache:"no-store"}); const d=await r.json();
+    NEWS=(d.noticias||[]).filter(n=>n.categoria!=="ten").map(n=>({t:n.titulo,u:(n.enlaces&&n.enlaces[0]?.url)||n.url,f:(n.enlaces&&n.enlaces[0]?.nombre)||n.fuente,d:new Date(n.fecha),h:" "+norm(n.titulo+" "+(n.resumen||""))+" ",ar:n.region==="ar"}));
+  }catch{ NEWS=[]; }
+  renderRel(); renderRofIdle(); renderSim(); renderRefs();
+}
+
+/* ---------- Relevamiento ---------- */
+function renderRel(){
+  const grupos=EMPRESAS.map(([name,ws])=>[name,NEWS.filter(n=>n.ar && ws.some(w=>n.h.includes(norm(w))))]).filter(g=>g[1].length);
+  REAL=[...new Set(grupos.flatMap(g=>g[1]).filter(n=>NOVEDAD.some(w=>n.h.includes(w)) && n.t.length>30 && n.t.length<140))];
+  $("rel-sub").textContent=`${grupos.reduce((a,g)=>a+g[1].length,0)} notas de los últimos 7 días, agrupadas por empresa. ${REAL.length} son novedades de producto y alimentan Real o Fake.`;
+  $("rel-grid").innerHTML = grupos.length ? grupos.map(([name,l])=>`<div class="tile"><h4>${esc(name)}<span class="n">${l.length}</span></h4><ul>${l.slice(0,6).map(n=>`<li><a href="${esc(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a> <span class="muted" style="font-size:.8rem">· ${esc(n.f)}</span></li>`).join("")}</ul></div>`).join("") : '<p class="muted">Todavía no hay novedades cargadas. Volvé a intentar en un rato.</p>';
+}
+
+/* ---------- Real o Fake ---------- */
+const QUIEN=["MODO","Mercado Pago","Ualá","Naranja X","Cuenta DNI","Personal Pay","Banco Nación","Galicia","Banelco","Brubank"];
+const QUE=["habilita extracción en cajeros con reconocimiento facial","lanza pagos con QR desde el reloj sin el celular","permite transferir dólares a CVU de otras billeteras","suma un asistente con IA que paga servicios por chat","elimina el token y pasa a validar todo con passkeys","lanza una tarjeta de débito sin números impresos para menores","deja dividir un pago con QR entre varios amigos","habilita préstamos preaprobados desde el cajero automático","rediseña su app con navegación por gestos y modo plegable","lanza un modo 'abuelos' con letra grande y menos opciones","permite pagar el colectivo con la cara en Córdoba","agrega alertas en tiempo real de intentos de fraude por WhatsApp"];
+const fakesSaved=store.get("rof-fakes","");
+$("rof-fakes").value=fakesSaved;
+$("rof-fakes").addEventListener("input",e=>store.set("rof-fakes",e.target.value));
+$("rof-gen").addEventListener("click",()=>{
+  const ex=$("rof-fakes").value.trim(); const nuevos=shuffle(QUE).slice(0,4).map(q=>`${pick(QUIEN)} ${q}`);
+  $("rof-fakes").value=(ex?ex+"\n":"")+nuevos.join("\n"); store.set("rof-fakes",$("rof-fakes").value);
+});
+let game=null, tick=null;
+function renderRofIdle(){
+  $("rof-stage").innerHTML=`<p class="kicker">/ REAL O FAKE</p><p class="headline">¿Lo lanzó de verdad la competencia o lo inventó alguien del equipo?</p>
+  <p class="muted" style="max-width:52ch">Proyectá esta pantalla. En cada ronda aparece un titular, hay 10 segundos para votar levantando la mano y después se revela la respuesta. Con fakes buenos, gana quien conoce de verdad el mercado.</p>
+  <p class="muted">${REAL.length} novedades reales disponibles.</p>`;
+}
+$("rof-start").addEventListener("click",()=>{
+  const fakes=$("rof-fakes").value.split("\n").map(s=>s.trim()).filter(Boolean).map(t=>({t,real:false}));
+  if(fakes.length<3){ const nuevos=shuffle(QUE).slice(0,5).map(q=>({t:`${pick(QUIEN)} ${q}`,real:false})); fakes.push(...nuevos); }
+  const reales=shuffle(REAL).slice(0,6).map(n=>({t:n.t,real:true,u:n.u,f:n.f}));
+  if(!reales.length){ $("rof-stage").innerHTML='<p class="headline">No hay novedades reales cargadas todavía.</p>'; return; }
+  game={rondas:shuffle([...reales,...shuffle(fakes).slice(0,Math.max(4,10-reales.length))]).slice(0,10),i:0,ok:0};
+  $("v-rof").scrollIntoView({block:"start"}); ronda();
+});
+function ronda(){
+  clearInterval(tick);
+  const r=game.rondas[game.i]; let s=10;
+  const draw=()=>{$("rof-stage").innerHTML=`<p class="kicker">/ RONDA ${game.i+1} DE ${game.rondas.length}</p><p class="headline">${esc(r.t)}</p><div class="count">${s}</div><div class="big2"><span class="pill lime">Real: mano arriba</span><span class="pill hot">Fake: mano abajo</span></div><button class="btn ghost" type="button" data-rof="reveal">Revelar ya</button>`;};
+  draw();
+  tick=setInterval(()=>{ s--; if(s<=0){ clearInterval(tick); reveal(); } else draw(); },1000);
+}
+function reveal(){
+  clearInterval(tick);
+  const r=game.rondas[game.i], last=game.i>=game.rondas.length-1;
+  $("rof-stage").innerHTML=`<p class="kicker">/ RONDA ${game.i+1} DE ${game.rondas.length}</p><p class="headline">${esc(r.t)}</p>
+    <p class="verdict ${r.real?"real":"fake"}">${r.real?"REAL":"FAKE"}</p>
+    ${r.real?`<p class="muted">Salió en ${esc(r.f)} · <a href="${esc(r.u)}" target="_blank" rel="noopener">ver la nota</a></p>`:`<p class="muted">Lo inventó alguien del equipo. ¿Quién fue? ¿Y lo haríamos?</p>`}
+    <button class="btn" type="button" data-rof="${last?"end":"next"}">${last?"Terminar":"Siguiente"}</button>`;
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-rof]"); if(!b) return;
+  const a=b.dataset.rof;
+  if(a==="reveal") reveal();
+  else if(a==="next"){ game.i++; ronda(); }
+  else if(a==="end"){ $("rof-stage").innerHTML=`<p class="kicker">/ FIN DE LA PARTIDA</p><p class="headline">¿Qué fake les gustaría que fuera real?</p><p class="muted" style="max-width:48ch">Elijan uno entre todos y bájenlo a una idea para Link Celular, Home Banking o cajeros. Esa es la tarea de la semana.</p><button class="btn" type="button" id="rof-again">Otra partida</button>`; }
+});
+document.addEventListener("click",e=>{ if(e.target.id==="rof-again") $("rof-start").click(); });
+
+/* ---------- Simulacro de crisis ---------- */
+const SERV=["Home Banking","Link Celular","la red de cajeros Link","las transferencias inmediatas","el pago con QR","Link Pagos (pago de servicios)"];
+const MOMENTO=["un viernes a las 18 h, primer día hábil de cobro de sueldos","un lunes a las 9 h, con vencimiento de tarjetas","un domingo a la noche, antes de un feriado largo","el último día hábil del mes, a las 15 h","en pleno Hot Sale, a las 21 h"];
+const ALCANCE=["12 bancos provinciales","Banco Nación y Banco Provincia","todos los bancos de la red","los bancos de la Patagonia","3 bancos grandes y 2 billeteras"];
+const CAUSA=["Todavía no se sabe la causa.","Es una falla de un proveedor de infraestructura.","Se sospecha de un ciberataque, sin confirmar.","Salió mal una actualización programada.","Hay un corte de energía en un centro de datos."];
+const TWIST=["Un periodista de TN pide declaraciones en 5 minutos.","En X ya es tendencia #SeCayóRedLink, con capturas de usuarios sin poder cobrar.","Un banco cliente ya publicó que la culpa es de Red Link.","Aparecen mensajes de phishing que se hacen pasar por Red Link ofreciendo 'resolver' la falla.","El servicio vuelve, pero se cae de nuevo a los 10 minutos.","Jubilados se acercan a cajeros que no dan plata."];
+const ENTREGAS=["Mensaje dentro de la app o del Home Banking (pantalla de error)","Push o notificación a usuarios","Post para redes sociales","Mensaje para los bancos clientes","Página de estado del servicio","Mensaje en la pantalla de los cajeros","Respuesta para el periodista","Mensaje de servicio restablecido, con disculpa"];
+let sim=null, simTick=null;
+function nuevoSim(first){ sim={s:first?"Home Banking":pick(SERV),m:pick(MOMENTO),a:pick(ALCANCE),c:pick(CAUSA),tw:pick(TWIST),seg:20*60,running:false,twist:false}; }
+const mmss=s=>`${String(Math.floor(s/60)).padStart(2,"0")}:${String(s%60).padStart(2,"0")}`;
+function renderSim(){
+  if(!sim) nuevoSim(true);
+  const done=store.get("sim-checks",[]);
+  $("sim-box").innerHTML=`<div class="alarm"><p class="kicker">/ ALERTA · SIMULACRO</p>
+    <h2>Se cayó ${esc(sim.s)}</h2>
+    <p>Afecta a <b>${esc(sim.a)}</b>, ${esc(sim.m)}. ${esc(sim.c)}</p>
+    ${sim.twist?`<div class="twist">Giro: ${esc(sim.tw)}</div>`:""}</div>
+    <div class="row" style="justify-content:space-between;margin:18px 0">
+      <div class="timer ${sim.seg<=300?"low":""}" id="sim-timer">${mmss(sim.seg)}</div>
+      <div class="row">
+        <button class="btn" type="button" data-sim="toggle">${sim.running?"Pausar":"Arrancar 20 minutos"}</button>
+        <button class="btn ghost" type="button" data-sim="new">Otra crisis</button>
+      </div>
+    </div>
+    <h3>Lo que tienen que entregar</h3>
+    <p class="muted">Divídanse en equipos. A los 10 minutos llega un giro inesperado.</p>
+    <ul class="checks">${ENTREGAS.map((t,i)=>`<li><label><input type="checkbox" data-chk="${i}" ${done.includes(i)?"checked":""}>${esc(t)}</label></li>`).join("")}</ul>`;
+}
+function tickSim(){
+  sim.seg--; if(sim.seg===10*60 && !sim.twist){ sim.twist=true; renderSim(); return; }
+  if(sim.seg<=0){ clearInterval(simTick); sim.running=false; sim.seg=0; renderSim(); $("sim-timer").textContent="¡Tiempo!"; return; }
+  const t=$("sim-timer"); t.textContent=mmss(sim.seg); t.classList.toggle("low",sim.seg<=300);
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-sim]"); if(!b) return;
+  if(b.dataset.sim==="toggle"){ sim.running=!sim.running; clearInterval(simTick); if(sim.running) simTick=setInterval(tickSim,1000); renderSim(); }
+  else { clearInterval(simTick); nuevoSim(); store.set("sim-checks",[]); renderSim(); }
+});
+document.addEventListener("change",e=>{
+  const c=e.target.closest("[data-chk]"); if(!c) return;
+  const i=+c.dataset.chk, d=new Set(store.get("sim-checks",[])); c.checked?d.add(i):d.delete(i); store.set("sim-checks",[...d]);
+});
+function renderRefs(){
+  const ws=["falla","caida","cayo","no funciona","restablec","interrup","problemas"];
+  const l=NEWS.filter(n=>ws.some(w=>n.h.includes(w)) && /red link|home ?banking|cajero|banelco|app|billetera/.test(n.h));
+  $("sim-refs").innerHTML = l.length ? l.slice(0,9).map(n=>`<div class="tile"><h4 style="display:block">${esc(n.t)}</h4><p class="muted" style="margin:0;font-size:.85rem">${esc(n.f)} · <a href="${esc(n.u)}" target="_blank" rel="noopener">ver la nota</a></p></div>`).join("") : '<p class="muted">Esta semana no hubo caídas en los medios.</p>';
+}
+
+show(["rel","rof","sim"].includes(location.hash.slice(1))?location.hash.slice(1):"rel");
+load();
+}
+</script>
+</body>
+</html>

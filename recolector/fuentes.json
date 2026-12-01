@@ -131,7 +131,7 @@
       "idioma": "es",
       "categoria": "auto",
       "region": "ar",
-      "q": "MODO (billetera OR \"MODO Conexiones\" OR SDK OR integración OR bancos OR QR OR \"pago con transferencia\") -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
+      "q": "Argentina MODO (billetera OR \"MODO Conexiones\" OR SDK OR integración OR bancos OR QR OR \"pago con transferencia\") -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
       "filtro": "tema_banca"
     },
     {
@@ -140,7 +140,7 @@
       "idioma": "es",
       "categoria": "auto",
       "region": "ar",
-      "q": "Banelco OR Prisma OR Newpay OR Coelsa OR Payway OR Interbanking OR \"Pago Mis Cuentas\" OR Getnet OR Fiserv -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
+      "q": "Argentina Banelco OR Prisma OR Newpay OR Coelsa OR Payway OR Interbanking OR \"Pago Mis Cuentas\" OR Getnet OR Fiserv -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
       "filtro": "tema_banca"
     },
     {
@@ -149,7 +149,7 @@
       "idioma": "es",
       "categoria": "auto",
       "region": "ar",
-      "q": "(\"cajeros automáticos\" OR \"cajero automático\" OR ATM OR \"extracción sin tarjeta\" OR \"terminales de autoservicio\") (banco OR red OR Link OR Banelco) -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
+      "q": "Argentina (\"cajeros automáticos\" OR \"cajero automático\" OR ATM OR \"extracción sin tarjeta\" OR \"terminales de autoservicio\") (banco OR red OR Link OR Banelco) -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
       "filtro": "tema_banca"
     },
     {
@@ -158,7 +158,7 @@
       "idioma": "es",
       "categoria": "auto",
       "region": "ar",
-      "q": "(\"Banco Nación\" OR \"BNA+\" OR \"Banco Provincia\" OR \"Cuenta DNI\" OR \"Banco Ciudad\" OR Bancor OR \"Banco de Santa Fe\" OR \"Nuevo Banco de Entre Ríos\" OR \"Banco del Chubut\" OR \"Banco San Juan\" OR \"Banco de Corrientes\" OR \"Banco Neuquén\" OR \"Banco de La Pampa\" OR \"Banco de Tierra del Fuego\" OR Credicoop) (app OR homebanking OR digital OR billetera OR cajeros OR lanzó OR transferencias) -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
+      "q": "Argentina (\"Banco Nación\" OR \"BNA+\" OR \"Banco Provincia\" OR \"Cuenta DNI\" OR \"Banco Ciudad\" OR Bancor OR \"Banco de Santa Fe\" OR \"Nuevo Banco de Entre Ríos\" OR \"Banco del Chubut\" OR \"Banco San Juan\" OR \"Banco de Corrientes\" OR \"Banco Neuquén\" OR \"Banco de La Pampa\" OR \"Banco de Tierra del Fuego\" OR Credicoop) (app OR homebanking OR digital OR billetera OR cajeros OR lanzó OR transferencias) -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
       "filtro": "tema_banca"
     },
     {
@@ -176,7 +176,7 @@
       "idioma": "es",
       "categoria": "auto",
       "region": "ar",
-      "q": "(\"Mercado Pago\" OR Ualá OR \"Naranja X\" OR \"Personal Pay\" OR Prex OR \"Claro Pay\" OR Lemon OR Belo OR Pomelo OR \"Cuenta DNI\") (app OR lanzó OR función OR transferencias OR QR OR BCRA OR tarjeta) -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
+      "q": "Argentina (\"Mercado Pago\" OR Ualá OR \"Naranja X\" OR \"Personal Pay\" OR Prex OR \"Claro Pay\" OR Lemon OR Belo OR Pomelo OR \"Cuenta DNI\") (app OR lanzó OR función OR transferencias OR QR OR BCRA OR tarjeta) -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
       "filtro": "tema_banca"
     },
     {
@@ -185,7 +185,7 @@
       "idioma": "es",
       "categoria": "auto",
       "region": "ar",
-      "q": "(\"banca empresas\" OR \"banca pyme\" OR \"cash management\" OR echeq OR \"cheque electrónico\" OR Interbanking OR \"pagos a proveedores\" OR \"cobranzas\" OR \"pago de sueldos\") (banco OR digital OR plataforma) -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
+      "q": "Argentina (\"banca empresas\" OR \"banca pyme\" OR \"cash management\" OR echeq OR \"cheque electrónico\" OR Interbanking OR \"pagos a proveedores\" OR \"cobranzas\" OR \"pago de sueldos\") (banco OR digital OR plataforma) -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
       "filtro": "tema_banca"
     },
     {
@@ -194,7 +194,7 @@
       "idioma": "es",
       "categoria": "reg",
       "region": "ar",
-      "q": "BCRA (transferencias OR billeteras OR QR OR CVU OR \"pagos con transferencia\" OR \"Transferencias 3.0\" OR cajeros OR \"comunicación A\" OR interoperabilidad) -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
+      "q": "Argentina BCRA (transferencias OR billeteras OR QR OR CVU OR \"pagos con transferencia\" OR \"Transferencias 3.0\" OR cajeros OR \"comunicación A\" OR interoperabilidad) -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
       "filtro": "tema_banca"
     },
     {
@@ -203,7 +203,7 @@
       "idioma": "es",
       "categoria": "reg",
       "region": "ar",
-      "q": "(fraude OR phishing OR estafa OR ciberataque OR \"cuento del tío\") (homebanking OR billetera OR cajero OR transferencia OR \"app del banco\") -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
+      "q": "Argentina (fraude OR phishing OR estafa OR ciberataque OR \"cuento del tío\") (homebanking OR billetera OR cajero OR transferencia OR \"app del banco\") -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
       "filtro": "tema_banca"
     },
     {
@@ -212,7 +212,7 @@
       "idioma": "es",
       "categoria": "ux",
       "region": "ar",
-      "q": "(\"experiencia de usuario\" OR rediseño OR \"nueva app\" OR accesibilidad OR reclamos OR caída) (homebanking OR billetera OR \"app del banco\" OR cajeros) -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
+      "q": "Argentina (\"experiencia de usuario\" OR rediseño OR \"nueva app\" OR accesibilidad OR reclamos OR caída) (homebanking OR billetera OR \"app del banco\" OR cajeros) -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
       "filtro": "tema_banca"
     },
     {
@@ -358,7 +358,7 @@
       "idioma": "es",
       "categoria": "auto",
       "region": "ar",
-      "q": "site:linkedin.com (\"Red Link\" OR MODO OR Banelco OR Newpay OR Coelsa OR Interbanking OR \"Link Celular\")",
+      "q": "Argentina site:linkedin.com (\"Red Link\" OR MODO OR Banelco OR Newpay OR Coelsa OR Interbanking OR \"Link Celular\")",
       "filtro": "tema_banca"
     },
     {
@@ -367,7 +367,7 @@
       "idioma": "es",
       "categoria": "reg",
       "region": "ar",
-      "q": "site:linkedin.com BCRA (\"Comunicación A\" OR transferencias OR QR OR interoperabilidad OR billeteras OR \"pagos con transferencia\")",
+      "q": "Argentina site:linkedin.com BCRA (\"Comunicación A\" OR transferencias OR QR OR interoperabilidad OR billeteras OR \"pagos con transferencia\")",
       "filtro": "tema_banca"
     },
     {
@@ -376,7 +376,7 @@
       "idioma": "es",
       "categoria": "auto",
       "region": "ar",
-      "q": "site:linkedin.com (\"cajeros automáticos\" OR ATM OR homebanking OR \"banca digital\" OR \"app del banco\")",
+      "q": "Argentina site:linkedin.com (\"cajeros automáticos\" OR ATM OR homebanking OR \"banca digital\" OR \"app del banco\")",
       "filtro": "tema_banca"
     },
     {
@@ -385,7 +385,7 @@
       "idioma": "es",
       "categoria": "auto",
       "region": "ar",
-      "q": "site:linkedin.com (\"banca empresas\" OR \"cash management\" OR echeq OR \"pagos B2B\" OR \"banca pyme\")",
+      "q": "Argentina site:linkedin.com (\"banca empresas\" OR \"cash management\" OR echeq OR \"pagos B2B\" OR \"banca pyme\")",
       "filtro": "tema_banca"
     },
     {
@@ -394,7 +394,7 @@
       "idioma": "es",
       "categoria": "auto",
       "region": "ar",
-      "q": "site:linkedin.com (\"Mercado Pago\" OR Ualá OR \"Naranja X\" OR \"Personal Pay\" OR \"Cuenta DNI\" OR Pomelo) (lanzamiento OR producto OR equipo OR app)",
+      "q": "Argentina site:linkedin.com (\"Mercado Pago\" OR Ualá OR \"Naranja X\" OR \"Personal Pay\" OR \"Cuenta DNI\" OR Pomelo) (lanzamiento OR producto OR equipo OR app)",
       "filtro": "tema_banca"
     },
     {
@@ -634,6 +634,11 @@
     "panamá",
     "centroamérica",
     "india",
-    "miami"
+    "miami",
+    "chileno",
+    "santiago de chile",
+    "cdmx",
+    "sao paulo",
+    "são paulo"
   ]
 }

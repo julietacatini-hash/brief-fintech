@@ -76,6 +76,17 @@ def traducir(texto, solo_ingles=False):
     return None
 
 
+def es_perfil_o_aviso(titulo, fuente):
+    """Perfiles de personas y avisos laborales de LinkedIn."""
+    if not fuente.startswith("LinkedIn"):
+        return False
+    t = titulo.lower()
+    return bool(len(titulo) < 40 or titulo.count(" | ") >= 2
+                or re.match(r"^[A-ZÁÉÍÓÚÑ][\w.'-]+( [A-ZÁÉÍÓÚÑ][\w.'-]+){1,4} [-—–] ", titulo)
+                or re.match(r"^(atención [\w ]+: )?(analista|especialista|líder|lider|gerente|jefe|jefa|responsable|coordinador|coordinadora|desarrollador|desarrolladora|ejecutivo|ejecutiva|oficial|asistente|pasante|trainee)\b", t)
+                or "con experiencia" in t or "búsqueda laboral" in t or "sumate" in t)
+
+
 def url_google(q, idioma):
     q = quote_plus(f"{q} when:{CONF['dias']}d")
     if idioma == "es":
@@ -199,9 +210,7 @@ def leer_fuente(f, desde):
                     enlaces.append({"nombre": tit or dominio(href), "url": href, "tipo": "oficial"})
         texto = f" {titulo} {resumen} ".lower()
         # Perfiles y avisos de LinkedIn: títulos cortos o con formato "Nombre - Cargo | Cargo".
-        if fuente.startswith("LinkedIn") and (len(titulo) < 40 or titulo.count(" | ") >= 2
-                                              or re.match(r"^[A-ZÁÉÍÓÚÑ][\w.'-]+( [A-ZÁÉÍÓÚÑ][\w.'-]+){1,4} [-—–] ", titulo)
-                                              or re.search(r"\b(analista|especialista|empleado|ejecutiv[oa]|gerente|asesor[a]?|abogad[oa]|consultor[a]?)\b.*\b(en|de)\b", titulo.lower()) and " - " in titulo):
+        if es_perfil_o_aviso(titulo, fuente):
             continue
         if any(p in texto for p in excluir):
             continue
@@ -261,6 +270,8 @@ def main():
     excluir = [p.lower() for p in CONF.get("excluir", [])]
     for n in nuevas + anteriores:
         if any(p in f" {n.get('titulo','')} {n.get('resumen','')} ".lower() for p in excluir):
+            continue
+        if es_perfil_o_aviso(n.get("titulo", ""), n.get("fuente", "")):
             continue
         try:
             if datetime.fromisoformat(n["fecha"]) < desde:

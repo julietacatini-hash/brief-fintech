@@ -114,7 +114,8 @@
       "idioma": "es",
       "categoria": "auto",
       "region": "ar",
-      "q": "\"Red Link\" (falla OR caída OR \"no funciona\" OR problemas OR interrupción OR restableció OR incidente)"
+      "q": "\"Red Link\" (falla OR caída OR \"no funciona\" OR problemas OR interrupción OR restableció OR incidente)",
+      "filtro": "red_link"
     },
     {
       "nombre": "Red Link (Google Noticias)",
@@ -644,5 +645,9 @@
     "cdmx",
     "sao paulo",
     "são paulo"
+  ],
+  "red_link": [
+    "red link",
+    "redlink"
   ]
 }

@@ -37,21 +37,43 @@ def es_ingles(texto):
     return es == 0 or (en >= 2 and en > es * 1.5)
 
 
+FALLOS_TRAD = []
+
+
+def _get_json(url):
+    with urlopen(Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=15) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
 def traducir(texto, solo_ingles=False):
-    """Traducción gratuita (sin clave) al español. Si falla, o con solo_ingles
-    el texto no está en inglés, devuelve None."""
+    """Traducción gratuita (sin clave) al español, con respaldos. Si falla, o con
+    solo_ingles el texto no está en inglés, devuelve None."""
     if not texto:
         return texto
-    try:
-        url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=es&dt=t&q="
-               + quote_plus(texto[:1500]))
-        with urlopen(Request(url, headers={"User-Agent": UA}), timeout=15) as r:
-            data = json.loads(r.read().decode("utf-8"))
-        if solo_ingles and data[2] != "en":
-            return None
-        return "".join(p[0] for p in data[0] if p and p[0]).strip() or None
-    except Exception:
+    q = quote_plus(texto[:1500])
+    # 1) Google (detecta el idioma).
+    for base in ("https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=es&dt=t&q=",
+                 "https://clients5.google.com/translate_a/single?client=dict-chrome-ex&sl=auto&tl=es&dt=t&q="):
+        try:
+            data = _get_json(base + q)
+            if solo_ingles and data[2] != "en":
+                return None
+            t = "".join(p[0] for p in data[0] if p and p[0]).strip()
+            if t:
+                return t
+        except Exception as ex:
+            FALLOS_TRAD.append(f"{base[8:30]}: {ex}")
+    # 2) MyMemory (sin detección: solo si parece inglés).
+    if solo_ingles and not es_ingles(texto):
         return None
+    try:
+        data = _get_json("https://api.mymemory.translated.net/get?langpair=en|es&q=" + quote_plus(texto[:480]))
+        t = (data.get("responseData") or {}).get("translatedText", "").strip()
+        if t and "MYMEMORY WARNING" not in t.upper():
+            return html.unescape(t)
+    except Exception as ex:
+        FALLOS_TRAD.append(f"mymemory: {ex}")
+    return None
 
 
 def url_google(q, idioma):
@@ -283,6 +305,8 @@ def main():
         n["idioma_original"] = "en"
         traducidas += 1
     print(f"Traducidas del inglés: {traducidas}")
+    if FALLOS_TRAD:
+        print("Fallos de traducción (primeros):", FALLOS_TRAD[:3])
 
     SALIDA.parent.mkdir(parents=True, exist_ok=True)
     SALIDA.write_text(json.dumps({

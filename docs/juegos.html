@@ -84,7 +84,7 @@ textarea{width:100%;min-height:110px;border-radius:14px;border:1.5px solid var(-
 <div class="shell"><div class="frame">
 
 <!-- RELEVAMIENTO -->
-<section id="v-rel">
+<section id="v-rel" hidden>
   <div class="card">
     <p class="kicker">/ RELEVAMIENTO DE MERCADO</p>
     <h2>Qué lanzó la competencia esta semana</h2>
@@ -135,8 +135,7 @@ textarea{width:100%;min-height:110px;border-radius:14px;border:1.5px solid var(-
 </div></div>
 
 <nav class="tabbar" id="tabs" aria-label="Juegos">
-  <button class="tab" type="button" data-v="rel" aria-pressed="true">Relevamiento</button>
-  <button class="tab" type="button" data-v="rof" aria-pressed="false">Real o Fake</button>
+  <button class="tab" type="button" data-v="rof" aria-pressed="true">Real o Fake</button>
   <button class="tab" type="button" data-v="sim" aria-pressed="false">Simulacro</button>
 </nav>
 
@@ -151,7 +150,7 @@ const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{re
 
 /* ---------- Navegación ---------- */
 function show(v){
-  for(const s of ["rel","rof","sim"]) $("v-"+s).hidden = s!==v;
+  for(const s of ["rel","rof","sim"]) if(s!=="rel") $("v-"+s).hidden = s!==v;
   document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.v===v)));
   history.replaceState(null,"","#"+v); window.scrollTo({top:0});
 }
@@ -285,7 +284,7 @@ function renderRefs(){
   $("sim-refs").innerHTML = l.length ? l.slice(0,9).map(n=>`<div class="tile"><h4 style="display:block">${esc(n.t)}</h4><p class="muted" style="margin:0;font-size:.85rem">${esc(n.f)} · <a href="${esc(n.u)}" target="_blank" rel="noopener">ver la nota</a></p></div>`).join("") : '<p class="muted">Esta semana no hubo caídas en los medios.</p>';
 }
 
-show(["rel","rof","sim"].includes(location.hash.slice(1))?location.hash.slice(1):"rel");
+show(location.hash==="#sim"?"sim":"rof");
 load();
 }
 </script>

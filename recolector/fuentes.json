@@ -450,60 +450,6 @@
       "region": "global",
       "q": "site:linkedin.com (\"diseño UX\" OR \"diseño UI\" OR \"UX writing\" OR \"sistema de diseño\" OR \"diseño de producto\") (Argentina OR México OR Colombia OR Chile OR Latam OR banco OR fintech)",
       "filtro": "tema_diseno"
-    },
-    {
-      "nombre": "Pagos instantáneos en Latinoamérica",
-      "tipo": "google",
-      "idioma": "es",
-      "categoria": "reg",
-      "region": "latam",
-      "q": "(Pix OR SPEI OR CoDi OR \"Bre-B\" OR Yape OR Plin OR Nequi OR \"Transferencias 3.0\" OR interoperabilidad) (bancos OR pagos OR billeteras)",
-      "filtro": "tema_banca"
-    },
-    {
-      "nombre": "Regulación financiera en Latinoamérica",
-      "tipo": "google",
-      "idioma": "es",
-      "categoria": "reg",
-      "region": "latam",
-      "q": "(\"Banco Central\" OR \"Banco Central do Brasil\" OR Banxico OR \"Superintendencia Financiera\" OR CMF OR SBS) (pagos OR fintech OR billeteras OR \"open finance\" OR ciberseguridad)",
-      "filtro": "tema_banca"
-    },
-    {
-      "nombre": "Fraude y ciberseguridad bancaria en Latinoamérica",
-      "tipo": "google",
-      "idioma": "es",
-      "categoria": "reg",
-      "region": "latam",
-      "q": "(fraude OR phishing OR ciberataque OR malware OR estafa) (banca OR bancos OR \"app bancaria\" OR billetera) (Brasil OR México OR Colombia OR Chile OR Perú OR Uruguay OR Latinoamérica)",
-      "filtro": "tema_banca"
-    },
-    {
-      "nombre": "Cajeros y redes de pago en Latinoamérica",
-      "tipo": "google",
-      "idioma": "es",
-      "categoria": "reg",
-      "region": "latam",
-      "q": "(\"cajeros automáticos\" OR \"red de cajeros\" OR ATM OR \"redes de pago\" OR Prosa OR Transbank OR Redeban OR Credibanco OR Banred) (Latinoamérica OR México OR Chile OR Colombia OR Uruguay OR Perú)",
-      "filtro": "tema_banca"
-    },
-    {
-      "nombre": "Experiencia en banca digital en Latinoamérica",
-      "tipo": "google",
-      "idioma": "es",
-      "categoria": "ux",
-      "region": "latam",
-      "q": "(\"experiencia de usuario\" OR \"experiencia del cliente\" OR \"banca digital\" OR \"app bancaria\" OR rediseño OR accesibilidad) (Latinoamérica OR México OR Colombia OR Chile OR Brasil OR Perú)",
-      "filtro": "tema_banca"
-    },
-    {
-      "nombre": "Open finance en Latinoamérica",
-      "tipo": "google",
-      "idioma": "es",
-      "categoria": "reg",
-      "region": "latam",
-      "q": "(\"open finance\" OR \"open banking\" OR \"finanzas abiertas\" OR \"banca abierta\") (Latinoamérica OR Brasil OR México OR Colombia OR Chile)",
-      "filtro": "tema_banca"
     }
   ],
   "excluir": [
@@ -572,7 +518,9 @@
     "christmas",
     "consumo de carne",
     "la billetera de los argentinos",
-    "golpe al bolsillo"
+    "golpe al bolsillo",
+    "empleos de linkedin",
+    "empleo"
   ],
   "tema_banca": [
     "cajero",
@@ -642,5 +590,50 @@
     "iphone duo",
     "liquid glass",
     "material"
+  ],
+  "excluir_paises": [
+    "españa",
+    "espana",
+    "spain",
+    "madrid",
+    "europa",
+    "europe",
+    "ee. uu",
+    "ee.uu",
+    "estados unidos",
+    "eeuu",
+    "reino unido",
+    "méxico",
+    "mexico",
+    "mexicano",
+    "banamex",
+    "banxico",
+    "spei",
+    "colombia",
+    "colombian",
+    "bancolombia",
+    "nequi",
+    "bogotá",
+    "chile",
+    "chilen",
+    "transbank",
+    "perú",
+    "peru",
+    "peruan",
+    "lima,",
+    "yape",
+    "brasil",
+    "brazil",
+    "pix",
+    "nubank",
+    "uruguay",
+    "paraguay",
+    "bolivia",
+    "ecuador",
+    "venezuela",
+    "panamá",
+    "centroamérica",
+    "india",
+    "miami"
   ]
 }

@@ -181,6 +181,9 @@ def leer_fuente(f, desde):
             continue
         if any(p in texto for p in excluir):
             continue
+        # Noticias: solo Argentina. Se descartan las que hablan de otros países (Tendencias UI/UX queda global).
+        if f["categoria"] != "ten" and any(p in texto for p in CONF.get("excluir_paises", [])):
+            continue
         if filtro:
             if not any(p in texto for p in filtro):
                 continue

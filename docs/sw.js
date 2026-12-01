@@ -1,5 +1,5 @@
 // Guarda la app para abrirla sin conexión; las noticias se piden siempre frescas.
-const CACHE = "brief-v12";
+const CACHE = "brief-v13";
 const BASE = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", e => {

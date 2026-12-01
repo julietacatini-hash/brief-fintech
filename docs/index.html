@@ -257,7 +257,7 @@ body.v-ten .top,body.v-ten #feed{display:none}
         <h1>Lo nuevo en banca digital, antes que nadie</h1>
         <p class="lede">Regulación, ciberseguridad, bancos, fintech y experiencia de usuario, de fuentes confiables. Se actualiza sola cada 4 horas.</p>
         <div class="filters" id="filters">
-          <div class="region">
+          <div class="region" hidden>
             <button class="region-btn" id="region-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="region-menu">
               <span id="region-icon" aria-hidden="true"></span>
               <span class="sr">Origen de la información: </span><span id="region-label">Argentina</span>
@@ -328,7 +328,7 @@ const store = {
   set(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} }
 };
 const saved = store.get("brief-filtros", {}) || {};
-let prefs = { region: REGIONS[saved.region] ? saved.region : "ar", cats: Array.isArray(saved.cats) ? saved.cats.filter(c=>CATS[c]) : [] };
+let prefs = { region: "ar", cats: Array.isArray(saved.cats) ? saved.cats.filter(c=>CATS[c]) : [] };
 let query = "";
 let seen = store.get("brief-vistas", null);
 let NEWS = [], UPDATED = null, NEW_IDS = new Set(), olderOpen = true, loadError = false;
@@ -367,7 +367,7 @@ const byPriority = (a,b) => (dayKey(a.d)===dayKey(b.d) ? (a.en-b.en) || (b.d-a.d
 const MIN_AR = 10;
 const visible = () => {
   let l = NEWS.filter(n => inRegion(n) && matchesQ(n) && inCats(n));
-  if(prefs.region==="ar" && l.length < MIN_AR) l = NEWS.filter(n => matchesQ(n) && inCats(n));
+  if(false) l = NEWS.filter(n => matchesQ(n) && inCats(n));
   return l.sort(byPriority);
 };
 

@@ -273,6 +273,9 @@ def main():
             continue
         if es_perfil_o_aviso(n.get("titulo", ""), n.get("fuente", "")):
             continue
+        if n.get("categoria") != "ten" and not any(
+                w in f" {n.get('titulo','')} {n.get('resumen','')} ".lower() for w in CONF.get("tema_banca", [])):
+            continue
         try:
             if datetime.fromisoformat(n["fecha"]) < desde:
                 continue

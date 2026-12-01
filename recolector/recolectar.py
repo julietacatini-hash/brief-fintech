@@ -167,6 +167,9 @@ def sumar_enlaces(destino, nuevos):
             urls.add(e["url"])
 
 
+CRUDAS = {}
+
+
 def leer_fuente(f, desde):
     url = url_google(f["q"], f.get("idioma", "es")) if f["tipo"] == "google" else f["url"]
     feed = feedparser.parse(url, agent=UA)
@@ -178,6 +181,7 @@ def leer_fuente(f, desde):
     filtro = [p.lower() for p in filtro]
     excluir = [p.lower() for p in CONF.get("excluir", [])]
     items = []
+    CRUDAS[f["nombre"]] = (len(feed.entries), feed.get("status"), (feed.entries[0].get("title","")[:60] if feed.entries else ""))
     for e in feed.entries:
         fecha = fecha_de(e)
         if not fecha or fecha < desde:
@@ -259,7 +263,7 @@ def main():
         try:
             items = leer_fuente(f, desde)
             nuevas += items
-            estado.append({"fuente": f["nombre"], "ok": True, "noticias": len(items)})
+            estado.append({"fuente": f["nombre"], "ok": True, "noticias": len(items), "crudas": CRUDAS.get(f["nombre"])})
         except Exception as ex:
             estado.append({"fuente": f["nombre"], "ok": False, "error": str(ex)[:160]})
             print(f"Falló {f['nombre']}: {ex}")

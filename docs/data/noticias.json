@@ -1,6 +1,68 @@
 {
-  "actualizado": "2026-12-01T20:16+00:00",
+  "actualizado": "2026-12-01T21:28+00:00",
   "noticias": [
+    {
+      "id": "a147bc13d37d",
+      "categoria": "ten",
+      "fecha": "2026-12-01T20:39+00:00",
+      "titulo": "Apple se prepara para ampliar las suscripciones de la App Store a grupos y organizaciones",
+      "resumen": "Como se anunció durante la WWDC de este año, Apple pronto permitirá a los desarrolladores ofrecer suscripciones a grupos de hasta 100 personas a través de la App Store, así como suscripciones por volumen para empresas y...",
+      "fuente": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/01/apple-prepares-to-expand-app-store-subscriptions-to-groups-and-organizations/",
+      "enlaces": [
+        {
+          "nombre": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/01/apple-prepares-to-expand-app-store-subscriptions-to-groups-and-organizations/",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global",
+      "titulo_original": "Apple prepares to expand App Store subscriptions to groups and organizations",
+      "idioma_original": "en"
+    },
+    {
+      "id": "479bd25c379a",
+      "categoria": "ten",
+      "fecha": "2026-12-01T20:34+00:00",
+      "titulo": "FINTECH.TV amplía su alcance en EE. UU. a través de una asociación de distribución con Loop TV",
+      "resumen": "",
+      "fuente": "Bluefield Daily Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZmZvVlBNVlptelVmZXQ4WEVraUIzUXp0bkJhaDV4SnVzUkZyMGNnRGtOZWJqekNmaHhjYWpQUVo4SmtVR0lKQmNadlkzMHRBVHlKSDc4cmF2SUgwbk5UbVE4SXBIQkhyY1dqaGZkTkVvWDdkSkpNTU5TUkxaQk9ILWJPSjNvWXctYk45dUI3aXFFaUJBa1F0eWV5c0paV0V2ZS1tQzVsOEU2YWJ5dXpRX0Jkam93TVVKcDFPTDdHQ2FrUEEwVlZteFJ5OG1tcjBWU3c1WUxTLXNFVVlULWJYejBzaGdnNU1KOEN2RzJR?oc=5",
+      "enlaces": [
+        {
+          "nombre": "Bluefield Daily Telegraph",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZmZvVlBNVlptelVmZXQ4WEVraUIzUXp0bkJhaDV4SnVzUkZyMGNnRGtOZWJqekNmaHhjYWpQUVo4SmtVR0lKQmNadlkzMHRBVHlKSDc4cmF2SUgwbk5UbVE4SXBIQkhyY1dqaGZkTkVvWDdkSkpNTU5TUkxaQk9ILWJPSjNvWXctYk45dUI3aXFFaUJBa1F0eWV5c0paV0V2ZS1tQzVsOEU2YWJ5dXpRX0Jkam93TVVKcDFPTDdHQ2FrUEEwVlZteFJ5OG1tcjBWU3c1WUxTLXNFVVlULWJYejBzaGdnNU1KOEN2RzJR?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global",
+      "titulo_original": "FINTECH.TV Expands U.S. Reach Through Distribution Partnership With Loop TV",
+      "idioma_original": "en"
+    },
+    {
+      "id": "5cebbe874a69",
+      "categoria": "ten",
+      "fecha": "2026-12-01T20:21+00:00",
+      "titulo": "La aplicación complementaria 'Glasses de Google' lanzada en Android e iOS",
+      "resumen": "Antes del lanzamiento de Android XR el 10 de diciembre, Google lanzó la aplicación complementaria “Glasses” en Play Store y Apple App Store. más…",
+      "fuente": "9to5Google",
+      "url": "https://9to5google.com/2026/12/01/glasses-app-from-google/",
+      "enlaces": [
+        {
+          "nombre": "9to5Google",
+          "url": "https://9to5google.com/2026/12/01/glasses-app-from-google/",
+          "tipo": "nota"
+        },
+        {
+          "nombre": "Apple App Store",
+          "url": "https://apps.apple.com/us/app/glasses-app-from-google/id6754123033",
+          "tipo": "oficial"
+        }
+      ],
+      "region": "global",
+      "titulo_original": "‘Glasses app from Google’ companion released on Android and iOS",
+      "idioma_original": "en"
+    },
     {
       "id": "539015db3ae7",
       "categoria": "ten",
@@ -691,6 +753,25 @@
       "idioma_original": "en"
     },
     {
+      "id": "280c7c2b1afe",
+      "categoria": "ten",
+      "fecha": "2026-12-01T14:04+00:00",
+      "titulo": "Apple envía terceras versiones beta de iOS 27.3 y iPadOS 27.3 a los desarrolladores para que las prueben",
+      "resumen": "",
+      "fuente": "MacTrast",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdFdYZE5BckNWN3VGRUc3T2MxWGRCT2hKMm90bnE0NzBXWmQxRnVTSXRDUUJhelRmU25CazFjNXhJaERIZHM5dms0WHhoekdoSjZMWDRTZy1zVmRNNU9KZDdVV1FHV3htQmIyZzR2MDFLTWRuQkJUcmNNR2xaRGxDV0VaVUpmXzhMMGNJV2VhLThydElWNVZhQ044SlZOUHEyOEJNc0FPUnYteHZSQnhXY2FnN2lNRTgxdmpKazdmZDh3d9IBxwFBVV95cUxORmZISU85QnVYUERQZXZWNzZIT2xZaVZod3lmZm1vYnNQdGlDaEVHRklyZ3MxZUFKckpDcy1pT013Ykw1LWVEczhFeWwtaXl2WFhjaUk1VWlDT05mV2hzMkJ4LUl2RkRROC1DenNKV210cDZDWjRMdUxXcGxWQnlITTQwa2IxWjZXQklVdE9WMjlONHRFYUJRT1hIM00yLXdzUnctdTRjZDdIRi1tbjN3THdRRjZYOEhNbWpVblpaU3RQbVdzdXVZ?oc=5",
+      "enlaces": [
+        {
+          "nombre": "MacTrast",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdFdYZE5BckNWN3VGRUc3T2MxWGRCT2hKMm90bnE0NzBXWmQxRnVTSXRDUUJhelRmU25CazFjNXhJaERIZHM5dms0WHhoekdoSjZMWDRTZy1zVmRNNU9KZDdVV1FHV3htQmIyZzR2MDFLTWRuQkJUcmNNR2xaRGxDV0VaVUpmXzhMMGNJV2VhLThydElWNVZhQ044SlZOUHEyOEJNc0FPUnYteHZSQnhXY2FnN2lNRTgxdmpKazdmZDh3d9IBxwFBVV95cUxORmZISU85QnVYUERQZXZWNzZIT2xZaVZod3lmZm1vYnNQdGlDaEVHRklyZ3MxZUFKckpDcy1pT013Ykw1LWVEczhFeWwtaXl2WFhjaUk1VWlDT05mV2hzMkJ4LUl2RkRROC1DenNKV210cDZDWjRMdUxXcGxWQnlITTQwa2IxWjZXQklVdE9WMjlONHRFYUJRT1hIM00yLXdzUnctdTRjZDdIRi1tbjN3THdRRjZYOEhNbWpVblpaU3RQbVdzdXVZ?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global",
+      "titulo_original": "Apple Seeds Third Betas of iOS 27.3 and iPadOS 27.3 to Developers for Testing",
+      "idioma_original": "en"
+    },
+    {
       "id": "12253a393e95",
       "categoria": "ten",
       "fecha": "2026-12-01T14:03+00:00",
@@ -944,25 +1025,6 @@
       "idioma_original": "en"
     },
     {
-      "id": "23700d2fcd82",
-      "categoria": "ten",
-      "fecha": "2026-12-01T12:03+00:00",
-      "titulo": "7mo Festival Global Fintech 2026",
-      "resumen": "",
-      "fuente": "www.pib.gov.in",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wQmdob0t0WGRQS08tZS1qemtSU0l4WEhqanVuaXUwLTJMS1Z1SDdRZk9RZTY2cXhsbWFPZTJxOTVzVVZHaUE4bXFJSUlKYVA3SGxxOFY3QzdGdU1oT045MzlJUENKX2V3dkZvRzBQSGQwc3Z1c0l1WA?oc=5",
-      "enlaces": [
-        {
-          "nombre": "www.pib.gov.in",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wQmdob0t0WGRQS08tZS1qemtSU0l4WEhqanVuaXUwLTJMS1Z1SDdRZk9RZTY2cXhsbWFPZTJxOTVzVVZHaUE4bXFJSUlKYVA3SGxxOFY3QzdGdU1oT045MzlJUENKX2V3dkZvRzBQSGQwc3Z1c0l1WA?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "7th Global Fintech Fest 2026",
-      "idioma_original": "en"
-    },
-    {
       "id": "2e003171a29a",
       "categoria": "ten",
       "fecha": "2026-12-01T11:57+00:00",
@@ -1004,7 +1066,7 @@
       "id": "afc3f3bc283b",
       "categoria": "ten",
       "fecha": "2026-12-01T11:55+00:00",
-      "titulo": "iPhone 18e Dummy sugiere que Dynamic Island podría reemplazar a Notch",
+      "titulo": "El iPhone 18e Dummy sugiere que Dynamic Island podría reemplazar a Notch",
       "resumen": "",
       "fuente": "Mezha.net",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTDBmQmNnaWRsQUxGOWJyT2ZHNW12QzF5ZzVJUVFnUFdCU2R6bTI1ejgyNzZqX21kcE9fa2Nja2lpLThsLVFqRG9tM2gwX2Z3S3FmejZDanM5Sm9BcUpzY3hqZGJIa3EzakwwM0dZdjh1UFJTaXgwU0ptdlMxV3Y4Mg?oc=5",
@@ -1752,7 +1814,7 @@
     {
       "id": "359cee8a7ff6",
       "categoria": "ten",
-      "fecha": "2026-12-01T07:37+00:00",
+      "fecha": "2026-12-01T07:34+00:00",
       "titulo": "iPhone dúo",
       "resumen": "",
       "fuente": "AppleInsider",
@@ -2270,63 +2332,6 @@
       "idioma_original": "en"
     },
     {
-      "id": "71d3daebf213",
-      "categoria": "ten",
-      "fecha": "2026-11-30T22:35+00:00",
-      "titulo": "¡Creé ROFL, un sistema de diseño basado en IA para kirupa.com! 🤣 🎯 https://lnkd.in/gk3-Kkbi Es un sistema de diseño en el sentido tradicional, con tokens, componentes, diseños, voz y reglas de accesibilidad. Lo que es diferente es...",
-      "resumen": "",
-      "fuente": "LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTViZGF2MlFVR0d5aTdiY3VDdFBFLWY3MnJoTjJ2dVVMa2thai1pUUZucmV4Umx2WHgzX25Da1ExLU02OGhIQ0VtYlZsVHJYcC0wNEVoc01lWllFcC15QVdXN0N6Mzd4NDF3QUlXSERYR2JvZ1QzZVIzVl9meFQtMmxheEtMZ2FWYXBHSWlBclpxQzU1dXc4ZEdDZFFIZElaTEZOTG5OZE9heGdpN01XWW1R?oc=5",
-      "enlaces": [
-        {
-          "nombre": "LinkedIn",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTViZGF2MlFVR0d5aTdiY3VDdFBFLWY3MnJoTjJ2dVVMa2thai1pUUZucmV4Umx2WHgzX25Da1ExLU02OGhIQ0VtYlZsVHJYcC0wNEVoc01lWllFcC15QVdXN0N6Mzd4NDF3QUlXSERYR2JvZ1QzZVIzVl9meFQtMmxheEtMZ2FWYXBHSWlBclpxQzU1dXc4ZEdDZFFIZElaTEZOTG5OZE9heGdpN01XWW1R?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "I created ROFL, an AI-first design system for kirupa.com! 🤣 🎯 https://lnkd.in/gk3-Kkbi It's a design system in the traditional sense, with tokens, components, layouts, voice, and accessibility rules. What's different is…",
-      "idioma_original": "en"
-    },
-    {
-      "id": "db8b6b2ea233",
-      "categoria": "ten",
-      "fecha": "2026-11-30T22:33+00:00",
-      "titulo": "MagicOS 11 podría ser la respuesta de Android al diseño premium de iOS 27",
-      "resumen": "",
-      "fuente": "nokiapoweruser.com",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNHNxQVU4c0U0ZG1md2FxdFNWYWZQaklJNFh3RkdfdXczdkl6MU50S0NEa1pFczFXODlPdXh5VnJBTlNocDdMQmhMc0s4Z0xfRlpSTHVEMUhET1daMmZKR3Z0Zm4?oc=5",
-      "enlaces": [
-        {
-          "nombre": "nokiapoweruser.com",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNHNxQVU4c0U0ZG1md2FxdFNWYWZQaklJNFh3RkdfdXczdkl6MU50S0NEa1pFczFXODlPdXh5VnJBTlNocDdMQmhMc0s4Z0xfRlpSTHVEMUhET1daMmZKR3Z0Zm4?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "MagicOS 11 Could Be Android's Answer to iOS 27's Premium Design",
-      "idioma_original": "en"
-    },
-    {
-      "id": "d2efef94cb1a",
-      "categoria": "ten",
-      "fecha": "2026-11-30T22:28+00:00",
-      "titulo": "Hemos eliminado el desacuerdo",
-      "resumen": "¿Qué sucederá cuando los algoritmos y los asistentes de inteligencia artificial dejen de desafiar nuestra forma de pensar? Continuar leyendo en UX Collective »",
-      "fuente": "UX Collective",
-      "url": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
-      "enlaces": [
-        {
-          "nombre": "UX Collective",
-          "url": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "We’ve designed away the disagreement",
-      "idioma_original": "en"
-    },
-    {
       "id": "fce244a40e11",
       "categoria": "reg",
       "fecha": "2026-11-30T15:18+00:00",
@@ -2582,6 +2587,23 @@
       "region": "ar"
     },
     {
+      "id": "5862c06592fd",
+      "categoria": "ux",
+      "fecha": "2026-11-25T00:30+00:00",
+      "titulo": "Mercado Pago lanza seguros de hogar y comercio desde $19.000",
+      "resumen": "",
+      "fuente": "Mundo Empresarial AR",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLU4tZG5MUnpsNUlVU21sNHpJcEhIb0xZdmtEYXpfYzJ0MWdDMGlsc282YUVwTjdIV2I2bnJrTHI5WTJxdHlmTUQ1UGV6eG83anVQWUtneXdJcHE2bmszOHZIb0UwalZrQTJfOGh3YVI4MXJqdi01dU1ESGVxQ1BveGF1N0h0b1NlTjI1NHhVTHI1dw?oc=5",
+      "enlaces": [
+        {
+          "nombre": "Mundo Empresarial AR",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLU4tZG5MUnpsNUlVU21sNHpJcEhIb0xZdmtEYXpfYzJ0MWdDMGlsc282YUVwTjdIV2I2bnJrTHI5WTJxdHlmTUQ1UGV6eG83anVQWUtneXdJcHE2bmszOHZIb0UwalZrQTJfOGh3YVI4MXJqdi01dU1ESGVxQ1BveGF1N0h0b1NlTjI1NHhVTHI1dw?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "ar"
+    },
+    {
       "id": "4867e13d3eb7",
       "categoria": "emp",
       "fecha": "2026-11-24T23:16+00:00",
@@ -2655,12 +2677,12 @@
     {
       "fuente": "Billeteras y proveedores (Google Noticias)",
       "ok": true,
-      "noticias": 1
+      "noticias": 2
     },
     {
       "fuente": "Banca empresas (Google Noticias)",
       "ok": true,
-      "noticias": 0
+      "noticias": 1
     },
     {
       "fuente": "BCRA: normativa de pagos (Google Noticias)",
@@ -2690,12 +2712,12 @@
     {
       "fuente": "9to5Mac",
       "ok": true,
-      "noticias": 23
+      "noticias": 24
     },
     {
       "fuente": "9to5Google",
       "ok": true,
-      "noticias": 6
+      "noticias": 7
     },
     {
       "fuente": "Diseño de sistemas (Google News)",
@@ -2725,17 +2747,17 @@
     {
       "fuente": "Patrones de interfaz (Google News)",
       "ok": true,
-      "noticias": 67
+      "noticias": 32
     },
     {
       "fuente": "IA en diseño y producto (Google News)",
       "ok": true,
-      "noticias": 48
+      "noticias": 15
     },
     {
       "fuente": "UX en banca y pagos (Google News)",
       "ok": true,
-      "noticias": 22
+      "noticias": 40
     },
     {
       "fuente": "UX Collective",
@@ -2750,7 +2772,7 @@
     {
       "fuente": "LinkedIn: Red Link y competencia",
       "ok": true,
-      "noticias": 2
+      "noticias": 0
     },
     {
       "fuente": "LinkedIn: BCRA y pagos",
@@ -2770,7 +2792,7 @@
     {
       "fuente": "LinkedIn: billeteras y fintech AR",
       "ok": true,
-      "noticias": 3
+      "noticias": 0
     },
     {
       "fuente": "LinkedIn: UX/UI en banca",
@@ -2780,27 +2802,62 @@
     {
       "fuente": "LinkedIn: tendencias de diseño",
       "ok": true,
-      "noticias": 49
+      "noticias": 48
     },
     {
       "fuente": "Diseño UX/UI en español (Google Noticias)",
-      "ok": false,
-      "error": "<unknown>:2:252: not well-formed (invalid token)"
+      "ok": true,
+      "noticias": 11
     },
     {
       "fuente": "Diseño e IA en español (Google Noticias)",
       "ok": true,
-      "noticias": 6
+      "noticias": 5
     },
     {
       "fuente": "Dispositivos e interfaces nuevas (Google Noticias)",
       "ok": true,
-      "noticias": 26
+      "noticias": 46
     },
     {
       "fuente": "LinkedIn: diseño en Latinoamérica",
       "ok": true,
-      "noticias": 6
+      "noticias": 7
+    },
+    {
+      "fuente": "Lanzamientos de apps bancarias (Google Noticias)",
+      "ok": true,
+      "noticias": 1
+    },
+    {
+      "fuente": "Reclamos y caídas de servicios (Google Noticias)",
+      "ok": true,
+      "noticias": 0
+    },
+    {
+      "fuente": "Accesibilidad e inclusión financiera (Google Noticias)",
+      "ok": true,
+      "noticias": 0
+    },
+    {
+      "fuente": "Pagos digitales y QR (Google Noticias)",
+      "ok": true,
+      "noticias": 0
+    },
+    {
+      "fuente": "Fintech argentinas (Google Noticias)",
+      "ok": true,
+      "noticias": 0
+    },
+    {
+      "fuente": "Medios especializados (Google Noticias)",
+      "ok": true,
+      "noticias": 0
+    },
+    {
+      "fuente": "Seguridad y estafas digitales (Google Noticias)",
+      "ok": true,
+      "noticias": 0
     }
   ]
 }

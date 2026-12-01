@@ -410,7 +410,7 @@ let tab = "all";
 if(prefs.cats.length===1) tab=prefs.cats[0]; else prefs.cats=[];
 function renderChips(){
   const t=(k,label,c,n)=>`<button class="tab" type="button" data-k="${k}" style="--c:${c}" aria-pressed="${tab===k}">${c?'<span class="dot" aria-hidden="true"></span>':""}${label}${n!=null?` <span class="n">${n}</span>`:""}</button>`;
-  $("chips").innerHTML = t("all","Todo","",null) + Object.entries(CATS).map(([k,v])=>t(k,SHORT[k]||v.name,v.cd,null)).join("") + t("ten","Tendencias UI/UX","#B9A7FF",null) + `<a class="tab" href="relevamiento.html" style="text-decoration:none">Relevamiento</a><a class="tab" href="juegos.html" style="text-decoration:none">Juegos</a>`;
+  $("chips").innerHTML = t("all","Todo","",null) + Object.entries(CATS).map(([k,v])=>t(k,SHORT[k]||v.name,v.cd,null)).join("") + t("ten","Tendencias UI/UX","#B9A7FF",null) + `<a class="tab" href="relevamiento.html" style="text-decoration:none">Relevamiento</a>`;
   document.body.classList.toggle("v-ten", tab==="ten");
 }
 $("chips").addEventListener("click",e=>{

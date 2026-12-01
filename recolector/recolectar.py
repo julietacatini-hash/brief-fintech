@@ -88,6 +88,8 @@ def es_perfil_o_aviso(titulo, fuente):
 
 
 def url_google(q, idioma):
+    # Las exclusiones "-palabra" hacen que Google ignore "when:"; se filtran después con `excluir`.
+    q = re.sub(r'\s-(?:"[^"]*"|\S+)', "", q).strip()
     q = quote_plus(f"{q} when:{CONF['dias']}d")
     if idioma == "es":
         return f"https://news.google.com/rss/search?q={q}&hl=es-419&gl=AR&ceid=AR:es-419"

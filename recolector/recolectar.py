@@ -199,7 +199,9 @@ def leer_fuente(f, desde):
                     enlaces.append({"nombre": tit or dominio(href), "url": href, "tipo": "oficial"})
         texto = f" {titulo} {resumen} ".lower()
         # Perfiles y avisos de LinkedIn: títulos cortos o con formato "Nombre - Cargo | Cargo".
-        if fuente == "LinkedIn" and (len(titulo) < 40 or titulo.count(" | ") >= 2):
+        if fuente.startswith("LinkedIn") and (len(titulo) < 40 or titulo.count(" | ") >= 2
+                                              or re.match(r"^[A-ZÁÉÍÓÚÑ][\w.'-]+( [A-ZÁÉÍÓÚÑ][\w.'-]+){1,4} [-—–] ", titulo)
+                                              or re.search(r"\b(analista|especialista|empleado|ejecutiv[oa]|gerente|asesor[a]?|abogad[oa]|consultor[a]?)\b.*\b(en|de)\b", titulo.lower()) and " - " in titulo):
             continue
         if any(p in texto for p in excluir):
             continue

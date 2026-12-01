@@ -111,7 +111,8 @@ textarea{width:100%;min-height:110px;border-radius:14px;border:1.5px solid var(-
 
 <!-- SIMULACRO -->
 <section id="v-sim" hidden>
-  <div class="dark" id="sim-box"></div>
+  <div class="card"><p class="kicker">/ SIMULACROS</p><h2>Practicar antes de que pase</h2><p class="muted" style="margin:0">Cada simulacro es un caso real del trabajo para resolver en equipo y con tiempo. El primero es de crisis: la caída del Home Banking.</p></div>
+  <div class="dark" id="sim-box" style="margin-top:10px"></div>
   <div class="dark" style="margin-top:10px">
     <p class="kicker">/ CASOS REALES PARA COMPARAR</p>
     <h3>Así se habló de las últimas caídas</h3>
@@ -136,7 +137,7 @@ textarea{width:100%;min-height:110px;border-radius:14px;border:1.5px solid var(-
 <nav class="tabbar" id="tabs" aria-label="Juegos">
   <button class="tab" type="button" data-v="rel" aria-pressed="true">Relevamiento</button>
   <button class="tab" type="button" data-v="rof" aria-pressed="false">Real o Fake</button>
-  <button class="tab" type="button" data-v="sim" aria-pressed="false">Simulacro de crisis</button>
+  <button class="tab" type="button" data-v="sim" aria-pressed="false">Simulacro</button>
 </nav>
 
 <script>
@@ -249,7 +250,7 @@ const mmss=s=>`${String(Math.floor(s/60)).padStart(2,"0")}:${String(s%60).padSta
 function renderSim(){
   if(!sim) nuevoSim(true);
   const done=store.get("sim-checks",[]);
-  $("sim-box").innerHTML=`<div class="alarm"><p class="kicker">/ ALERTA · SIMULACRO</p>
+  $("sim-box").innerHTML=`<div class="alarm"><p class="kicker">/ SIMULACRO 1 · CRISIS</p>
     <h2>Se cayó ${esc(sim.s)}</h2>
     <p>Afecta a <b>${esc(sim.a)}</b>, ${esc(sim.m)}. ${esc(sim.c)}</p>
     ${sim.twist?`<div class="twist">Giro: ${esc(sim.tw)}</div>`:""}</div>

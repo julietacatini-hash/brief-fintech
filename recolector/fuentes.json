@@ -451,6 +451,69 @@
       "region": "global",
       "q": "site:linkedin.com (\"diseño UX\" OR \"diseño UI\" OR \"UX writing\" OR \"sistema de diseño\" OR \"diseño de producto\") (Argentina OR México OR Colombia OR Chile OR Latam OR banco OR fintech)",
       "filtro": "tema_diseno"
+    },
+    {
+      "nombre": "Lanzamientos de apps bancarias (Google Noticias)",
+      "tipo": "google",
+      "idioma": "es",
+      "categoria": "ux",
+      "region": "ar",
+      "q": "Argentina (\"nueva app\" OR \"nueva funcionalidad\" OR \"nueva función\" OR lanza OR estrena) (homebanking OR \"app del banco\" OR billetera OR \"Mercado Pago\" OR \"Cuenta DNI\" OR \"BNA+\" OR Ualá OR \"Naranja X\") -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
+      "filtro": "tema_banca"
+    },
+    {
+      "nombre": "Reclamos y caídas de servicios (Google Noticias)",
+      "tipo": "google",
+      "idioma": "es",
+      "categoria": "ux",
+      "region": "ar",
+      "q": "Argentina (caída OR \"no funciona\" OR intermitencias OR reclamos OR usuarios) (\"Mercado Pago\" OR homebanking OR \"Cuenta DNI\" OR \"BNA+\" OR MODO OR Ualá OR cajeros OR transferencias) -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
+      "filtro": "tema_banca"
+    },
+    {
+      "nombre": "Accesibilidad e inclusión financiera (Google Noticias)",
+      "tipo": "google",
+      "idioma": "es",
+      "categoria": "ux",
+      "region": "ar",
+      "q": "Argentina (accesibilidad OR \"inclusión financiera\" OR \"adultos mayores\" OR jubilados OR \"educación financiera\") (banco OR billetera OR homebanking OR cajero) -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
+      "filtro": "tema_banca"
+    },
+    {
+      "nombre": "Pagos digitales y QR (Google Noticias)",
+      "tipo": "google",
+      "idioma": "es",
+      "categoria": "auto",
+      "region": "ar",
+      "q": "Argentina (\"pagos con QR\" OR \"QR interoperable\" OR \"pago con transferencia\" OR \"Transferencias 3.0\" OR \"tarjeta prepaga\" OR contactless OR \"pagos digitales\") -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
+      "filtro": "tema_banca"
+    },
+    {
+      "nombre": "Fintech argentinas (Google Noticias)",
+      "tipo": "google",
+      "idioma": "es",
+      "categoria": "auto",
+      "region": "ar",
+      "q": "Argentina (fintech OR neobanco OR \"banco digital\") (Ualá OR Brubank OR \"Naranja X\" OR Lemon OR Prex OR Personal Pay OR \"Mercado Pago\" OR \"Cuenta DNI\" OR Pomelo) -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
+      "filtro": "tema_banca"
+    },
+    {
+      "nombre": "Medios especializados (Google Noticias)",
+      "tipo": "google",
+      "idioma": "es",
+      "categoria": "auto",
+      "region": "ar",
+      "q": "Argentina (iProfesional OR \"Infobae\" OR \"Ámbito\" OR \"El Cronista\" OR iProUP) (fintech OR billeteras OR homebanking OR \"banca digital\") -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
+      "filtro": "tema_banca"
+    },
+    {
+      "nombre": "Seguridad y estafas digitales (Google Noticias)",
+      "tipo": "google",
+      "idioma": "es",
+      "categoria": "reg",
+      "region": "ar",
+      "q": "Argentina (alerta OR advierte OR \"nueva modalidad\") (estafa OR phishing OR \"robo de cuentas\" OR \"token\") (banco OR billetera OR \"Mercado Pago\" OR homebanking) -tasas -\"plazo fijo\" -cotización -\"dólar blue\" -\"dólar hoy\" -acciones -bonos -Milei -elecciones",
+      "filtro": "tema_banca"
     }
   ],
   "excluir": [

@@ -1,6 +1,326 @@
 {
-  "actualizado": "2026-12-18T14:59+00:00",
+  "actualizado": "2026-12-18T20:31+00:00",
   "noticias": [
+    {
+      "id": "15051e31193a",
+      "categoria": "ten",
+      "fecha": "2026-12-18T19:45+00:00",
+      "titulo": "Channels 7.5 agrega soporte para iPhone Duo y recupera pestañas",
+      "resumen": "",
+      "fuente": "9to5Mac",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZbUJOVkVxcktxOXRkeUZsdXhkWC1YZzdpMjJNWHZhYllid0pKUFI5S04wazFrR0JkbXozTjVNWmoxaV81ODZOaFh1NTNZMVNmWmZLOHhDVHUzVFVuN3FpOFpQckF1OWUxN2YtbGV5Nmc2TW4xaXpiMzBLb1k?oc=5",
+      "enlaces": [
+        {
+          "nombre": "9to5Mac",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZbUJOVkVxcktxOXRkeUZsdXhkWC1YZzdpMjJNWHZhYllid0pKUFI5S04wazFrR0JkbXozTjVNWmoxaV81ODZOaFh1NTNZMVNmWmZLOHhDVHUzVFVuN3FpOFpQckF1OWUxN2YtbGV5Nmc2TW4xaXpiMzBLb1k?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global",
+      "titulo_original": "Channels 7.5 adds iPhone Duo support and brings back tabs",
+      "idioma_original": "en"
+    },
+    {
+      "id": "b29c1110655c",
+      "categoria": "reg",
+      "fecha": "2026-12-18T19:23+00:00",
+      "titulo": "El BCRA explicitó la prohibición de capitalizar intereses en tarjetas de crédito: qué cambia para los usuarios",
+      "resumen": "",
+      "fuente": "Economis",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVjVPdkpsOElTcGRobmZtRG5YYmZtakdzUjVXel92dXU0RTBocXNpWXMydHRlSjNTQW9WWEJEb2NuRWtsSy1IZDJveWhNQnQ5X2k5REk3SzZNTlhzb29HVnZrdmtuOHF5Y2RXdUtzNFNHeVljbklRV1pxX2dWU1FKQUZyRklpbHQxLTM0bkZkVW42VWRyZ3h5Q28zd3Bockt2VHdRRA?oc=5",
+      "enlaces": [
+        {
+          "nombre": "Economis",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVjVPdkpsOElTcGRobmZtRG5YYmZtakdzUjVXel92dXU0RTBocXNpWXMydHRlSjNTQW9WWEJEb2NuRWtsSy1IZDJveWhNQnQ5X2k5REk3SzZNTlhzb29HVnZrdmtuOHF5Y2RXdUtzNFNHeVljbklRV1pxX2dWU1FKQUZyRklpbHQxLTM0bkZkVW42VWRyZ3h5Q28zd3Bockt2VHdRRA?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "ar"
+    },
+    {
+      "id": "3d91ee33fb1b",
+      "categoria": "ux",
+      "fecha": "2026-12-18T19:05+00:00",
+      "titulo": "MiniPay y Ripio darán CVU en Argentina para pasar pesos a USDT",
+      "resumen": "",
+      "fuente": "Criptoinforme",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16RVhPQjZlYjBjMFNkeno0a2Q3bDY2LWtsUXhDVnhiNlRpU1Y1NGVFM0syUTc4SnlmcW1TMVliZXItOHRqbGU4M1YwSkY3ZHhwR01RNmk2aXVZdzZmWlVCT2EwVndwcUpvd2c5YTZidWhzMmRRNW13TG1wLTZkdw?oc=5",
+      "enlaces": [
+        {
+          "nombre": "Criptoinforme",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16RVhPQjZlYjBjMFNkeno0a2Q3bDY2LWtsUXhDVnhiNlRpU1Y1NGVFM0syUTc4SnlmcW1TMVliZXItOHRqbGU4M1YwSkY3ZHhwR01RNmk2aXVZdzZmWlVCT2EwVndwcUpvd2c5YTZidWhzMmRRNW13TG1wLTZkdw?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "ar"
+    },
+    {
+      "id": "b6bb802c153a",
+      "categoria": "ux",
+      "fecha": "2026-12-18T19:03+00:00",
+      "titulo": "¿Quieres darle dinero a tus hijos sin perder el control? Así funciona la cuenta de Mercado Pago para menores de edad",
+      "resumen": "",
+      "fuente": "Milenio",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTlQtQkJCZUl1a2wzUEJaYzEyM0FmQjRGRDFRRE5GR2V1M2RoS0xZTXJyYlBabEx6X0d1M19vd2pBRklUTVNoUVp4alNOY2VOd3ExZVp0T3dDWmYtbFo5SkhRZndxVi14R0c0UkpIY0N5TTZZT1FCaGg4V3hMMkZUWWlnNXBjamMtTUdJVGtfV1p3elNpdXlqRtIBmAFBVV95cUxOdzlsM0FHX3Rhcy1vZktFTS10RnVUV0phcFZyc2h2SVpGS2MweDh1MU5FMkF1RTZ6Q2dDQWI1UDd6VTA5XzlFRjloUjFnUjRpdWZlbFVJNUdZRjFacy1ybHUxSXE5aDNsM3NWLVRPODRNSWRMTlR1OEluVU55WDVwVXEzME80bmlzNjUzcG92bjRpQUhJaU1pUw?oc=5",
+      "enlaces": [
+        {
+          "nombre": "Milenio",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTlQtQkJCZUl1a2wzUEJaYzEyM0FmQjRGRDFRRE5GR2V1M2RoS0xZTXJyYlBabEx6X0d1M19vd2pBRklUTVNoUVp4alNOY2VOd3ExZVp0T3dDWmYtbFo5SkhRZndxVi14R0c0UkpIY0N5TTZZT1FCaGg4V3hMMkZUWWlnNXBjamMtTUdJVGtfV1p3elNpdXlqRtIBmAFBVV95cUxOdzlsM0FHX3Rhcy1vZktFTS10RnVUV0phcFZyc2h2SVpGS2MweDh1MU5FMkF1RTZ6Q2dDQWI1UDd6VTA5XzlFRjloUjFnUjRpdWZlbFVJNUdZRjFacy1ybHUxSXE5aDNsM3NWLVRPODRNSWRMTlR1OEluVU55WDVwVXEzME80bmlzNjUzcG92bjRpQUhJaU1pUw?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "ar"
+    },
+    {
+      "id": "db9b767f93a5",
+      "categoria": "ten",
+      "fecha": "2026-12-18T18:30+00:00",
+      "titulo": "Samsung se saltó el modo Flex en el Galaxy Z Fold 8, pero esta aplicación no oficial lo recupera",
+      "resumen": "",
+      "fuente": "Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV2REYXQ3SVZ4VF91MFZuMEJTTGw0SURVYXN6RDRGdXdPYTNub2Z1bVI5MGNDU1d6Q3ZxUGxtMURTVW5IQ2ZSTTFIY19GVXlSeFJfMzl2ODRYV1BDR2N4NjRqUXhzME1JOFFDUVZoVUZwUWEydHlRZEdMaUhnVFl6eXRSLXhqOV9mTVE?oc=5",
+      "enlaces": [
+        {
+          "nombre": "Android Authority",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV2REYXQ3SVZ4VF91MFZuMEJTTGw0SURVYXN6RDRGdXdPYTNub2Z1bVI5MGNDU1d6Q3ZxUGxtMURTVW5IQ2ZSTTFIY19GVXlSeFJfMzl2ODRYV1BDR2N4NjRqUXhzME1JOFFDUVZoVUZwUWEydHlRZEdMaUhnVFl6eXRSLXhqOV9mTVE?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global",
+      "titulo_original": "Samsung skipped Flex Mode on the Galaxy Z Fold 8, but this unofficial app brings it back",
+      "idioma_original": "en"
+    },
+    {
+      "id": "0098f29b4660",
+      "categoria": "reg",
+      "fecha": "2026-12-18T18:24+00:00",
+      "titulo": "Fintech Talo recibe autorización del Banco Central de Argentina para ofrecer cuentas de pago y lanza nuevos productos financieros",
+      "resumen": "",
+      "fuente": "Latam Fintech Hub",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPajYxaG1KYTdjeVVSX1hVVF9DamN0b084RTlNZlZLd19BYUNnRWI1emw5ZDhxUGpZRE5WU1pOQ0FJRXVqRHc5RklqREZHT3g2bktwbTFuT05fY2JIOG9KX2ZXUnRQQ2ZKOXlKUEs3ZE9tQW50R0p5WVUzZjFwLW95bGF2ZnBubFFqUXpUY2dieFpuaXBzYy1CcHZyYXpRTGZFNVd3VmE4N3hWRUp3WUg0NThBaFFFYTdBRzJCOWlYSlVvaGdIenA2VkZpV3NsSEtydVpqZWJjSzJrYkxOdjEyczlidk1kUTBJVDllZU5TMjh5RGI3QTlVdE1R?oc=5",
+      "enlaces": [
+        {
+          "nombre": "Latam Fintech Hub",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPajYxaG1KYTdjeVVSX1hVVF9DamN0b084RTlNZlZLd19BYUNnRWI1emw5ZDhxUGpZRE5WU1pOQ0FJRXVqRHc5RklqREZHT3g2bktwbTFuT05fY2JIOG9KX2ZXUnRQQ2ZKOXlKUEs3ZE9tQW50R0p5WVUzZjFwLW95bGF2ZnBubFFqUXpUY2dieFpuaXBzYy1CcHZyYXpRTGZFNVd3VmE4N3hWRUp3WUg0NThBaFFFYTdBRzJCOWlYSlVvaGdIenA2VkZpV3NsSEtydVpqZWJjSzJrYkxOdjEyczlidk1kUTBJVDllZU5TMjh5RGI3QTlVdE1R?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "ar"
+    },
+    {
+      "id": "189eacb8a2be",
+      "categoria": "ten",
+      "fecha": "2026-12-18T18:23+00:00",
+      "titulo": "iOS 27.4 revela nuevas funciones para iPhone Duo, Siri AI y más",
+      "resumen": "iOS 27.4 debutó esta semana en versión beta con un puñado de características nuevas, pero el filtrador pdfu ha descubierto varios otros cambios en proceso como lo revela el código. Esto es lo que viene. más…",
+      "fuente": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/",
+      "enlaces": [
+        {
+          "nombre": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/",
+          "tipo": "nota"
+        },
+        {
+          "nombre": "9to5Mac",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdVd0T2hidU15UnJ0ekNoX3ZpMTN6ejZyQVlPalUydkZNbTZpeC1BLTRWU2dOeXJ0VmlsSjFDaEV1NDJXS05mN011V05oSEFVSFJaZ25zdEZYYWk2dGQzZ1ZfSkY2WVdSdHI3NFd2SnFoNjdEQ3BiQS1ZbmpZcVNEQURyQzM2RV9UYU1WZlB1dVpidGNEZUxpeFVpbw?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global",
+      "titulo_original": "iOS 27.4 reveals new features coming to iPhone Duo, Siri AI, more",
+      "idioma_original": "en"
+    },
+    {
+      "id": "fec10deb3d90",
+      "categoria": "ten",
+      "fecha": "2026-12-18T18:07+00:00",
+      "titulo": "Las actualizaciones de CarPlay siguen llegando con estas 10 aplicaciones de chatbot con IA",
+      "resumen": "Apple agregó soporte para aplicaciones de conversación basadas en voz en CarPlay con iOS 26.4. Ahora hay 10 aplicaciones de IA para iPhone que funcionan con CarPlay, incluidas tres que agregaron soporte solo este mes. más…",
+      "fuente": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/18/ai-chatbot-apps-for-carplay/",
+      "enlaces": [
+        {
+          "nombre": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/18/ai-chatbot-apps-for-carplay/",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global",
+      "titulo_original": "CarPlay upgrades keep coming with these 10 AI chatbot apps",
+      "idioma_original": "en"
+    },
+    {
+      "id": "20bed93a741c",
+      "categoria": "ten",
+      "fecha": "2026-12-18T17:46+00:00",
+      "titulo": "HoudahSpot 7.0 para Mac: búsqueda de archivos con un árbol de carpetas y filtros de columnas",
+      "resumen": "",
+      "fuente": "StreetInsider",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWWdwVTBiMFF1SVZUc0kxSkZpallvVHJsYTZwRkpWNGFNc2x2bHZ5VXBKWENTclJyZW5PYmFyYWRNWWtidVpKYTNfUTA2VUtKd2ZJbk0zUXhDMGZ6QnpYbFJJcFNlUEZ2SGFXMDcwR3lUYUFQSjB5V19OMWVlM1BkcWQzdmhuTS1QQU1wZm1oNWc1TDE5U2RrcHZJczc5MG1qdExuWnU4cGhsUkg5T3BZdjBHMkVKanhrZWpwLV9pbXJCa1MyVWc?oc=5",
+      "enlaces": [
+        {
+          "nombre": "StreetInsider",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWWdwVTBiMFF1SVZUc0kxSkZpallvVHJsYTZwRkpWNGFNc2x2bHZ5VXBKWENTclJyZW5PYmFyYWRNWWtidVpKYTNfUTA2VUtKd2ZJbk0zUXhDMGZ6QnpYbFJJcFNlUEZ2SGFXMDcwR3lUYUFQSjB5V19OMWVlM1BkcWQzdmhuTS1QQU1wZm1oNWc1TDE5U2RrcHZJczc5MG1qdExuWnU4cGhsUkg5T3BZdjBHMkVKanhrZWpwLV9pbXJCa1MyVWc?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global",
+      "titulo_original": "HoudahSpot 7.0 for Mac: File Search With a Folder Tree and Column Filters",
+      "idioma_original": "en"
+    },
+    {
+      "id": "9e6a2966e115",
+      "categoria": "reg",
+      "fecha": "2026-12-18T17:11+00:00",
+      "titulo": "Detuvieron a una mujer tras un violento robo en Tolosa: es acusada de haber recibido una transferencia",
+      "resumen": "",
+      "fuente": "0221",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOHY1dzAwZE5yTFF4b2NOUTZnUEpJeG1UajBaYTNXWklLOG5yZ0lvQkpqbDhJdVVkWmpoWFAtMkY0SEY5MXgzZ1dZM2pZaGZTeWNLak1sLWx1RGNMdFkwVnRYNkprNGlEUFJnS1ZmSkdZMnJZc180Vjl0SUxlbUI5NmZHakIxV2s1bFNnYU8zSWd1UmVuNXE5VmUxZE1wX0dpR2dRd1FneW5fZklyX1lvNms4bE85ak9TeV9aaHk1RjYwM0tUZTlMdm9TY9IB0AFBVV95cUxNUE92QWRJZDNld2xPQTcxN2h1dkhDb2s0bW1JQWRFdy1YSU1zOC02bERaNHVfUUxqQjBwckNNaE9SdnhhTmlybWdQY0JIRmV3eWxObWJLelYycHpfdkk1WHhzeDJxYXBCNFBVVFRoQXVrcVFINC1YTF82QTIwX2FsSV9vNmk3RDdnS0hQaWlEQ1RRQUtBQjgtN1ZzbXdaR2g3Z2VSRFYxQnAteC1zX1ZKdHVrLWhRZWxjX3VzMkEtUUpCcFVZTGJETUFaX3RaY0pu?oc=5",
+      "enlaces": [
+        {
+          "nombre": "0221",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOHY1dzAwZE5yTFF4b2NOUTZnUEpJeG1UajBaYTNXWklLOG5yZ0lvQkpqbDhJdVVkWmpoWFAtMkY0SEY5MXgzZ1dZM2pZaGZTeWNLak1sLWx1RGNMdFkwVnRYNkprNGlEUFJnS1ZmSkdZMnJZc180Vjl0SUxlbUI5NmZHakIxV2s1bFNnYU8zSWd1UmVuNXE5VmUxZE1wX0dpR2dRd1FneW5fZklyX1lvNms4bE85ak9TeV9aaHk1RjYwM0tUZTlMdm9TY9IB0AFBVV95cUxNUE92QWRJZDNld2xPQTcxN2h1dkhDb2s0bW1JQWRFdy1YSU1zOC02bERaNHVfUUxqQjBwckNNaE9SdnhhTmlybWdQY0JIRmV3eWxObWJLelYycHpfdkk1WHhzeDJxYXBCNFBVVFRoQXVrcVFINC1YTF82QTIwX2FsSV9vNmk3RDdnS0hQaWlEQ1RRQUtBQjgtN1ZzbXdaR2g3Z2VSRFYxQnAteC1zX1ZKdHVrLWhRZWxjX3VzMkEtUUpCcFVZTGJETUFaX3RaY0pu?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "ar"
+    },
+    {
+      "id": "f9ec000743ce",
+      "categoria": "ten",
+      "fecha": "2026-12-18T16:05+00:00",
+      "titulo": "PIPC recomienda alertas de luz y sonido para la grabación con gafas AI",
+      "resumen": "",
+      "fuente": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSDZXNWgwWDJZSnEzanRIY1NDY3FuVWxiR2d4WHh2dWYwYWdDR2MxV1pIcmNVMHJIUUxKTl9xcDZuc0Iyd3JCbXdLaU1yTXJPbXNEakZBVjhRM0dqdXBtYThwcjBLNGs3UWR2R0NKQVl3LUE0TTMteGhlR3g4cWFiVzY0cWpMV1VX?oc=5",
+      "enlaces": [
+        {
+          "nombre": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSDZXNWgwWDJZSnEzanRIY1NDY3FuVWxiR2d4WHh2dWYwYWdDR2MxV1pIcmNVMHJIUUxKTl9xcDZuc0Iyd3JCbXdLaU1yTXJPbXNEakZBVjhRM0dqdXBtYThwcjBLNGs3UWR2R0NKQVl3LUE0TTMteGhlR3g4cWFiVzY0cWpMV1VX?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global",
+      "titulo_original": "PIPC Recommends Sound and Light Alerts for AI Glasses Recording",
+      "idioma_original": "en"
+    },
+    {
+      "id": "9830302e256f",
+      "categoria": "ux",
+      "fecha": "2026-12-18T15:49+00:00",
+      "titulo": "Billetera virtual y celular: cómo cambió el entretenimiento online en Argentina",
+      "resumen": "",
+      "fuente": "Presente Noticias",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSU5HVTNfS2dWQWJKSlBSel9aYUh4bkx3eWFGdW1VOWJXT2gzb0RKZHIzZkJsRy1aQWZvdHA5bUMzb19BSWhBbnNRTUxyZDlVOVhrbXF0UndMNlFNcFlqMTZzQklwc0lTVUxMQWd2TGN5ZXRkamJjQzRtRFlyR1M0TTk4U1djVVBSdUFjSkhTMG8xTEdDc0EzdkxoYXF3TXYwYjNyWVEzQlZ3SjNfSmk4UGlwOFg1MDcxa3R1YlVJcy1STXJVaE5Ock5tblZOcHZRTXB30gHYAUFVX3lxTFBaN2NiMmVYcW0tNjNpWHQ1c3VoelR3Q29LVjdmcERWTlVFN01xeVhGNHoyeERydTNjQXV5WVUxbEdrbHV5V09sNlk5Tk1FSTNPSmJObUxlY3lxQUtDWmxNOHppakt4bHFTNlhhOVdkUi1GODdiVFlNdlBRZVY3NG1BdEczQTltWDNrQUowdWR3aHNSTGNNdXVsQ05XVnFhUFN2NkRpYjVuaTk1N1J2TDRwaHlrMjhJbDdMMGpXdXhJeS1ZWHlfM2hhUTgtUlhLemRmT1d4RWtVRg?oc=5",
+      "enlaces": [
+        {
+          "nombre": "Presente Noticias",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSU5HVTNfS2dWQWJKSlBSel9aYUh4bkx3eWFGdW1VOWJXT2gzb0RKZHIzZkJsRy1aQWZvdHA5bUMzb19BSWhBbnNRTUxyZDlVOVhrbXF0UndMNlFNcFlqMTZzQklwc0lTVUxMQWd2TGN5ZXRkamJjQzRtRFlyR1M0TTk4U1djVVBSdUFjSkhTMG8xTEdDc0EzdkxoYXF3TXYwYjNyWVEzQlZ3SjNfSmk4UGlwOFg1MDcxa3R1YlVJcy1STXJVaE5Ock5tblZOcHZRTXB30gHYAUFVX3lxTFBaN2NiMmVYcW0tNjNpWHQ1c3VoelR3Q29LVjdmcERWTlVFN01xeVhGNHoyeERydTNjQXV5WVUxbEdrbHV5V09sNlk5Tk1FSTNPSmJObUxlY3lxQUtDWmxNOHppakt4bHFTNlhhOVdkUi1GODdiVFlNdlBRZVY3NG1BdEczQTltWDNrQUowdWR3aHNSTGNNdXVsQ05XVnFhUFN2NkRpYjVuaTk1N1J2TDRwaHlrMjhJbDdMMGpXdXhJeS1ZWHlfM2hhUTgtUlhLemRmT1d4RWtVRg?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "ar"
+    },
+    {
+      "id": "a4c6dc0af277",
+      "categoria": "ux",
+      "fecha": "2026-12-18T15:39+00:00",
+      "titulo": "Transferencias de autos y motos usadas 100% remotas y digitales: cómo funcionará la nueva plataforma que lanzó el Gobierno",
+      "resumen": "",
+      "fuente": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMEJkX0F5X3RBMGlyNFZ1MWdCTkEyZ0NQZVNSLW4zMW9feGdMZDZpeF9YTnlZMU1XWGYyOG05OEJJYjNLcFFoNUI5eV9YTHNXOWlzOURxRS1RLXhrMlFtam1Fa3Q0WVp1WkdkXzFPSEdPeTJIT0JsenV0djQ2N1dYSWxPRDExbURzS1haV2RCdkhUMi1kbXQySDZBanFDc04wM2xaWG1wR213cFpfck9KTkJ6U0NqbmhPQ1AyUUIwU1lUazJpNHZFQ3hIVkpEOXZQb2NHaThqQnlDci1HSXN1NGZiU3A5dlRjMmpWblRB0gGIAkFVX3lxTFB0VmtYY203Wkoza0hkd3RyS0ozeGxGUWEzdmI2RlZoNzFERWl5Uk5PT28wRHRCcVNjQzRqaFhVaWRJR1FTVG5ydDZ3OUI2amlCbmZGbHVjVjRzVDVwZjN0SFRTYTJCb0RodndhTWpNc01Tc1ladmZfZUJzQ2d4dmpDZXZLY2JCakZBeU5BTXlTUVJpYk1DQXc0cEQxTDJVZHRGcnlidlRvWFR0QXF1cGJpODlOVmh0LU13dmJKZGZGemJ1eU4zRDB5MmoxRndkOFI2V0FHaFgtTzkxbU1SbDJ4djU4MVJ1bWhjSVY3Y0g1WmhBSGVmRUR0QzBGMmNrYjlRVVdiZ0RCeg?oc=5",
+      "enlaces": [
+        {
+          "nombre": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMEJkX0F5X3RBMGlyNFZ1MWdCTkEyZ0NQZVNSLW4zMW9feGdMZDZpeF9YTnlZMU1XWGYyOG05OEJJYjNLcFFoNUI5eV9YTHNXOWlzOURxRS1RLXhrMlFtam1Fa3Q0WVp1WkdkXzFPSEdPeTJIT0JsenV0djQ2N1dYSWxPRDExbURzS1haV2RCdkhUMi1kbXQySDZBanFDc04wM2xaWG1wR213cFpfck9KTkJ6U0NqbmhPQ1AyUUIwU1lUazJpNHZFQ3hIVkpEOXZQb2NHaThqQnlDci1HSXN1NGZiU3A5dlRjMmpWblRB0gGIAkFVX3lxTFB0VmtYY203Wkoza0hkd3RyS0ozeGxGUWEzdmI2RlZoNzFERWl5Uk5PT28wRHRCcVNjQzRqaFhVaWRJR1FTVG5ydDZ3OUI2amlCbmZGbHVjVjRzVDVwZjN0SFRTYTJCb0RodndhTWpNc01Tc1ladmZfZUJzQ2d4dmpDZXZLY2JCakZBeU5BTXlTUVJpYk1DQXc0cEQxTDJVZHRGcnlidlRvWFR0QXF1cGJpODlOVmh0LU13dmJKZGZGemJ1eU4zRDB5MmoxRndkOFI2V0FHaFgtTzkxbU1SbDJ4djU4MVJ1bWhjSVY3Y0g1WmhBSGVmRUR0QzBGMmNrYjlRVVdiZ0RCeg?oc=5",
+          "tipo": "nota"
+        },
+        {
+          "nombre": "Rosario Finanzas",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOEZKaW5PNGpKdmVKNFpUQmFYMXctNzhQaUU0SnB2MEpqcElkZzBmTmJsbjZ5YlhfS1F3RGU5eDlYeFF4S1EyaWpSa19DWFIwcC1DX2pYQS1jaE9Qd3NzU1ozTHJQSEYwd3pYZVd0MWxZbVJ4MVZFTHVCTXhOWHFGRklIV21kUjROM3REbXUtbDNJNDRHTk4xQmZfdjR0Z0g3RnRXVkpnR3JhREZIa2VKRnZCV0t5NVIwWFVNNTBZZGVxc0lXLWpIRXdhTDYtN1RhU3BDNWR2eEFJd2REZlFPbG9zUQ?oc=5",
+          "tipo": "nota"
+        },
+        {
+          "nombre": "Diario del Oeste",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVk96ZzMzMFQwVTduaWV1ZFlBS2JnU1Q1RXdnWklNd0J0bXRxNkZZTXJnYm9JLVdEd1lhSzhSRnBvN1FfNG14T0ctNXhlNkNuRnhGSDRVMHljbC1SN1B0T1MzTUNrQWFhR1BIckNqRXlCTXgyM0FKRDdHaDN4dzR0OTlMWG11d2JNdFlEakxQcFpTZzZqN1FiSXhWRFN3N3JmbWhFWU9TZUNHTG5GM2dOWHlkNzlJX2Y5a0xZWXBrRUZNLUFyRDR6Z2tTU2swMjJmNVlVNHEzOHEyVDN1NnhTbDl3YmN5YW1lVVk0?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "ar"
+    },
+    {
+      "id": "258d729ba7af",
+      "categoria": "ten",
+      "fecha": "2026-12-18T15:13+00:00",
+      "titulo": "iOS 27.3 agrega nuevas funciones en seis aplicaciones de iPhone, detalles aquí",
+      "resumen": "iOS 27.3 es una gran actualización para las nuevas funciones del iPhone, incluidas adiciones que abarcan seis aplicaciones integradas de Apple. Esto es lo nuevo. más…",
+      "fuente": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/18/ios-27-3-adds-new-features-in-six-iphone-apps-details-here/",
+      "enlaces": [
+        {
+          "nombre": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/18/ios-27-3-adds-new-features-in-six-iphone-apps-details-here/",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global",
+      "titulo_original": "iOS 27.3 adds new features in six iPhone apps, details here",
+      "idioma_original": "en"
+    },
+    {
+      "id": "b9ff6f80cdaf",
+      "categoria": "emp",
+      "fecha": "2026-12-18T15:12+00:00",
+      "titulo": "Supervisor de Captación de Clientes - Mercado Pago",
+      "resumen": "",
+      "fuente": "LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLVgzZEJTazg5UFU0X2VlSXpZQVJNMlJQOGhNdlRWeG05RzNtMVJtQmVyclFHUDNSaUhJV3RPVmpPU3A0cVhVaUluOS1vUFl6bDNmRW5wVjBUTGVqZ2FnQ2c4OXMyc3J2S2IyeTNuQU5YUjVnMnJwQVJ3UlZZdEZJQW5NZ1E0c2R1ZXYzRVBxQVdINDRtQTNiTURyeU5kRWUxV200U3NsaHR2clU4RmNjV2M4bWh2Zw?oc=5",
+      "enlaces": [
+        {
+          "nombre": "LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLVgzZEJTazg5UFU0X2VlSXpZQVJNMlJQOGhNdlRWeG05RzNtMVJtQmVyclFHUDNSaUhJV3RPVmpPU3A0cVhVaUluOS1vUFl6bDNmRW5wVjBUTGVqZ2FnQ2c4OXMyc3J2S2IyeTNuQU5YUjVnMnJwQVJ3UlZZdEZJQW5NZ1E0c2R1ZXYzRVBxQVdINDRtQTNiTURyeU5kRWUxV200U3NsaHR2clU4RmNjV2M4bWh2Zw?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "ar"
+    },
+    {
+      "id": "78870c311226",
+      "categoria": "ten",
+      "fecha": "2026-12-18T15:02+00:00",
+      "titulo": "Gujarat CM lanza GCC 2.0, políticas fintech; prevé 50.000 empleos e inversiones globales",
+      "resumen": "",
+      "fuente": "ETHRWorld",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQN3NJUGFNLUhHNU8wOUMzZUk1MGFuRTQzdzR4SU9tYUlWTVZyYlZCRHkxNVc2djRUYlhFcXBSZXVwbndLTHBlWkVPUVpxMHdJRlFlVmM5Vi1kX1pha3dHcF9qTmhCaXJrbHRwaXhyMHRzVjB5ZFVBUmdaWnlTMVdYZ1dmaENfRnJ0cE9LU2xpRndNcFJLOFE1bVE0Rm9abnQ1YnFqajF2Ml80NzZBVTljSzFXMkZjYnFVSWFEMmczOElRaU5kbEtfUFluQWsxQjBXX2pncmpxdUpfZUt6RDdrdXhEVm85UQ?oc=5",
+      "enlaces": [
+        {
+          "nombre": "ETHRWorld",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQN3NJUGFNLUhHNU8wOUMzZUk1MGFuRTQzdzR4SU9tYUlWTVZyYlZCRHkxNVc2djRUYlhFcXBSZXVwbndLTHBlWkVPUVpxMHdJRlFlVmM5Vi1kX1pha3dHcF9qTmhCaXJrbHRwaXhyMHRzVjB5ZFVBUmdaWnlTMVdYZ1dmaENfRnJ0cE9LU2xpRndNcFJLOFE1bVE0Rm9abnQ1YnFqajF2Ml80NzZBVTljSzFXMkZjYnFVSWFEMmczOElRaU5kbEtfUFluQWsxQjBXX2pncmpxdUpfZUt6RDdrdXhEVm85UQ?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global",
+      "titulo_original": "Gujarat CM launches GCC 2.0, fintech policies; eyes 50,000 jobs and global investments",
+      "idioma_original": "en"
+    },
+    {
+      "id": "ab7fd979965c",
+      "categoria": "emp",
+      "fecha": "2026-12-18T15:02+00:00",
+      "titulo": "Mastercard y Grupo Petersen amplían su alianza en Argentina",
+      "resumen": "",
+      "fuente": "Agroempresario",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHNUQ0dTRmoxRVA3UzVPbGU0MDhtUXNHNnF3di1rOFEyOWtjd3p2ZFY5ZXJjTmpiN1VXa3VGWnBmUjdpSTdBSU9IbXlSVWFEbjVDelloUjcyNUswT2JqT21WZmZPZGRxbEdlQTZmV3YyOWpyNmdtb2c3ZTNLT3F4M1k3Rzc1eG1taUxDVVBsamNXTUVLODU0TG5HVFV0RGNERVpkTERPWjd3dw?oc=5",
+      "enlaces": [
+        {
+          "nombre": "Agroempresario",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHNUQ0dTRmoxRVA3UzVPbGU0MDhtUXNHNnF3di1rOFEyOWtjd3p2ZFY5ZXJjTmpiN1VXa3VGWnBmUjdpSTdBSU9IbXlSVWFEbjVDelloUjcyNUswT2JqT21WZmZPZGRxbEdlQTZmV3YyOWpyNmdtb2c3ZTNLT3F4M1k3Rzc1eG1taUxDVVBsamNXTUVLODU0TG5HVFV0RGNERVpkTERPWjd3dw?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "ar"
+    },
     {
       "id": "30deec8f6013",
       "categoria": "ten",
@@ -19,6 +339,42 @@
       "region": "global",
       "titulo_original": "HMT policy paper – Digitisation of UK share ownership: changes to paper share certificates",
       "idioma_original": "en"
+    },
+    {
+      "id": "d302e848be48",
+      "categoria": "ten",
+      "fecha": "2026-12-18T14:46+00:00",
+      "titulo": "Microsoft finalmente trae los widgets del calendario de Outlook a la pantalla de bloqueo del iPhone",
+      "resumen": "",
+      "fuente": "Neowin",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3B0Y0lDTno5TEpPVUFNRlZkbHNZTnZxejFpejJ2eGdEdmkzWnhzXzBqcHhNT2swVTRka3VTdUY3V29TMVNmbk9mS3RUUE1tczNqX3h5SEY2dU5JMUlabG4waHA0dk9kaXZJblpQclB1M2o5cFo4ODgxNlpMMWhtVmxyUkV3WEVkWUVvMWRiQXRiem1UUHdFeHVBWWV1ZXlvb3UyOG5BaUh1T3VDU1E?oc=5",
+      "enlaces": [
+        {
+          "nombre": "Neowin",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3B0Y0lDTno5TEpPVUFNRlZkbHNZTnZxejFpejJ2eGdEdmkzWnhzXzBqcHhNT2swVTRka3VTdUY3V29TMVNmbk9mS3RUUE1tczNqX3h5SEY2dU5JMUlabG4waHA0dk9kaXZJblpQclB1M2o5cFo4ODgxNlpMMWhtVmxyUkV3WEVkWUVvMWRiQXRiem1UUHdFeHVBWWV1ZXlvb3UyOG5BaUh1T3VDU1E?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global",
+      "titulo_original": "Microsoft is finally bringing Outlook calendar widgets to the iPhone lock screen",
+      "idioma_original": "en"
+    },
+    {
+      "id": "cdda017f4ba6",
+      "categoria": "emp",
+      "fecha": "2026-12-18T14:43+00:00",
+      "titulo": "Cómo verificar tu plan Familiar de Spotify con un QR y qué pasa si no lo haces en siete días",
+      "resumen": "",
+      "fuente": "Fm Cordillerana Junin",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ0lQOGtvQWduNmZrMUdvSHhlcnJJRXJPR3k3WDJaRy1oQzZHQUxzbEEwdjNTSVBoZ1FIb2stM3Q5cXRadXREV3RFSHFqb0ZiMzlCX2NIZUFxTExQYkFMdWh0U2VodXp0TDMxT0lrOFlPNGR3WEZwVEYyTVBMUGZWX1Z0ZVJyeUZKWEJ5YlJxVWM5a3FuRDZqX0lySmxXQVBzdVVpNS1wZk83VTJmaDF2d0RKNktnd3RtRHFnZkRYQVd0LThiOUk5bmY5WlVoMVgxZndFRGN4aDU?oc=5",
+      "enlaces": [
+        {
+          "nombre": "Fm Cordillerana Junin",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ0lQOGtvQWduNmZrMUdvSHhlcnJJRXJPR3k3WDJaRy1oQzZHQUxzbEEwdjNTSVBoZ1FIb2stM3Q5cXRadXREV3RFSHFqb0ZiMzlCX2NIZUFxTExQYkFMdWh0U2VodXp0TDMxT0lrOFlPNGR3WEZwVEYyTVBMUGZWX1Z0ZVJyeUZKWEJ5YlJxVWM5a3FuRDZqX0lySmxXQVBzdVVpNS1wZk83VTJmaDF2d0RKNktnd3RtRHFnZkRYQVd0LThiOUk5bmY5WlVoMVgxZndFRGN4aDU?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "ar"
     },
     {
       "id": "f7aba1c10b4f",
@@ -57,21 +413,40 @@
       "region": "ar"
     },
     {
-      "id": "cdda017f4ba6",
-      "categoria": "emp",
-      "fecha": "2026-12-18T14:14+00:00",
-      "titulo": "Cómo verificar tu plan Familiar de Spotify con un QR y qué pasa si no lo haces en siete días",
+      "id": "dcd1bd1f9b51",
+      "categoria": "ten",
+      "fecha": "2026-12-18T14:18+00:00",
+      "titulo": "Android 17 y One UI 9 llegan a Samsung: móviles compatibles, cómo actualizar y principales novedades",
       "resumen": "",
-      "fuente": "Fm Cordillerana Junin",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ0lQOGtvQWduNmZrMUdvSHhlcnJJRXJPR3k3WDJaRy1oQzZHQUxzbEEwdjNTSVBoZ1FIb2stM3Q5cXRadXREV3RFSHFqb0ZiMzlCX2NIZUFxTExQYkFMdWh0U2VodXp0TDMxT0lrOFlPNGR3WEZwVEYyTVBMUGZWX1Z0ZVJyeUZKWEJ5YlJxVWM5a3FuRDZqX0lySmxXQVBzdVVpNS1wZk83VTJmaDF2d0RKNktnd3RtRHFnZkRYQVd0LThiOUk5bmY5WlVoMVgxZndFRGN4aDU?oc=5",
+      "fuente": "Blogthinkbig.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1RYNnZWZjRJTGgxa05OWGZ1bWoxek1MNG5EZTU2ZFhGOWo5Y1BJQklFWlV3V2xScDlXVW9vNm1LU2hzNnNtVUVFMVpaS2RqTXJNTTdQdTM1TzJhaWo4dTgxWENsUDVfVjViQ2QtaEQzdnVFYzEtNUlvbGN3cEc0WUpHNkRYRjItYzNHMzRyQ051MnlNYXBJNnMtZGd5ai1NUUE?oc=5",
       "enlaces": [
         {
-          "nombre": "Fm Cordillerana Junin",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ0lQOGtvQWduNmZrMUdvSHhlcnJJRXJPR3k3WDJaRy1oQzZHQUxzbEEwdjNTSVBoZ1FIb2stM3Q5cXRadXREV3RFSHFqb0ZiMzlCX2NIZUFxTExQYkFMdWh0U2VodXp0TDMxT0lrOFlPNGR3WEZwVEYyTVBMUGZWX1Z0ZVJyeUZKWEJ5YlJxVWM5a3FuRDZqX0lySmxXQVBzdVVpNS1wZk83VTJmaDF2d0RKNktnd3RtRHFnZkRYQVd0LThiOUk5bmY5WlVoMVgxZndFRGN4aDU?oc=5",
+          "nombre": "Blogthinkbig.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1RYNnZWZjRJTGgxa05OWGZ1bWoxek1MNG5EZTU2ZFhGOWo5Y1BJQklFWlV3V2xScDlXVW9vNm1LU2hzNnNtVUVFMVpaS2RqTXJNTTdQdTM1TzJhaWo4dTgxWENsUDVfVjViQ2QtaEQzdnVFYzEtNUlvbGN3cEc0WUpHNkRYRjItYzNHMzRyQ051MnlNYXBJNnMtZGd5ai1NUUE?oc=5",
           "tipo": "nota"
         }
       ],
-      "region": "ar"
+      "region": "global"
+    },
+    {
+      "id": "d52c28bf4f07",
+      "categoria": "ten",
+      "fecha": "2026-12-18T14:01+00:00",
+      "titulo": "¡El nuevo M5 Apple Vision Pro PUEDE haber solucionado su MAYOR problema!",
+      "resumen": "",
+      "fuente": "AppleInsider",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVnNPMHhrQlc0OGZxaDRUYUhDNW12WmxRVjlMQk05TlBrOU9abkNISkZlUnVUSGlINDkwRDJQUWFqUWZ3ZjVOaVJ4WV9qM3M1VWtycGw1ZDlfNXZUTzRUQ2ZFalYxM1RLekR4VFZqRlRIckR5UGc5eVpmNWg2YVJudTJtQ3ZGbDBWZzdSOGdGMjVEc0lOR29VUktzYw?oc=5",
+      "enlaces": [
+        {
+          "nombre": "AppleInsider",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVnNPMHhrQlc0OGZxaDRUYUhDNW12WmxRVjlMQk05TlBrOU9abkNISkZlUnVUSGlINDkwRDJQUWFqUWZ3ZjVOaVJ4WV9qM3M1VWtycGw1ZDlfNXZUTzRUQ2ZFalYxM1RLekR4VFZqRlRIckR5UGc5eVpmNWg2YVJudTJtQ3ZGbDBWZzdSOGdGMjVEc0lOR29VUktzYw?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global",
+      "titulo_original": "New M5 Apple Vision Pro MAY Have Fixed Its BIGGEST Problem!",
+      "idioma_original": "en"
     },
     {
       "id": "f94a71770872",
@@ -127,6 +502,23 @@
         }
       ],
       "region": "ar"
+    },
+    {
+      "id": "eca463ce4ff6",
+      "categoria": "ten",
+      "fecha": "2026-12-18T13:45+00:00",
+      "titulo": "You get a design system! And you get a design system! EVERYBODY GETS A DESIGN SYSTEM! Welcome to the era of a thousand generic design systems 😅",
+      "resumen": "",
+      "fuente": "LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU2c2TEtyeVRpaW9OanY3cjdCd0lPc1ZvQjVVdUxqNXdjZF82WVEzOS1fRjNZM2hScVdNYjE5NUhFcUZ1Q1NZbGtacTRyTFdxYzdNSHQ5UE13azZaNVhoSmtEREVUSzZJRWVwdTlkX0R1ck50VFBVWUpuR3BSQnZhMTJ1RUx5bHBqaU5iVVNhNGctU01VdWtaR25KV3k1WTFFZ3VBUkZjQnlmU2hOaWF2TzFqQW1aeVFvdmh6d1p0ZExKa2Eyc1BR?oc=5",
+      "enlaces": [
+        {
+          "nombre": "LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU2c2TEtyeVRpaW9OanY3cjdCd0lPc1ZvQjVVdUxqNXdjZF82WVEzOS1fRjNZM2hScVdNYjE5NUhFcUZ1Q1NZbGtacTRyTFdxYzdNSHQ5UE13azZaNVhoSmtEREVUSzZJRWVwdTlkX0R1ck50VFBVWUpuR3BSQnZhMTJ1RUx5bHBqaU5iVVNhNGctU01VdWtaR25KV3k1WTFFZ3VBUkZjQnlmU2hOaWF2TzFqQW1aeVFvdmh6d1p0ZExKa2Eyc1BR?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global"
     },
     {
       "id": "8269a88a67b9",
@@ -185,7 +577,7 @@
       "id": "94cd1371d243",
       "categoria": "ten",
       "fecha": "2026-12-18T11:56+00:00",
-      "titulo": "La vista previa del widget de Android Auto tiene una lista de invitados de seis widgets",
+      "titulo": "Android Auto’s widget preview has a six-widget guest list",
       "resumen": "",
       "fuente": "Digg",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBxbUFQSDFvaGs3dnR0MVZWSXNYdkNOZmo2Qjk4TDRLWmZBVEJnOUNqT0xpcm9TUmhERk51bEpSamt6YVp3?oc=5",
@@ -196,9 +588,7 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "Android Auto’s widget preview has a six-widget guest list",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "16708d900e9e",
@@ -350,6 +740,25 @@
       "region": "ar"
     },
     {
+      "id": "b27460195351",
+      "categoria": "ten",
+      "fecha": "2026-12-18T10:37+00:00",
+      "titulo": "Motorola vuelve a presentar su teléfono inteligente plegable de estilo ancho, que se presentará en enero durante CES 2027",
+      "resumen": "",
+      "fuente": "91Mobiles",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVllGT3BBSEJCQjFycjNFQ2hNTlFMLWlPQUtxSlFtNlkzUkFuU0E2QVZyR3Z4aWNGSUFvVHAwU1VySm8xSGRLOGt3MWR6MUJ0MUFNcUx6WEJoVVYtdkNPQW81THlWb1JBdkhaLXY4TnpjaGRQRERwbUpUODZxOXpYZVFWMTAwN1Jz0gGOAUFVX3lxTFBKczQxMUlPLUZFeXc1Y0daa1JwNHlpZDBVS0JkbS1KWXVSWlRtMDJZSTE1V2NLeE04UUYyNkxhcFZKX3VSemRWS3BheDdQTjBjeVY3NGVrZm5wbzhVOEo2MENaS21kZ2VHNVlfbUpTT2otU0tZU2loaTh0dmNiYVpzRXg3VU1NdTkxUFhSdlE?oc=5",
+      "enlaces": [
+        {
+          "nombre": "91Mobiles",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVllGT3BBSEJCQjFycjNFQ2hNTlFMLWlPQUtxSlFtNlkzUkFuU0E2QVZyR3Z4aWNGSUFvVHAwU1VySm8xSGRLOGt3MWR6MUJ0MUFNcUx6WEJoVVYtdkNPQW81THlWb1JBdkhaLXY4TnpjaGRQRERwbUpUODZxOXpYZVFWMTAwN1Jz0gGOAUFVX3lxTFBKczQxMUlPLUZFeXc1Y0daa1JwNHlpZDBVS0JkbS1KWXVSWlRtMDJZSTE1V2NLeE04UUYyNkxhcFZKX3VSemRWS3BheDdQTjBjeVY3NGVrZm5wbzhVOEo2MENaS21kZ2VHNVlfbUpTT2otU0tZU2loaTh0dmNiYVpzRXg3VU1NdTkxUFhSdlE?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global",
+      "titulo_original": "Motorola teases its wide-style foldable smartphone again, to be showcased in January during CES 2027",
+      "idioma_original": "en"
+    },
+    {
       "id": "82669685536d",
       "categoria": "ten",
       "fecha": "2026-12-18T10:37+00:00",
@@ -429,7 +838,7 @@
       "id": "6fcd0a175ef3",
       "categoria": "ten",
       "fecha": "2026-12-18T09:17+00:00",
-      "titulo": "Mashreq se asocia con Aquanow para llevar el comercio de criptomonedas a la banca móvil",
+      "titulo": "Mashreq partners with Aquanow to bring crypto trading to mobile banking",
       "resumen": "",
       "fuente": "Arabian Business",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdWU1Y1JJMDZ0eEh3OW1PT2FDbV9lS0pUYjZxZExYQnNHRjVHa2JBNVhDNWlYNkdoQzVJMVc4TmJxZUNCOWVaMjVyaDRtUXNaa0p5T1JqbUl3UTlPcUxTbm5sbXR1bDFHcG5oXzhYY0Y4VUUwQmEwZDZIQ1BYOWUyNk5fZWlveGI1R3o5eC1Gc0xHMGMzNTZDdDlEa3k5Z3V3dFlKSXE3S1NKUHdVWDJR?oc=5",
@@ -440,9 +849,7 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "Mashreq partners with Aquanow to bring crypto trading to mobile banking",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "09d2a3051fbe",
@@ -556,6 +963,25 @@
       ],
       "region": "global",
       "titulo_original": "OpenAI's Skydive gets an unofficial Android port and a smart glasses integration",
+      "idioma_original": "en"
+    },
+    {
+      "id": "413180077a7f",
+      "categoria": "ten",
+      "fecha": "2026-12-18T07:19+00:00",
+      "titulo": "iPhone Duo se lleva a casa el premio \"Teléfono del año\" de MKBHD - 9to5Mac",
+      "resumen": "",
+      "fuente": "LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRzlvMXlUb0pYbTJ5bHBQdE1WdV8ybzFFWWVYc1dBWkZOblhLQkduUnA1akNmUHZ6S1lGNlRqUy1XejlNdnNlSVhfQ3VsRkU3eVZhS0w4OV82cVEyME1WcS1yTUpBUk1UVjJwazdqcGZudEtuc1QyVHpLdm5VVms5UlJ0d3B0Nl9DVUlmV1I4VVBaR1BjbUR4dmNSY1E0bTU1eDFLU3BrT0JVbWFiOU0xWDJwUjRKd244R1JheXdn?oc=5",
+      "enlaces": [
+        {
+          "nombre": "LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRzlvMXlUb0pYbTJ5bHBQdE1WdV8ybzFFWWVYc1dBWkZOblhLQkduUnA1akNmUHZ6S1lGNlRqUy1XejlNdnNlSVhfQ3VsRkU3eVZhS0w4OV82cVEyME1WcS1yTUpBUk1UVjJwazdqcGZudEtuc1QyVHpLdm5VVms5UlJ0d3B0Nl9DVUlmV1I4VVBaR1BjbUR4dmNSY1E0bTU1eDFLU3BrT0JVbWFiOU0xWDJwUjRKd244R1JheXdn?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global",
+      "titulo_original": "iPhone Duo takes home MKBHD’s ‘Phone of the Year’ award - 9to5Mac",
       "idioma_original": "en"
     },
     {
@@ -741,6 +1167,23 @@
       "idioma_original": "en"
     },
     {
+      "id": "3f7f305f7a86",
+      "categoria": "emp",
+      "fecha": "2026-12-18T03:03+00:00",
+      "titulo": "Esquel y el Banco del Chubut lanzaron un nuevo plan de financiación para pago de tasas e impuestos",
+      "resumen": "",
+      "fuente": "El Chubut",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRTRPbkwzaGczVmJlNW5WTkczcUNMRTFSVWduZW90OVFhTGZXZklmRHF0WWVOX3lod3g2Z1B4QXltQVlEMllydndWd1VkZDRheEFLZU4waHpuMVJwRmMxVGs3SXpyaC1UQ0tyTkFaZXFUTDJyajNJRUQwVnFVYmEyQXAyZzZMbWRGSTVZU2R4WmFfU0d1a19rNDJxbXFhTHZaQVZ3ZG1icUl6WEVFTmxhcG5JRXhUbXhlMHdQaEhMOUxTN3pQUFNQNWNORDJzRXVzYzhxQURFUmFYTV8zLXRfNlAzbVhUb1U?oc=5",
+      "enlaces": [
+        {
+          "nombre": "El Chubut",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRTRPbkwzaGczVmJlNW5WTkczcUNMRTFSVWduZW90OVFhTGZXZklmRHF0WWVOX3lod3g2Z1B4QXltQVlEMllydndWd1VkZDRheEFLZU4waHpuMVJwRmMxVGs3SXpyaC1UQ0tyTkFaZXFUTDJyajNJRUQwVnFVYmEyQXAyZzZMbWRGSTVZU2R4WmFfU0d1a19rNDJxbXFhTHZaQVZ3ZG1icUl6WEVFTmxhcG5JRXhUbXhlMHdQaEhMOUxTN3pQUFNQNWNORDJzRXVzYzhxQURFUmFYTV8zLXRfNlAzbVhUb1U?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "ar"
+    },
+    {
       "id": "545dc46e6826",
       "categoria": "ten",
       "fecha": "2026-12-18T02:38+00:00",
@@ -798,6 +1241,23 @@
       "idioma_original": "en"
     },
     {
+      "id": "137f9569b121",
+      "categoria": "ten",
+      "fecha": "2026-12-18T01:30+00:00",
+      "titulo": "Android Auto estrena su gran rediseño en beta: qué cambia y qué necesitas para probarlo",
+      "resumen": "",
+      "fuente": "Arepa Tecnológica",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CQ0lQUWU5VWJKUjk3VWxEZjFDQ2tBb0VSU0hXenQ2ek1qc1FiUlhLRW9Neko2OU5uLWVaX1VVNHpTd2szaEV1eDh2LU1xeG9sM1J6WnBJa3FweHk5NEJ0MDQySmtNNUE?oc=5",
+      "enlaces": [
+        {
+          "nombre": "Arepa Tecnológica",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CQ0lQUWU5VWJKUjk3VWxEZjFDQ2tBb0VSU0hXenQ2ek1qc1FiUlhLRW9Neko2OU5uLWVaX1VVNHpTd2szaEV1eDh2LU1xeG9sM1J6WnBJa3FweHk5NEJ0MDQySmtNNUE?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global"
+    },
+    {
       "id": "f9784633a6ee",
       "categoria": "ten",
       "fecha": "2026-12-18T01:24+00:00",
@@ -845,6 +1305,11 @@
         {
           "nombre": "MacRumors",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeENhRUJsaVhaQTVzWjNxQld1WmkwREdPaC1UWXBCQ3VfNjFkdVpPT0ZMUmhyU0w5S1BWbVFCT19wRDRLd25kS3h4UjhpckQ0V3llc1ZzdXVKUXNFN2x3MjJnRjltRTdNMUtMaXFkMXRTWDRIclNndHZQRWF1MnJyZXdtaWY?oc=5",
+          "tipo": "nota"
+        },
+        {
+          "nombre": "The Mac Observer",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcy1yUnVEcGwyX0g3V0J2UVQzeXdJMUxIWU1oWHFDUk83ZmNzeXNzbDk5NlBnei1iOGhtaWIxa3UxSlA3Y3BNNEpBUmlwOHBSajkzejBoLXhFeFZGV0FIZVp2MmhWMFZPM2NVa1NiM2p3MjRjMXhpWUd4dnVROW9NSHE3bnJpaDNjMzVLb2doMF9CY0hqU0tKZFVDOA?oc=5",
           "tipo": "nota"
         }
       ],
@@ -1074,11 +1539,6 @@
           "nombre": "9to5Google",
           "url": "https://9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel/",
           "tipo": "nota"
-        },
-        {
-          "nombre": "9to5Google",
-          "url": "https://9to5google.com/2026/12/11/android-17-qpr3-beta-5-1-pixel/",
-          "tipo": "nota"
         }
       ],
       "region": "global",
@@ -1089,8 +1549,8 @@
       "id": "ce6f849957e5",
       "categoria": "ten",
       "fecha": "2026-12-17T21:13+00:00",
-      "titulo": "Cómo construimos un ecosistema de datos para agentes de IA",
-      "resumen": "Así es como rodeamos a nuestros agentes de contexto y habilidades para la ciencia de datos, haciéndolos más útiles y confiables para nuestro equipo.",
+      "titulo": "How we built a data ecosystem for AI agents",
+      "resumen": "Here’s how we surround our agents with context and skills for data science, making them more useful and trustworthy for our team.",
       "fuente": "Figma Blog",
       "url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
       "enlaces": [
@@ -1100,13 +1560,11 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "How we built a data ecosystem for AI agents",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "2456b505f264",
-      "categoria": "ux",
+      "categoria": "emp",
       "fecha": "2026-12-17T21:02+00:00",
       "titulo": "Mastercard y Banco Provincia impulsan los pagos digitales",
       "resumen": "",
@@ -1181,7 +1639,7 @@
     {
       "id": "06e5164eff66",
       "categoria": "ten",
-      "fecha": "2026-12-17T19:47+00:00",
+      "fecha": "2026-12-17T19:54+00:00",
       "titulo": "Meta lleva su agente Muse AI a las gafas inteligentes, con un par de compromisos",
       "resumen": "",
       "fuente": "Wareable",
@@ -1284,6 +1742,11 @@
           "tipo": "nota"
         },
         {
+          "nombre": "iProUP",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNVFYOTNJWTVkMkpaYXZMXzhXQU5uM1VyeWpELUREMkp3akYteEpLcEdWZ2pHRHpqRV8tc05CM1FwX1BDM0U4T2lJczJXSjN3aVBiQTFDYXhZOHBaZGRhMXNiamxzcWpISmpqaU1keERJM1M0RGFVRUFKY2FscTdfVDVZUzdrUHdRaTBOcVBjYXBZOFd2b1NpWkZJN0o2OXEydlFSQmZkT2lXRUhPZGxNRHBEbW5tYXJRaDlLOXg5RVd1V3BMeG5FZC1pY1LSAdIBQVVfeXFMTUYtRDBCZVJpR2hTN2Y3MzlOVTVZMTUyVEtWZ1dEQmdfeXVobjBDMlBuWTJnVGR6TV9rMzBSTGFGUmM0cTRucUdsX1M3SFk5eFNRS3RoTDEzMzhBX29iVjkwamVwdlEyeGQ5RFFyYXJIOFJQcHFNUDY3X2dCQU4yWVZQNGkzZXNJOHRTVnkwQUhKcXNxbmRwblp3NTVUTTNTd1ZhZ25lNlY2bWNkYTJFREJwbm5QU3ZSX1RpVXM5MC1CWmQwci1PYWhWbmRaSjBQTEJn?oc=5",
+          "tipo": "nota"
+        },
+        {
           "nombre": "Flipr.news",
           "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYV9nWTZMeU5JYjhTVVRoWU8wZ3VrVW94TURsTDB3eVh4MG1nMnZzZzlEMkNBTVpvdGUyN19LOXNtTGpmb28yVHlXakFCT2M0RGpCeTZnbmk5SFZoQW93TjVuTGxvZGFZbzBqaWp5cFdGZTdzV2doUEY0TkU4X1kwTWt6cDdQeWhRMnBjVEtva0V5Yi1telZMN0pISGVQUW1PNUNWMkV3Nkc4c0NkdXpVb2tuY0JZUUhoOTAySnlXcEpvR2M4MjV3TlhXNnlmUXFNcGkwaVV2S3BWV0o0TlBFa0JqdFp2Y2xpUC1ZVmRMd2ZzWXVfZVp3Tzg3Z0Q?oc=5",
           "tipo": "nota"
@@ -1349,7 +1812,7 @@
       "categoria": "ten",
       "fecha": "2026-12-17T18:34+00:00",
       "titulo": "macOS 27.4 beta pública 1 ya disponible, esto es lo que puede esperar",
-      "resumen": "Tras el lanzamiento de la primera versión beta para desarrolladores de macOS 27.4 el martes, Apple ahora está lanzando la actualización a los probadores beta públicos. Aquí están los detalles. más…",
+      "resumen": "Following the release of the first macOS 27.4 developer beta on Tuesday, Apple is now rolling out the update to public beta testers. Here are the details. more…",
       "fuente": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/17/macos-27-4-public-beta-1-now-available-heres-what-to-expect/",
       "enlaces": [
@@ -1405,7 +1868,7 @@
       "id": "0c3ab64da2d1",
       "categoria": "ten",
       "fecha": "2026-12-17T18:30+00:00",
-      "titulo": "Aplicaciones de iPhone Duo: más de 500.000 ahora optimizadas para la pantalla grande",
+      "titulo": "Aplicaciones de iPhone Duo: más de 500.000 ahora están optimizadas",
       "resumen": "",
       "fuente": "Techish Kenya",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMOWtkTTZJMUd1ZVNrbWJsUjdiNFZqME9iZXBGUFVFaDZBbDZoTkpmMnJ2dF9GaER5aElGZDRPVTRtSWpCVExITFItZ2FmaHp1UjNVemRINHFsWGY5VWZtb2NHZEo4Q1pLTzc5T041OFE2RXc?oc=5",
@@ -1417,7 +1880,7 @@
         }
       ],
       "region": "global",
-      "titulo_original": "iPhone Duo apps: over 500,000 now optimised for the big screen",
+      "titulo_original": "iPhone Duo apps: over 500,000 are now optimised",
       "idioma_original": "en"
     },
     {
@@ -1425,7 +1888,7 @@
       "categoria": "ten",
       "fecha": "2026-12-17T18:24+00:00",
       "titulo": "Meta abre la voz detrás de Muse a otras aplicaciones",
-      "resumen": "Meta anunció hoy que los desarrolladores ahora pueden usar el mismo modelo de voz a voz en sus propias aplicaciones. más…",
+      "resumen": "Meta announced today that developers can now use the same speech-to-speech model in their own apps. more…",
       "fuente": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers/",
       "enlaces": [
@@ -1628,7 +2091,7 @@
       "id": "79d0a38cbcd8",
       "categoria": "ten",
       "fecha": "2026-12-17T16:33+00:00",
-      "titulo": "Movimiento de dinero 2027",
+      "titulo": "Money Motion 2027",
       "resumen": "",
       "fuente": "The Recursive",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBazBqcUdGeFdwc1dOVkI3ZWZJR2FrZ19DanNfTzRKVHpXMDEwM21qMjJsSzU5bGhEbjM2ZkxsLU1YSi1sMnVLbFdnZVU5cDNjU2dPa245RWpEVGZhSlE?oc=5",
@@ -1639,9 +2102,7 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "Money Motion 2027",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "480e674a394c",
@@ -1775,6 +2236,25 @@
       "idioma_original": "en"
     },
     {
+      "id": "56e97c130ff4",
+      "categoria": "ten",
+      "fecha": "2026-12-17T15:30+00:00",
+      "titulo": "Las herramientas de diseño de IA se vuelven más baratas a medida que Canva apuesta por su asistente Cora",
+      "resumen": "",
+      "fuente": "LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV2k1MGZiT2hPNjl5eTMySlpHZ081MW5RaWhzWHRlUW8ycjd5YnlwUVdoU1BSM05HRmRvZ0prV19rYV92cGZwdzhSVllYM0VHNW5FLWtxaGw2MkludC1rWHJTNkE2cWJGeWVRY0hlWDJ1VjJzVzhHOFFNZ0hNMGFzaVVVeEpaT0tRWTR2ay1Na2w5Znc4ZE9Qd0pERnpVWEUzdWNFTFhNTXJXZU00RHg2N2JVS2gtTDZORFFJ?oc=5",
+      "enlaces": [
+        {
+          "nombre": "LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV2k1MGZiT2hPNjl5eTMySlpHZ081MW5RaWhzWHRlUW8ycjd5YnlwUVdoU1BSM05HRmRvZ0prV19rYV92cGZwdzhSVllYM0VHNW5FLWtxaGw2MkludC1rWHJTNkE2cWJGeWVRY0hlWDJ1VjJzVzhHOFFNZ0hNMGFzaVVVeEpaT0tRWTR2ay1Na2w5Znc4ZE9Qd0pERnpVWEUzdWNFTFhNTXJXZU00RHg2N2JVS2gtTDZORFFJ?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global",
+      "titulo_original": "AI Design Tools Get Cheaper as Canva Bets on Its Cora Assistant",
+      "idioma_original": "en"
+    },
+    {
       "id": "6a64d2ad3e73",
       "categoria": "emp",
       "fecha": "2026-12-17T15:29+00:00",
@@ -1809,6 +2289,23 @@
       "region": "global",
       "titulo_original": "Internal reports suggest Apple's Vision Pro is done for - GSMArena.com news",
       "idioma_original": "en"
+    },
+    {
+      "id": "a830a03da3ec",
+      "categoria": "ten",
+      "fecha": "2026-12-17T15:24+00:00",
+      "titulo": "2026 recap: ChatGPT + Claude = still confused 😂 iPhone Duo didn’t help",
+      "resumen": "",
+      "fuente": "LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZmNTM0FkVEpzY0cxbE9oZVZ3VldPd2hIRkRFN1RvWHotS1lXXzZVZjFfdHQ0czdlSzEyYy1Xck5nMVktZVZidk9QYXl5RTczUDZCS1FocDBScmJuRFdxLWw0OWdiM0p2ZFNZMzlOMTdUTUpLaklLdnVSalk1TTNiankxWEFaT2EtcGd5ZC12Q2RJNjJCbGQ5S1YzQ2lFMWtIOXBHN01jRVZfaXlDSzhtTmx6bU9LN1pKX2NfY2JvZVlYQUNiSFE?oc=5",
+      "enlaces": [
+        {
+          "nombre": "LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZmNTM0FkVEpzY0cxbE9oZVZ3VldPd2hIRkRFN1RvWHotS1lXXzZVZjFfdHQ0czdlSzEyYy1Xck5nMVktZVZidk9QYXl5RTczUDZCS1FocDBScmJuRFdxLWw0OWdiM0p2ZFNZMzlOMTdUTUpLaklLdnVSalk1TTNiankxWEFaT2EtcGd5ZC12Q2RJNjJCbGQ5S1YzQ2lFMWtIOXBHN01jRVZfaXlDSzhtTmx6bU9LN1pKX2NfY2JvZVlYQUNiSFE?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global"
     },
     {
       "id": "729788f9dc1b",
@@ -2100,25 +2597,6 @@
       "idioma_original": "en"
     },
     {
-      "id": "b4f12358c1af",
-      "categoria": "ten",
-      "fecha": "2026-12-17T13:10+00:00",
-      "titulo": "Impact Analytics mostrará cómo los minoristas pueden aumentar las ventas y la rentabilidad en la era del comercio agente en NRF 2027",
-      "resumen": "",
-      "fuente": "The Manila Times",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPLXJHMjU2NGpEV05WaUVxREtTR3ZEYzlDTjQ4WWdnUE5WY2FvTk5yYzVMQzNjTzdscjZESlRnZk84M0FjQ3FIZFRWY0puQXJqSXRnSEJ5Vm80RUYzR18xRXE4R3RUN3p0aEg0WUlVLTAtZF9zeWtuRkFkemhLemFwLXpMSjNVZVZqY1hUSFl2bnhjb253ekluZVdVa2F4bElXUGJ5VVNJWUFMcHNCWmMyTklwOEQ0RjJsNGRjUkhqRUU4Vng0ckZwRFFyVmR2R2cwaE1TTzRCZEFTLS1mWVoyWlpSZmlGWkF3Q0paR3hzbXg0dGZfc29SX0lzclkyRkFVNlRMTUpJd0VwaHh2TDJiZGpZeGNkNEJXem9LM1ZZa1E0d9IBpwJBVV95cUxPWmdTUFJhU1lIUk1sMlBxSlhpV1NTelNyOU9VSjdyNmNQcTFUMDY0ZGxpR3FCa1BPRnJpSnlhNzJkWWJTWTI0RUp1SDBUS0cyMXVkeGtPWGMyWm5nRDF4UkoxZGFyd1IxcWVHVmR6X1htbWdhdUo0S0dVLWoxYWNnMFZwbllSbkN6cmNpUjhuWjVtTHhWRVpydXEycVEzOV8wOXF4SklNb01sU3JxUXdmY1dzOHBDZFkyeTBOZVBfcEJndWYwRmcxN1kwUGM0Vm1yQWkxeHFOLUdBYUlVU1dBSnZobzVtcVRMRUZfYy12YVZvSnRrTlhCRWxXWU0zWXJ0NnpnUE5yYjVES3RSOEE3anlaVG9VR25YVWVucktKQ3N2Wkw5LUhz?oc=5",
-      "enlaces": [
-        {
-          "nombre": "The Manila Times",
-          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPLXJHMjU2NGpEV05WaUVxREtTR3ZEYzlDTjQ4WWdnUE5WY2FvTk5yYzVMQzNjTzdscjZESlRnZk84M0FjQ3FIZFRWY0puQXJqSXRnSEJ5Vm80RUYzR18xRXE4R3RUN3p0aEg0WUlVLTAtZF9zeWtuRkFkemhLemFwLXpMSjNVZVZqY1hUSFl2bnhjb253ekluZVdVa2F4bElXUGJ5VVNJWUFMcHNCWmMyTklwOEQ0RjJsNGRjUkhqRUU4Vng0ckZwRFFyVmR2R2cwaE1TTzRCZEFTLS1mWVoyWlpSZmlGWkF3Q0paR3hzbXg0dGZfc29SX0lzclkyRkFVNlRMTUpJd0VwaHh2TDJiZGpZeGNkNEJXem9LM1ZZa1E0d9IBpwJBVV95cUxPWmdTUFJhU1lIUk1sMlBxSlhpV1NTelNyOU9VSjdyNmNQcTFUMDY0ZGxpR3FCa1BPRnJpSnlhNzJkWWJTWTI0RUp1SDBUS0cyMXVkeGtPWGMyWm5nRDF4UkoxZGFyd1IxcWVHVmR6X1htbWdhdUo0S0dVLWoxYWNnMFZwbllSbkN6cmNpUjhuWjVtTHhWRVpydXEycVEzOV8wOXF4SklNb01sU3JxUXdmY1dzOHBDZFkyeTBOZVBfcEJndWYwRmcxN1kwUGM0Vm1yQWkxeHFOLUdBYUlVU1dBSnZobzVtcVRMRUZfYy12YVZvSnRrTlhCRWxXWU0zWXJ0NnpnUE5yYjVES3RSOEE3anlaVG9VR25YVWVucktKQ3N2Wkw5LUhz?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "Impact Analytics to Showcase How Retailers Can Increase Sales and Profitability in the Era of Agentic Commerce at NRF 2027",
-      "idioma_original": "en"
-    },
-    {
       "id": "d1193b87cd52",
       "categoria": "ten",
       "fecha": "2026-12-17T13:10+00:00",
@@ -2138,21 +2616,23 @@
       "idioma_original": "en"
     },
     {
-      "id": "dcd1bd1f9b51",
+      "id": "b4f12358c1af",
       "categoria": "ten",
-      "fecha": "2026-12-17T12:46+00:00",
-      "titulo": "Android 17 y One UI 9 llegan a Samsung: móviles compatibles, cómo actualizar y principales novedades",
+      "fecha": "2026-12-17T13:10+00:00",
+      "titulo": "Impact Analytics mostrará cómo los minoristas pueden aumentar las ventas y la rentabilidad en la era del comercio agente en NRF 2027",
       "resumen": "",
-      "fuente": "Blogthinkbig.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1RYNnZWZjRJTGgxa05OWGZ1bWoxek1MNG5EZTU2ZFhGOWo5Y1BJQklFWlV3V2xScDlXVW9vNm1LU2hzNnNtVUVFMVpaS2RqTXJNTTdQdTM1TzJhaWo4dTgxWENsUDVfVjViQ2QtaEQzdnVFYzEtNUlvbGN3cEc0WUpHNkRYRjItYzNHMzRyQ051MnlNYXBJNnMtZGd5ai1NUUE?oc=5",
+      "fuente": "The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPLXJHMjU2NGpEV05WaUVxREtTR3ZEYzlDTjQ4WWdnUE5WY2FvTk5yYzVMQzNjTzdscjZESlRnZk84M0FjQ3FIZFRWY0puQXJqSXRnSEJ5Vm80RUYzR18xRXE4R3RUN3p0aEg0WUlVLTAtZF9zeWtuRkFkemhLemFwLXpMSjNVZVZqY1hUSFl2bnhjb253ekluZVdVa2F4bElXUGJ5VVNJWUFMcHNCWmMyTklwOEQ0RjJsNGRjUkhqRUU4Vng0ckZwRFFyVmR2R2cwaE1TTzRCZEFTLS1mWVoyWlpSZmlGWkF3Q0paR3hzbXg0dGZfc29SX0lzclkyRkFVNlRMTUpJd0VwaHh2TDJiZGpZeGNkNEJXem9LM1ZZa1E0d9IBpwJBVV95cUxPWmdTUFJhU1lIUk1sMlBxSlhpV1NTelNyOU9VSjdyNmNQcTFUMDY0ZGxpR3FCa1BPRnJpSnlhNzJkWWJTWTI0RUp1SDBUS0cyMXVkeGtPWGMyWm5nRDF4UkoxZGFyd1IxcWVHVmR6X1htbWdhdUo0S0dVLWoxYWNnMFZwbllSbkN6cmNpUjhuWjVtTHhWRVpydXEycVEzOV8wOXF4SklNb01sU3JxUXdmY1dzOHBDZFkyeTBOZVBfcEJndWYwRmcxN1kwUGM0Vm1yQWkxeHFOLUdBYUlVU1dBSnZobzVtcVRMRUZfYy12YVZvSnRrTlhCRWxXWU0zWXJ0NnpnUE5yYjVES3RSOEE3anlaVG9VR25YVWVucktKQ3N2Wkw5LUhz?oc=5",
       "enlaces": [
         {
-          "nombre": "Blogthinkbig.com",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1RYNnZWZjRJTGgxa05OWGZ1bWoxek1MNG5EZTU2ZFhGOWo5Y1BJQklFWlV3V2xScDlXVW9vNm1LU2hzNnNtVUVFMVpaS2RqTXJNTTdQdTM1TzJhaWo4dTgxWENsUDVfVjViQ2QtaEQzdnVFYzEtNUlvbGN3cEc0WUpHNkRYRjItYzNHMzRyQ051MnlNYXBJNnMtZGd5ai1NUUE?oc=5",
+          "nombre": "The Manila Times",
+          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPLXJHMjU2NGpEV05WaUVxREtTR3ZEYzlDTjQ4WWdnUE5WY2FvTk5yYzVMQzNjTzdscjZESlRnZk84M0FjQ3FIZFRWY0puQXJqSXRnSEJ5Vm80RUYzR18xRXE4R3RUN3p0aEg0WUlVLTAtZF9zeWtuRkFkemhLemFwLXpMSjNVZVZqY1hUSFl2bnhjb253ekluZVdVa2F4bElXUGJ5VVNJWUFMcHNCWmMyTklwOEQ0RjJsNGRjUkhqRUU4Vng0ckZwRFFyVmR2R2cwaE1TTzRCZEFTLS1mWVoyWlpSZmlGWkF3Q0paR3hzbXg0dGZfc29SX0lzclkyRkFVNlRMTUpJd0VwaHh2TDJiZGpZeGNkNEJXem9LM1ZZa1E0d9IBpwJBVV95cUxPWmdTUFJhU1lIUk1sMlBxSlhpV1NTelNyOU9VSjdyNmNQcTFUMDY0ZGxpR3FCa1BPRnJpSnlhNzJkWWJTWTI0RUp1SDBUS0cyMXVkeGtPWGMyWm5nRDF4UkoxZGFyd1IxcWVHVmR6X1htbWdhdUo0S0dVLWoxYWNnMFZwbllSbkN6cmNpUjhuWjVtTHhWRVpydXEycVEzOV8wOXF4SklNb01sU3JxUXdmY1dzOHBDZFkyeTBOZVBfcEJndWYwRmcxN1kwUGM0Vm1yQWkxeHFOLUdBYUlVU1dBSnZobzVtcVRMRUZfYy12YVZvSnRrTlhCRWxXWU0zWXJ0NnpnUE5yYjVES3RSOEE3anlaVG9VR25YVWVucktKQ3N2Wkw5LUhz?oc=5",
           "tipo": "nota"
         }
       ],
-      "region": "global"
+      "region": "global",
+      "titulo_original": "Impact Analytics to Showcase How Retailers Can Increase Sales and Profitability in the Era of Agentic Commerce at NRF 2027",
+      "idioma_original": "en"
     },
     {
       "id": "192cdacc0f2d",
@@ -2354,6 +2834,30 @@
       "idioma_original": "en"
     },
     {
+      "id": "1f095a246e87",
+      "categoria": "ten",
+      "fecha": "2026-12-17T11:30+00:00",
+      "titulo": "Mizan: un sistema de diseño, de Figma a la producción",
+      "resumen": "",
+      "fuente": "LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOODQ5UE9KTUkxSDZyMk1meEk3ME1xWDNmbUxNZmNBWlAzR0VzdjRwamFMejdycXQ1N1pSeVVoZUd0RUdFOHJQNDRUYk1rbk85OWFiWHZIM05YZ0ZRQXZJT1F5a2xVLVRyMWJYbnJyLThzYzRkclBXUm9JRUluS1h4YUlVcHJwdWExRWlPZkhXQnRZZw?oc=5",
+      "enlaces": [
+        {
+          "nombre": "LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOODQ5UE9KTUkxSDZyMk1meEk3ME1xWDNmbUxNZmNBWlAzR0VzdjRwamFMejdycXQ1N1pSeVVoZUd0RUdFOHJQNDRUYk1rbk85OWFiWHZIM05YZ0ZRQXZJT1F5a2xVLVRyMWJYbnJyLThzYzRkclBXUm9JRUluS1h4YUlVcHJwdWExRWlPZkhXQnRZZw?oc=5",
+          "tipo": "nota"
+        },
+        {
+          "nombre": "LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYmMzUWs1cHBoNERSZ01iR0tYSk9TM0VuQUd1N2NocjJrLUhJeHU0UGJJUXhPaGI5NXdldkhmZzBaMEpHc0NodTdwdEFyZElnWjEyV2tvRTFXS0tWRU5POWRaaXNIMG4tRkhJLUpfT0NUcmpOWGNyeVE0WEhZb1k0YzVBZnh3b21QbDJKUW1yY2I3UmVmb2FVTmVMMTJ1UWtvQUV5UnV0Ti1CR3BUZlI0dkFxXzZ2cV9LZEd3?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global",
+      "titulo_original": "Mizan: One Design System, From Figma to Production",
+      "idioma_original": "en"
+    },
+    {
       "id": "b93a3ce9b75a",
       "categoria": "ten",
       "fecha": "2026-12-17T11:30+00:00",
@@ -2397,42 +2901,6 @@
       "idioma_original": "en"
     },
     {
-      "id": "b5afa50b72eb",
-      "categoria": "ten",
-      "fecha": "2026-12-17T11:12+00:00",
-      "titulo": "Dispositivo HTC Wearable AI 004 visto en la FCC que revela diseño y especificaciones",
-      "resumen": "",
-      "fuente": "hi-Tech.ua",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcG9jTExBWnp4aDhvVnZKak8wTWlydjVCdjM3Y0JHblUtWVpIbzdGd2JsRWN4VlpGVVRTNFFKOHFBd244amZmUmhrR0wxZ3NaQk9oSGRfOUtGU1VoSjR0a3Vta2w0Q2hjMXRIUnhhS3lGQXJDWGY4ZnFvZ2FBVnh2UGpwVkVxQVpnR3pMWkoyNmctdGFuOUE?oc=5",
-      "enlaces": [
-        {
-          "nombre": "hi-Tech.ua",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcG9jTExBWnp4aDhvVnZKak8wTWlydjVCdjM3Y0JHblUtWVpIbzdGd2JsRWN4VlpGVVRTNFFKOHFBd244amZmUmhrR0wxZ3NaQk9oSGRfOUtGU1VoSjR0a3Vta2w0Q2hjMXRIUnhhS3lGQXJDWGY4ZnFvZ2FBVnh2UGpwVkVxQVpnR3pMWkoyNmctdGFuOUE?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "HTC Wearable AI Device 004 Spotted at FCC Revealing Design and Specs",
-      "idioma_original": "en"
-    },
-    {
-      "id": "b89000a858d0",
-      "categoria": "ten",
-      "fecha": "2026-12-17T10:49+00:00",
-      "titulo": "El secreto detrás del pliegue que desaparece en el iPhone Duo: Detrás de cámaras de la entrevista con John Ternus",
-      "resumen": "",
-      "fuente": "آي-فون إسلام",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOd05sb3o2QkhwWUowcmU2M2M3VVpNcUNfYk9wN21JMG5jTF92MFVoU2hrX2xtVUR4UHp6RUs0cERTbERoNkdKbFg2RW5TV29jMVNicVJuYmRaMjYyajdTVHZhbXpINzJyclVZZXBvYWswa0pKbnAxTEI5NlVjR1p4WUN5dWJVcEF2TDFJU045cjBlenFsdnBkTlpkQmhvaGw2OFpmclhKUUI0R3RmNktjVkZZSXh3cnVYRVdBY3I4SUljaWo0WVVDYS1tdGFxN2pGbDB3eThYOHF1V0wyaVdUMjlhUi16SWVtNGg3MUFKRkM4bWVHeE1F?oc=5",
-      "enlaces": [
-        {
-          "nombre": "آي-فون إسلام",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOd05sb3o2QkhwWUowcmU2M2M3VVpNcUNfYk9wN21JMG5jTF92MFVoU2hrX2xtVUR4UHp6RUs0cERTbERoNkdKbFg2RW5TV29jMVNicVJuYmRaMjYyajdTVHZhbXpINzJyclVZZXBvYWswa0pKbnAxTEI5NlVjR1p4WUN5dWJVcEF2TDFJU045cjBlenFsdnBkTlpkQmhvaGw2OFpmclhKUUI0R3RmNktjVkZZSXh3cnVYRVdBY3I4SUljaWo0WVVDYS1tdGFxN2pGbDB3eThYOHF1V0wyaVdUMjlhUi16SWVtNGg3MUFKRkM4bWVHeE1F?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global"
-    },
-    {
       "id": "178ebb467646",
       "categoria": "reg",
       "fecha": "2026-12-17T10:43+00:00",
@@ -2448,112 +2916,6 @@
         }
       ],
       "region": "ar"
-    },
-    {
-      "id": "f5c3ac2f8e9a",
-      "categoria": "ten",
-      "fecha": "2026-12-17T10:30+00:00",
-      "titulo": "Los agentes de IA podrían ser \"completamente transformadores\" para la arquitectura y la construcción",
-      "resumen": "",
-      "fuente": "Dezeen",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xSmgzZ0xOOUh1cnMyQmhjU2pMNWdWTjZFeDhFWHpUTXZXZnBqTE1LanpBcUVDTFRFb2lRdlhQZzU5ZDFURVd6REVycDU3OGNXNHZhUU04OXdTa0haRzBtdkJuNVZoNlVZcjB4cm9TMEQ?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Dezeen",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xSmgzZ0xOOUh1cnMyQmhjU2pMNWdWTjZFeDhFWHpUTXZXZnBqTE1LanpBcUVDTFRFb2lRdlhQZzU5ZDFURVd6REVycDU3OGNXNHZhUU04OXdTa0haRzBtdkJuNVZoNlVZcjB4cm9TMEQ?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "AI agents could be \"completely transformative\" for architecture and construction",
-      "idioma_original": "en"
-    },
-    {
-      "id": "b6a0b7a5d20b",
-      "categoria": "ten",
-      "fecha": "2026-12-17T10:04+00:00",
-      "titulo": "Samsung Galaxy Z TriFold 2 podría incorporar una nueva pantalla plegable todavía más grande",
-      "resumen": "",
-      "fuente": "Computer Hoy",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSFlGOE80bEt3ZnNINDJrMmotUTFZM1JYUk54RFY5eTlMRmx4WHZKWkZBZEo3VzVYdUozUFRZdEdEQ2Z1ZGtrekxab0F1Qm5WM3dZbHI2TE84cjV4XzBCUEItQWMyTkNsYXBqQlBQckxSYjc0aHdrSEVOVzM4YkdDN0FMV3JwdXFQMlhWOXJ1cGl1b01DUVZtWFo4c2UyY1BZTmNuMk9ZSlFEU0U3cVpMd0tWNFNWakJ0Z0N3QndCNXJZd1dsQzBPRWUxUVpTeTdVSTM2dVBsTGc2bF9tUnNRLQ?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Computer Hoy",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSFlGOE80bEt3ZnNINDJrMmotUTFZM1JYUk54RFY5eTlMRmx4WHZKWkZBZEo3VzVYdUozUFRZdEdEQ2Z1ZGtrekxab0F1Qm5WM3dZbHI2TE84cjV4XzBCUEItQWMyTkNsYXBqQlBQckxSYjc0aHdrSEVOVzM4YkdDN0FMV3JwdXFQMlhWOXJ1cGl1b01DUVZtWFo4c2UyY1BZTmNuMk9ZSlFEU0U3cVpMd0tWNFNWakJ0Z0N3QndCNXJZd1dsQzBPRWUxUVpTeTdVSTM2dVBsTGc2bF9tUnNRLQ?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global"
-    },
-    {
-      "id": "20c7a42f588e",
-      "categoria": "ten",
-      "fecha": "2026-12-17T10:02+00:00",
-      "titulo": "Motorola responde al iPhone Duo y al Galaxy Z Fold8: todo lo que sabemos del motorola razr flex 27",
-      "resumen": "",
-      "fuente": "El Nacional.cat",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcWREYmdPY28xNjJjS2poTVNlbjhXcHdidFdqcnhibUV3SnI3SWV3TWZjV3dlV21hZThHdUV3OG83ck16ZFFDakMta0pnUUcyeFcwWFJLdFd0VGZKSzRDZ2NvYnVxNERla0NCV3VIQzJhQ3ZTb0d0WHA4ZUprcUpBa0ZrMGdNd25teXoyMlZBOGtyQVVRa3VBb3g0QlpwMUEtcXpyVTlkVnFJa3Y1Q1dyNzBobXg2Q09lSERGdUJsRTRnQ255emdEcVJoWDR5V2s?oc=5",
-      "enlaces": [
-        {
-          "nombre": "El Nacional.cat",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcWREYmdPY28xNjJjS2poTVNlbjhXcHdidFdqcnhibUV3SnI3SWV3TWZjV3dlV21hZThHdUV3OG83ck16ZFFDakMta0pnUUcyeFcwWFJLdFd0VGZKSzRDZ2NvYnVxNERla0NCV3VIQzJhQ3ZTb0d0WHA4ZUprcUpBa0ZrMGdNd25teXoyMlZBOGtyQVVRa3VBb3g0QlpwMUEtcXpyVTlkVnFJa3Y1Q1dyNzBobXg2Q09lSERGdUJsRTRnQ255emdEcVJoWDR5V2s?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global"
-    },
-    {
-      "id": "7557ae27d126",
-      "categoria": "ten",
-      "fecha": "2026-12-17T10:00+00:00",
-      "titulo": "Jody rediseña su producto con un flujo de trabajo compartido entre diseño, cliente e IA",
-      "resumen": "",
-      "fuente": "Foro3D",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONlJUekhIYjFOM09td2xpX1VOODRobzZyNDF5OTRUZWJ3ejQ5Vkg1Ny1wS3VPX184NW5XRHZlMTB6Y0tpMjJiU0pnOFRQQWRNeXpza0VoNG82eWxzaVBpVDFDWFdFcjdfZVRfVXpvakFwZWRmUTA2U3c3R2M2QWRBc1o3N2gwbDZBa3loSHhYNFdIeEluRHdqNXJRWjcwZ1dFNzNQbGJCVVJWOUVaOUE?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Foro3D",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONlJUekhIYjFOM09td2xpX1VOODRobzZyNDF5OTRUZWJ3ejQ5Vkg1Ny1wS3VPX184NW5XRHZlMTB6Y0tpMjJiU0pnOFRQQWRNeXpza0VoNG82eWxzaVBpVDFDWFdFcjdfZVRfVXpvakFwZWRmUTA2U3c3R2M2QWRBc1o3N2gwbDZBa3loSHhYNFdIeEluRHdqNXJRWjcwZ1dFNzNQbGJCVVJWOUVaOUE?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global"
-    },
-    {
-      "id": "8a139af48baa",
-      "categoria": "ten",
-      "fecha": "2026-12-17T10:00+00:00",
-      "titulo": "Android Auto recibe Dolby Atmos de forma discreta junto a su interfaz Material 3 Expressive",
-      "resumen": "",
-      "fuente": "Foro3D",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZngzYVg1NU56TWNFMGw0Z1M2ajVfZTJRZG9UYVJaYklpOTdqVU1vTWtoSnpHV0xxOWxWWUVFLVRGSnJzd3QzRGFHSHhOZ1NCU1JqUEY0VUxHRjNzX2wtUEVLLXNqd1htNUVOM2RkYWtOOU9vdEJjU2ZEN3Ffc216d3BkWk10dW9uZS1tNG1pNGpPYzJzc28zMTczd1VGZ0tEbDFyWkZTQWI5dHZ5?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Foro3D",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZngzYVg1NU56TWNFMGw0Z1M2ajVfZTJRZG9UYVJaYklpOTdqVU1vTWtoSnpHV0xxOWxWWUVFLVRGSnJzd3QzRGFHSHhOZ1NCU1JqUEY0VUxHRjNzX2wtUEVLLXNqd1htNUVOM2RkYWtOOU9vdEJjU2ZEN3Ffc216d3BkWk10dW9uZS1tNG1pNGpPYzJzc28zMTczd1VGZ0tEbDFyWkZTQWI5dHZ5?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global"
-    },
-    {
-      "id": "150a920ea744",
-      "categoria": "ten",
-      "fecha": "2026-12-17T09:44+00:00",
-      "titulo": "iPhone Duo vs Samsung Galaxy Z Fold8: ¿Cuál es mejor para la productividad y la multitarea?",
-      "resumen": "",
-      "fuente": "MySmartPrice",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZTM5UWFacmhhcTlVekxNcW51NkdRYi1uVnR6amI1cFU2QWtJVUNHRm5oWG5Ka29IRHRQRG52ZHYwZ1MxYUJ3bkFNZ2xmR0lNbUZhZl9xNUlCb1pVSlNqWDEzbUdIdDlqSTdfcVc1LXRabWotRnEwbEdZaXJKMmdyWlBBaDUySmJTUHU4VkR4UDBWc0NyenQyY2d6aU1odUZSX21kSnc0cXhMcklwaFQ0YnVZNGJweW55a2VnUTNydEt1aDEwV2hSZFptT0xVOWM4Q0dvWVNnUWlnNmtW0gHiAUFVX3lxTE8ydXM5c3RGdUZMSnUwbzVFVERQaEN1cTFscnVuQ1FNay10SFBScm9mUU9BbExyY1lRZU5XS2RmRHpub2Q4VlVuWlB3UDk5WkFYd19Cd2tQa0xuLVFyWElNbDMxWUZZVWNLZWV5RUZWakdsYlY1ZWNCNFJJMVB3X3FkQzIzY1Nha2taXzU5Q0hZazVBNmhHT29icFM1aTBZSjc1Q3dxZ0lSVFUzcDVxb3VpOS05ZTk4b2xRUFBvV3AyVHNQbGM2Qm0zMEdmUV96QUJhU2p0cGdsVEMyQTl2TDQxR2c?oc=5",
-      "enlaces": [
-        {
-          "nombre": "MySmartPrice",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZTM5UWFacmhhcTlVekxNcW51NkdRYi1uVnR6amI1cFU2QWtJVUNHRm5oWG5Ka29IRHRQRG52ZHYwZ1MxYUJ3bkFNZ2xmR0lNbUZhZl9xNUlCb1pVSlNqWDEzbUdIdDlqSTdfcVc1LXRabWotRnEwbEdZaXJKMmdyWlBBaDUySmJTUHU4VkR4UDBWc0NyenQyY2d6aU1odUZSX21kSnc0cXhMcklwaFQ0YnVZNGJweW55a2VnUTNydEt1aDEwV2hSZFptT0xVOWM4Q0dvWVNnUWlnNmtW0gHiAUFVX3lxTE8ydXM5c3RGdUZMSnUwbzVFVERQaEN1cTFscnVuQ1FNay10SFBScm9mUU9BbExyY1lRZU5XS2RmRHpub2Q4VlVuWlB3UDk5WkFYd19Cd2tQa0xuLVFyWElNbDMxWUZZVWNLZWV5RUZWakdsYlY1ZWNCNFJJMVB3X3FkQzIzY1Nha2taXzU5Q0hZazVBNmhHT29icFM1aTBZSjc1Q3dxZ0lSVFUzcDVxb3VpOS05ZTk4b2xRUFBvV3AyVHNQbGM2Qm0zMEdmUV96QUJhU2p0cGdsVEMyQTl2TDQxR2c?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "iPhone Duo vs Samsung Galaxy Z Fold8: Which Is Better for Productivity and Multitasking?",
-      "idioma_original": "en"
     },
     {
       "id": "1c08e6e6c000",
@@ -2588,184 +2950,6 @@
         }
       ],
       "region": "ar"
-    },
-    {
-      "id": "df8a93762ec1",
-      "categoria": "ten",
-      "fecha": "2026-12-17T09:12+00:00",
-      "titulo": "La mayoría de las organizaciones tienen pautas de marca. Creemos que también necesitan un sistema de diseño. iHorizons presenta la entrega Design System-First. En los grandes proyectos de transformación digital, ahora comenzamos por construir un diseño...",
-      "resumen": "",
-      "fuente": "LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTi1vRjg2czZwMjkxVWJTM0Jnem1KWmVTVjhXaVdUR1k4TTV4TGE1TDNvUE5YMlk1NER4Ym1rcDNXTnhCdmhpa3hLS1ptTHNzMWFIbWNtUWswMEVEWmlxeHBubWhVdVlFZEFEMXQyRGRoSWlHOGhSeXY1SklOVzdyelNoOG5va0c0NHRicTluOGdwWlVob1BReEpwX3FEaXNDMU8wcjFHc2Ruay03TTYwekYyQWY2d3JpWmlSYlB6cmZxSW9ORVFzMw?oc=5",
-      "enlaces": [
-        {
-          "nombre": "LinkedIn",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTi1vRjg2czZwMjkxVWJTM0Jnem1KWmVTVjhXaVdUR1k4TTV4TGE1TDNvUE5YMlk1NER4Ym1rcDNXTnhCdmhpa3hLS1ptTHNzMWFIbWNtUWswMEVEWmlxeHBubWhVdVlFZEFEMXQyRGRoSWlHOGhSeXY1SklOVzdyelNoOG5va0c0NHRicTluOGdwWlVob1BReEpwX3FEaXNDMU8wcjFHc2Ruay03TTYwekYyQWY2d3JpWmlSYlB6cmZxSW9ORVFzMw?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "Most organizations have brand guidelines. We believe they also need a design system. iHorizons is introducing Design System-First delivery. On major digital transformation projects, we now begin by building a design…",
-      "idioma_original": "en"
-    },
-    {
-      "id": "e70f3eebcd18",
-      "categoria": "ten",
-      "fecha": "2026-12-17T09:00+00:00",
-      "titulo": "La actualización a One UI 9.5 del Galaxy S24 se acerca con un firmware sin publicar",
-      "resumen": "",
-      "fuente": "Hardware Premium",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1Y2U1B1c2ZaWHlJcWJ1UnVlVnluUUttcFExX3BoYlRQWmZkSVZ6Ymh4RUlXNVQ3WmlkTkpINXdzUDgwUWhlZHZCUTd2ZGhwRk8waGdWMUlxQlYtMVYycTA2bGN1THRYcjYwYUloQUNVZUtpbmUwdHM3aDVPVFlGRklzRWdRX0NrOGNST1BqV2pxMDBkZ0E?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Hardware Premium",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1Y2U1B1c2ZaWHlJcWJ1UnVlVnluUUttcFExX3BoYlRQWmZkSVZ6Ymh4RUlXNVQ3WmlkTkpINXdzUDgwUWhlZHZCUTd2ZGhwRk8waGdWMUlxQlYtMVYycTA2bGN1THRYcjYwYUloQUNVZUtpbmUwdHM3aDVPVFlGRklzRWdRX0NrOGNST1BqV2pxMDBkZ0E?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global"
-    },
-    {
-      "id": "e5f8bc9fc9cb",
-      "categoria": "ten",
-      "fecha": "2026-12-17T08:58+00:00",
-      "titulo": "Google restaura la pestaña Contactos en su aplicación Teléfono",
-      "resumen": "",
-      "fuente": "KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUJqcnhqUzNka3J4U0RnRV9KcFY2VEZJbkkxQW1BekpfeFRwN096YnNIenpSdFJYcng4cVU5Z0dJNHBPdlFFMWF0OWh5TVJkTE1ra1ZqYmI1VFdCb0N4Rm04ZzhZbFVJeU5sM3k2RmlIbm95NzR2cXVXUXpkWVFXZWVfcTgtUnFxVURqMmh3MEU0YXBtdFZMNV9zRWFYM3BSa0E5RXRxVlJ4enhhMUNjZXpSWF9EanRxSHpOX3dn?oc=5",
-      "enlaces": [
-        {
-          "nombre": "KarloBag.eu",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUJqcnhqUzNka3J4U0RnRV9KcFY2VEZJbkkxQW1BekpfeFRwN096YnNIenpSdFJYcng4cVU5Z0dJNHBPdlFFMWF0OWh5TVJkTE1ra1ZqYmI1VFdCb0N4Rm04ZzhZbFVJeU5sM3k2RmlIbm95NzR2cXVXUXpkWVFXZWVfcTgtUnFxVURqMmh3MEU0YXBtdFZMNV9zRWFYM3BSa0E5RXRxVlJ4enhhMUNjZXpSWF9EanRxSHpOX3dn?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "Google restores the Contacts tab in its Phone app",
-      "idioma_original": "en"
-    },
-    {
-      "id": "fe690c0f3a38",
-      "categoria": "ten",
-      "fecha": "2026-12-17T08:41+00:00",
-      "titulo": "Primer vistazo al iPhone Ultra Fold: Apple elige un diseño \"ancho\" para innovar y crear el dispositivo híbrido perfecto.",
-      "resumen": "",
-      "fuente": "آي-فون إسلام",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWFpETm9tTFlXVXdEQmhYZ29KVVBMdXo0aDdVUEJDazdPQnZwX0pjUm9LT1lwTktLc0d3eWx1N0U4WERqREVfQmVTZVlTcUwySGZxYm1IajMtVWFMTjQ2SExobUx3WE5oaGh1eC0yS2ZEUlM1NGhadGV2S3J5dHJHdVFGYTRmcWFZSENQd1U3U1NaQTBVcnRLdEFwZXE4UVdsM3pKTlppV2stVVlwTTdybU9CcTZvc1ZERXpLVjZhYnEtNkxTY0tRaWJfNTU3ZFFCV3pfNS1kM1paX2Jiam1DTG5RVVRuSEpEM3JNNjhB?oc=5",
-      "enlaces": [
-        {
-          "nombre": "آي-فون إسلام",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWFpETm9tTFlXVXdEQmhYZ29KVVBMdXo0aDdVUEJDazdPQnZwX0pjUm9LT1lwTktLc0d3eWx1N0U4WERqREVfQmVTZVlTcUwySGZxYm1IajMtVWFMTjQ2SExobUx3WE5oaGh1eC0yS2ZEUlM1NGhadGV2S3J5dHJHdVFGYTRmcWFZSENQd1U3U1NaQTBVcnRLdEFwZXE4UVdsM3pKTlppV2stVVlwTTdybU9CcTZvc1ZERXpLVjZhYnEtNkxTY0tRaWJfNTU3ZFFCV3pfNS1kM1paX2Jiam1DTG5RVVRuSEpEM3JNNjhB?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global"
-    },
-    {
-      "id": "7b832011093b",
-      "categoria": "ten",
-      "fecha": "2026-12-17T08:36+00:00",
-      "titulo": "La aplicación de notas en iOS 27 recibe actualizaciones notables: aquí está todo lo nuevo",
-      "resumen": "",
-      "fuente": "آي-فون إسلام",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVXY3U25jcVpxcGYzdXVzLUlKdWY2TTdNNVlfNC02NkJlVmVXOWVkaHZvOUt1NEtUWTdfYmpFZHhBRmI2TDZzMElxUmhNcjRPejFjQU9PR05LWGY5Z0M2S3hua0VManJ1YVowbWs0V19HdnlQYlNuSC1uX1JBcE5VX2RjVlRZMk1YZ01kbGdWd2RVOTlpYVRPUTVVTG1KQ1VEU2NPTUZ2c3F4SngwNFZkZkUtcXdyUQ?oc=5",
-      "enlaces": [
-        {
-          "nombre": "آي-فون إسلام",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVXY3U25jcVpxcGYzdXVzLUlKdWY2TTdNNVlfNC02NkJlVmVXOWVkaHZvOUt1NEtUWTdfYmpFZHhBRmI2TDZzMElxUmhNcjRPejFjQU9PR05LWGY5Z0M2S3hua0VManJ1YVowbWs0V19HdnlQYlNuSC1uX1JBcE5VX2RjVlRZMk1YZ01kbGdWd2RVOTlpYVRPUTVVTG1KQ1VEU2NPTUZ2c3F4SngwNFZkZkUtcXdyUQ?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "Notes app in iOS 27 gets notable upgrades: Here is everything new",
-      "idioma_original": "en"
-    },
-    {
-      "id": "0d173be456ad",
-      "categoria": "ten",
-      "fecha": "2026-12-17T08:15+00:00",
-      "titulo": "5 funciones completamente nuevas en la pantalla de bloqueo del iPhone con la actualización iOS 27",
-      "resumen": "",
-      "fuente": "آي-فون إسلام",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZllEam4wbndzaE5PZlNweFlkdF9IMTFFSlpwdjJsVDJnbURjRTFReHYzQ1VPbUNIM3ZQMk1UV3hUbklYMDB5TlZGM1BNZy1BeGlsZlhCMTMzclNxUzRuQzVjdzhjNVk0TGhyME9yNjlsZE5XZTY1MFQ0RnNzeHE3dFpOUkxpRU1FREozU2p3bDlpWTU0elZ3cExVaGs3d0QzbmZna0FLVG9IZS03QmxHZjNXcWhLNmZ1a1E?oc=5",
-      "enlaces": [
-        {
-          "nombre": "آي-فون إسلام",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZllEam4wbndzaE5PZlNweFlkdF9IMTFFSlpwdjJsVDJnbURjRTFReHYzQ1VPbUNIM3ZQMk1UV3hUbklYMDB5TlZGM1BNZy1BeGlsZlhCMTMzclNxUzRuQzVjdzhjNVk0TGhyME9yNjlsZE5XZTY1MFQ0RnNzeHE3dFpOUkxpRU1FREozU2p3bDlpWTU0elZ3cExVaGs3d0QzbmZna0FLVG9IZS03QmxHZjNXcWhLNmZ1a1E?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "5 All-New Features in the iPhone Lock Screen with the iOS 27 Update",
-      "idioma_original": "en"
-    },
-    {
-      "id": "79e9f19661a0",
-      "categoria": "ten",
-      "fecha": "2026-12-17T08:00+00:00",
-      "titulo": "La deuda de accesibilidad de Vibe Coding",
-      "resumen": "A medida que la codificación por vibración acelera el desarrollo, la deuda de accesibilidad puede acumularse rápidamente. Descubra por qué las herramientas de IA reproducen patrones de diseño inaccesibles, qué pueden y no pueden detectar las pruebas automatizadas y cómo construir...",
-      "fuente": "Smashing Magazine",
-      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-      "enlaces": [
-        {
-          "nombre": "Smashing Magazine",
-          "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-          "tipo": "nota"
-        },
-        {
-          "nombre": "Technique H91",
-          "url": "https://www.w3.org/WAI/WCAG21/Techniques/html/H91",
-          "tipo": "oficial"
-        },
-        {
-          "nombre": "Technique G202",
-          "url": "https://www.w3.org/WAI/WCAG21/Techniques/general/G202",
-          "tipo": "oficial"
-        },
-        {
-          "nombre": "Technique G183",
-          "url": "https://www.w3.org/WAI/WCAG21/Techniques/general/G183",
-          "tipo": "oficial"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "The Accessibility Debt Of Vibe Coding",
-      "idioma_original": "en"
-    },
-    {
-      "id": "d020e14b098d",
-      "categoria": "ten",
-      "fecha": "2026-12-17T07:27+00:00",
-      "titulo": "UI Designer‏ في ‏Netrolynx AI‏ — ‏السعودية",
-      "resumen": "",
-      "fuente": "LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SbjF4eU8tNDJWLWdKOV9ZazFpZ0hkRVhmNkNkMko2MFNnemtOb0t6bnlOMGhXLXlmYXNsS09NQ2hINlZBcWJ1Y21nd0tpQlRzZWdrVVlRbkRRcy16N1NjM1BmaFdOZFluSUt3TlhpRjBUSXVtMktlUDFnV3o?oc=5",
-      "enlaces": [
-        {
-          "nombre": "LinkedIn",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SbjF4eU8tNDJWLWdKOV9ZazFpZ0hkRVhmNkNkMko2MFNnemtOb0t6bnlOMGhXLXlmYXNsS09NQ2hINlZBcWJ1Y21nd0tpQlRzZWdrVVlRbkRRcy16N1NjM1BmaFdOZFluSUt3TlhpRjBUSXVtMktlUDFnV3o?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global"
-    },
-    {
-      "id": "45690728b078",
-      "categoria": "ten",
-      "fecha": "2026-12-17T06:31+00:00",
-      "titulo": "motorola razr flex 27: ya tenemos sus especificaciones y parece que sí, que Motorola quiere competir de tú a tú con el iPhone Duo",
-      "resumen": "",
-      "fuente": "La Razón",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcDVpbG1SbVNxbFFjYTZsdjd0UnM2bldQamtFN19TdmxPWjlJUFFBcWRyZXo5UHpSNXdWRkl1RkRGamlBVUwwSVRJYVAzX3JrMzktTkV4Q3N4cDJ0STBHLURTbXBJYWVWcHpFdUd6d0tDbFItMXB1VXZ0VGtxS0NWRTJuNjd6SmtMOHJ2RjZnUFNEUWFKWjIwOXFkQ0JsbGY3cHJMOWRZOHZOSno4SFk5R2hxRWlsNjJVc0dpVVlKaGNtUlY5N0FERHZTbVhCYkxOWXc5blZnZGE4TWJmY0VRZlZ1eEJYTnpmQjREVkZqVW92QUpfQTlFb291YTJ3TExBRkljLVZzRE1NNmxqZW1KYzF0WWJkNHVaM3Zj?oc=5",
-      "enlaces": [
-        {
-          "nombre": "La Razón",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcDVpbG1SbVNxbFFjYTZsdjd0UnM2bldQamtFN19TdmxPWjlJUFFBcWRyZXo5UHpSNXdWRkl1RkRGamlBVUwwSVRJYVAzX3JrMzktTkV4Q3N4cDJ0STBHLURTbXBJYWVWcHpFdUd6d0tDbFItMXB1VXZ0VGtxS0NWRTJuNjd6SmtMOHJ2RjZnUFNEUWFKWjIwOXFkQ0JsbGY3cHJMOWRZOHZOSno4SFk5R2hxRWlsNjJVc0dpVVlKaGNtUlY5N0FERHZTbVhCYkxOWXc5blZnZGE4TWJmY0VRZlZ1eEJYTnpmQjREVkZqVW92QUpfQTlFb291YTJ3TExBRkljLVZzRE1NNmxqZW1KYzF0WWJkNHVaM3Zj?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global"
     },
     {
       "id": "214dc3f73a15",
@@ -3116,6 +3300,23 @@
       "region": "ar"
     },
     {
+      "id": "346d4e35f612",
+      "categoria": "reg",
+      "fecha": "2026-12-16T11:34+00:00",
+      "titulo": "Estaba en coma, “donó” cinco inmuebles y hasta después de morir hubo transferencias desde su cuenta: un escribano y un mecánico van a juicio",
+      "resumen": "",
+      "fuente": "Diario San Rafael",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQnZla21FTlVzWDhiclJtSFQtS21vMmxnckxWN1YtVV9oQlZXMVpKcm5BZXBVd01ucm01bU13ODlMWVJBQnRZX3VHY3JPaUN6dzMxWVlvMVIydEFTLXFRVHBlSnhQYUd5RzdyVmVMR2Y4YkhWRUpmQ2szeUk0Mmphcm5uOHpNbl9MaUFNQXd1dkl6YlBjM25hSHdxTTl2VVBta0xCUHkzbFgzVldGVXVMRUJsRW8zMHdKOFg0azRob29iNVNlZDZIVzRkUXo0aUdnTVA3bkswT0lxUGE0MFo1ekVhMmlPUGpESWdRSHZrajlvNzNQQWwzSXBULVE?oc=5",
+      "enlaces": [
+        {
+          "nombre": "Diario San Rafael",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQnZla21FTlVzWDhiclJtSFQtS21vMmxnckxWN1YtVV9oQlZXMVpKcm5BZXBVd01ucm01bU13ODlMWVJBQnRZX3VHY3JPaUN6dzMxWVlvMVIydEFTLXFRVHBlSnhQYUd5RzdyVmVMR2Y4YkhWRUpmQ2szeUk0Mmphcm5uOHpNbl9MaUFNQXd1dkl6YlBjM25hSHdxTTl2VVBta0xCUHkzbFgzVldGVXVMRUJsRW8zMHdKOFg0azRob29iNVNlZDZIVzRkUXo0aUdnTVA3bkswT0lxUGE0MFo1ekVhMmlPUGpESWdRSHZrajlvNzNQQWwzSXBULVE?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "ar"
+    },
+    {
       "id": "00e18f8e1ca8",
       "categoria": "ux",
       "fecha": "2026-12-16T11:24+00:00",
@@ -3325,23 +3526,6 @@
       "region": "ar"
     },
     {
-      "id": "22e6b344e1e5",
-      "categoria": "ux",
-      "fecha": "2026-12-16T01:11+00:00",
-      "titulo": "El efectivo va desapareciendo y más localidades se quedan sin cajeros automáticos",
-      "resumen": "",
-      "fuente": "Flipr.news",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZllkUVdETlFBcEhDTFhXeDNTeFVxUko3T0p5emZlbVRmMnIzOHA5azB2VG9LNFdsM0hlTHM0bXFPMDdVU0Y5VzVrX3F4VUxYQXFDRWN0VURDeDJobng0UGVfLTgzVTJfLUxmc3JoWDFSeTNfcm1kV0d3UzN2My1ySEtuOU56cnh5b2pndGx2a0JQUWRaaURHUENvQXZ6TWZHMzB5WEVxeU1Xb2lJT3NOSC05cHAxc01MN0V6Y1RXTlE4Z0xibXZpakc4V050Y0VJTWc?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Flipr.news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZllkUVdETlFBcEhDTFhXeDNTeFVxUko3T0p5emZlbVRmMnIzOHA5azB2VG9LNFdsM0hlTHM0bXFPMDdVU0Y5VzVrX3F4VUxYQXFDRWN0VURDeDJobng0UGVfLTgzVTJfLUxmc3JoWDFSeTNfcm1kV0d3UzN2My1ySEtuOU56cnh5b2pndGx2a0JQUWRaaURHUENvQXZ6TWZHMzB5WEVxeU1Xb2lJT3NOSC05cHAxc01MN0V6Y1RXTlE4Z0xibXZpakc4V050Y0VJTWc?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
       "id": "a9ddf03332fd",
       "categoria": "emp",
       "fecha": "2026-12-16T01:05+00:00",
@@ -3394,7 +3578,7 @@
     },
     {
       "id": "32c757b6e7e8",
-      "categoria": "emp",
+      "categoria": "ux",
       "fecha": "2026-12-15T20:43+00:00",
       "titulo": "El efectivo va desapareciendo y localidades se quedan sin cajeros",
       "resumen": "",
@@ -3407,13 +3591,13 @@
           "tipo": "nota"
         },
         {
-          "nombre": "LinkedIn",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcEg3YjZyNzBqdXBkMlppYTh1ZGRnTjduMG9mczExYU1pQ241VHFlRVdLU2JfZzkyT0k3bi1wbUJvbjMxck5nWGhYM1Z4Nno5VkdzQXIxcXc1X1pvVkZlVjBkQzBnNkh5THRneUxEYTNRbE84eTJwenRyaE0wdmdkMjRDcFBxdHlpZktPRlY4cTEwZ29KcDJSaVhaMHN4NXRBXzVvUWZUc1UwRXgxRDE2eUhJMHVWWVlZeDlJbFNVRjAtSU0yekdkWEtmQmZUZw?oc=5",
+          "nombre": "Flipr.news",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZllkUVdETlFBcEhDTFhXeDNTeFVxUko3T0p5emZlbVRmMnIzOHA5azB2VG9LNFdsM0hlTHM0bXFPMDdVU0Y5VzVrX3F4VUxYQXFDRWN0VURDeDJobng0UGVfLTgzVTJfLUxmc3JoWDFSeTNfcm1kV0d3UzN2My1ySEtuOU56cnh5b2pndGx2a0JQUWRaaURHUENvQXZ6TWZHMzB5WEVxeU1Xb2lJT3NOSC05cHAxc01MN0V6Y1RXTlE4Z0xibXZpakc4V050Y0VJTWc?oc=5",
           "tipo": "nota"
         },
         {
-          "nombre": "Flipr.news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZllkUVdETlFBcEhDTFhXeDNTeFVxUko3T0p5emZlbVRmMnIzOHA5azB2VG9LNFdsM0hlTHM0bXFPMDdVU0Y5VzVrX3F4VUxYQXFDRWN0VURDeDJobng0UGVfLTgzVTJfLUxmc3JoWDFSeTNfcm1kV0d3UzN2My1ySEtuOU56cnh5b2pndGx2a0JQUWRaaURHUENvQXZ6TWZHMzB5WEVxeU1Xb2lJT3NOSC05cHAxc01MN0V6Y1RXTlE4Z0xibXZpakc4V050Y0VJTWc?oc=5",
+          "nombre": "LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcEg3YjZyNzBqdXBkMlppYTh1ZGRnTjduMG9mczExYU1pQ241VHFlRVdLU2JfZzkyT0k3bi1wbUJvbjMxck5nWGhYM1Z4Nno5VkdzQXIxcXc1X1pvVkZlVjBkQzBnNkh5THRneUxEYTNRbE84eTJwenRyaE0wdmdkMjRDcFBxdHlpZktPRlY4cTEwZ29KcDJSaVhaMHN4NXRBXzVvUWZUc1UwRXgxRDE2eUhJMHVWWVlZeDlJbFNVRjAtSU0yekdkWEtmQmZUZw?oc=5",
           "tipo": "nota"
         }
       ],
@@ -3822,6 +4006,23 @@
         {
           "nombre": "iProfesional",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2VKOVowNVUzdzNfY09BWmk4bXliLTVjZmF6clpwbUpvYW9Ma0N0ZVVOOHcwdklTaWltTTBUTFB2N3RzOTBSWXo2bDdGRGtQUkdXSUdyZkRkQVh4Z3l0VkU0THlFNlRRN2MydnVmVVR1Mk5aNUtvWlZqTGZVNHZDZk5qU1lKaEMtMnptU0FRTlpOS3dTa1lkcEg3d3JzcWt3WTUxQ3lzS2xpUdIBrwFBVV95cUxPTEJINjJhdTQzLU1Ud1RQN2VCZnM0aGFGU1B4NFQ3bTBiSGtzNXdTV0Npa1RzTzZHVU5WY3ZpQ192emdyRkwxWUpSRmFoV3pldWN1Z2pUUktGaTJqMGdIYkJxZkR4UC1XX18tNndDaF96QzdSU0I2WlVQNElmVER5elNlVkNRY3NPZlEzcXloMVhSNjRzQXF5SHM1S1FJQkhJTFJWWlJaSjU5OWdhNjVj?oc=5",
+          "tipo": "nota"
+        }
+      ],
+      "region": "ar"
+    },
+    {
+      "id": "94e42dad5b59",
+      "categoria": "emp",
+      "fecha": "2026-12-15T01:58+00:00",
+      "titulo": "Los clientes de todas las Tarjetas American Express ya pueden realizar pagos sin contacto en el Subte de Buenos Aires",
+      "resumen": "",
+      "fuente": "Zona Norte Visión",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRS1mQW5TaEhOYkpCcWt1WV94ZXRkcFNRRTk1a0RUbWJWMjB1bmdmTFFxY0dWX3ZlMVIwbXlOei1uOGdLMTBQSVRTRWY5RFc3ZVBrYVJRVVhsWEhuYW5EcDZpUWh1cThqMnZnampQdFUtQWQxN1JRM2tMa1c2MGlNcU9FbWhkQjB4Q0UxQm1VSHZJV1pDR19JcC1EMjdHZm5JZkpxYTE4OGlycURaNGtYYTkzakNfdXJ0NGVJVG1WdWhOU1JnM0xDdks0d3dOS3lnVzVYaTJIWlVUT2hyendrQVZOSnZTZF8yLWk4RA?oc=5",
+      "enlaces": [
+        {
+          "nombre": "Zona Norte Visión",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRS1mQW5TaEhOYkpCcWt1WV94ZXRkcFNRRTk1a0RUbWJWMjB1bmdmTFFxY0dWX3ZlMVIwbXlOei1uOGdLMTBQSVRTRWY5RFc3ZVBrYVJRVVhsWEhuYW5EcDZpUWh1cThqMnZnampQdFUtQWQxN1JRM2tMa1c2MGlNcU9FbWhkQjB4Q0UxQm1VSHZJV1pDR19JcC1EMjdHZm5JZkpxYTE4OGlycURaNGtYYTkzakNfdXJ0NGVJVG1WdWhOU1JnM0xDdks0d3dOS3lnVzVYaTJIWlVUT2hyendrQVZOSnZTZF8yLWk4RA?oc=5",
           "tipo": "nota"
         }
       ],
@@ -4580,179 +4781,6 @@
         }
       ],
       "region": "ar"
-    },
-    {
-      "id": "626243e0a78f",
-      "categoria": "reg",
-      "fecha": "2026-12-11T20:29+00:00",
-      "titulo": "El BCRA actualizó los controles para fintech y billeteras virtuales que otorgan créditos",
-      "resumen": "",
-      "fuente": "Canal 12 Web",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVN5RWE1QzFIM1ZxWDVPZVJoQVdSZWUySEpOSlNjTFZaQWN5UDQ0cDUtd0ZocjRwQ1pwZTltdDNMNWhFMnNXLWF6eWlQVnZXOUcwanUxOHZwbXFDeEpLbk4tT1lkSFNnbjlHekNkM2JTMlNEMFlLb29vOXFET3lQNE11Q0F6U3F3SnZpY3AtSGdlY2l1TTJabENBYkM2Vmt0QWlTVUNSS3JnbVprV3F0T2N3?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Canal 12 Web",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVN5RWE1QzFIM1ZxWDVPZVJoQVdSZWUySEpOSlNjTFZaQWN5UDQ0cDUtd0ZocjRwQ1pwZTltdDNMNWhFMnNXLWF6eWlQVnZXOUcwanUxOHZwbXFDeEpLbk4tT1lkSFNnbjlHekNkM2JTMlNEMFlLb29vOXFET3lQNE11Q0F6U3F3SnZpY3AtSGdlY2l1TTJabENBYkM2Vmt0QWlTVUNSS3JnbVprV3F0T2N3?oc=5",
-          "tipo": "nota"
-        },
-        {
-          "nombre": "iProfesional",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMHpISFFHUGY0WHdQOXhYRG9PdDlNNkRrUll6ZHhLVVlpY3hLVk5fa3FmNzZyR3N5dEM3NzVXQ056OTV5ajRRcHloc3ZGNWpxZkk5MUdlSzV6blRGeDlhNzVTS1BHZ3RaY1NIMUx1MEl5MF9KSkJ2QWwzekVGM2RlUXZmUmkxamhWZjczc2RkcXp6X05WbnNQRHQtRGNZclVmY05ONURuN1VuMWRqc1NsUnF2bEY5ZkxKd0ZUNThRZ2LSAcYBQVVfeXFMTzQxYmtUZTg2MHFaS2tXbE0xd21qVlE2RndaTjBZdFgzVFRqalpDVE9JOUZuYVp1SmQ3MS1EUHExR2xHSG9JNTVoYzNVRjVPRC1nYmc0cy1KeUcxY09JQ3VnY0hMUmRLWXg1SDEzelFNUVRGRXZTN1M3dk9kLS1yS1ZQQjYxbHNVQlJGdHUxRG44NkxMZzN5U1ZwNjVxVDRwOFpsRGpEQjJFYXBGUWlxaVRkY2t3bDNoUWlSN195YkhtZ2QyWFZn?oc=5",
-          "tipo": "nota"
-        },
-        {
-          "nombre": "iProfesional",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOHQ2ZlVWbVNpbmxCeWNTRmplSGVOcFlOalMwQWhQaWMzb1hNSTZGdHo5YTJiTUlLdksxZmlnRnFMYWRDZ0JVbWZ4VU5qMXd5VHJ0YnIzUEo0TnMzWDlyaXVBdkpWR2xWRTBDcGpoSmFndWR2d2JRNXg3cU5aVFVKZi1DTk1QZGsxaFN5WUlpVlEtSHY2eWNmX3h3QU9qYnBRVXJybm1hN1VLcTVUTUNjdVBaS3lEajRMcndZSjZtYnhqRHPSAcgBQVVfeXFMUDhpLWNIT0xiTmFjLVJQSF84dmExQ0djVGhfbjU3ZmV3dkh2NnVOVjllbWpWZHlaYWJMVG56aWwwMXpudi12QVJBTTBGNmRwZVZFVlk5VnYxdEJOMTNtTlBEM084YzNqWUVEQmZ5c1BhRGFtTUZwSXJzclo5ZW1RZWF3X0JyLU1tWXpfRFdhTjV4VVlGXzhrMkt4ZUxFU19uYmhjZUFMR1ItWFc5OW13aTRYSFd1VVZFd211UWRra0l0N3FReThqQ0M?oc=5",
-          "tipo": "nota"
-        },
-        {
-          "nombre": "iProfesional",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOGktY0hPTGJOYWMtUlBIXzh2YTFDR2NUaF9uNTdmZXd2SHY2dU5WOWVtalZkeVphYkxUbnppbDAxem52LXZBUkFNMEY2ZHBlVkVWWTlWdjF0Qk4xM21OUEQzTzhjM2pZRURCZnlzUGFEYW1NRnBJcnNyWjllbVFlYXdfQnItTW1Zel9EV2FONXhVWUZfOGsyS3hlTEVTX25iaGNlQUxHUi1YVzk5bXdpNFhIV3VVVkV3bXVRZGtrSXQ3cVF5OGpDQ9IByAFBVV95cUxQOGktY0hPTGJOYWMtUlBIXzh2YTFDR2NUaF9uNTdmZXd2SHY2dU5WOWVtalZkeVphYkxUbnppbDAxem52LXZBUkFNMEY2ZHBlVkVWWTlWdjF0Qk4xM21OUEQzTzhjM2pZRURCZnlzUGFEYW1NRnBJcnNyWjllbVFlYXdfQnItTW1Zel9EV2FONXhVWUZfOGsyS3hlTEVTX25iaGNlQUxHUi1YVzk5bXdpNFhIV3VVVkV3bXVRZGtrSXQ3cVF5OGpDQw?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "071fc8a662fb",
-      "categoria": "ux",
-      "fecha": "2026-12-11T20:08+00:00",
-      "titulo": "Jubilados de ANSES pueden imprimir sus recibos de haberes en cajeros del NBCH",
-      "resumen": "",
-      "fuente": "Diario TAG",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdVVqbE04MUZhelI5WDNHbzAwUmVrOFV4N24wNzhmLUVGeHhzWDhqcEMtWmowQXRpMFNSbUlGc2ZVUFExak0yd2trYUxwM3gzeHREVm9EZERCZnh0czR3Q1V4OXdNa2NLMDFGSDd0TGM1N24weFhhc01lTnhvX0dPbXZHczkxQ3UtcWF6dEZvNFRBNW8wT1JOUVFKM05oZ3Z2QURYV0V2N1dzZW03RzFN?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Diario TAG",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdVVqbE04MUZhelI5WDNHbzAwUmVrOFV4N24wNzhmLUVGeHhzWDhqcEMtWmowQXRpMFNSbUlGc2ZVUFExak0yd2trYUxwM3gzeHREVm9EZERCZnh0czR3Q1V4OXdNa2NLMDFGSDd0TGM1N24weFhhc01lTnhvX0dPbXZHczkxQ3UtcWF6dEZvNFRBNW8wT1JOUVFKM05oZ3Z2QURYV0V2N1dzZW03RzFN?oc=5",
-          "tipo": "nota"
-        },
-        {
-          "nombre": "Flipr.news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcjlXZVFSZzFtYUJoYnZsMWtpc090dlFKX2FLbHBnam9nYzlCT0VvcEU2ZXN6WkM4X0hvaWdxOGl5aUIzSE43OV9TR0UzSWZQUnUwRXJVdmJQcmtyUnhFTjJRN0FFaWpQZFNPXzZfTENlSHc1SjdsaE9xdTU1QjNsdkFtT2pBcXJzX3VuVW5ac2FmaXJmWnJLajI4LWJ3RXJ4eDNFVkNCeHk1Ym92RWlXcUdIRXA3SzJ0?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "c4927648ba17",
-      "categoria": "reg",
-      "fecha": "2026-12-11T20:00+00:00",
-      "titulo": "Alertan sobre phishing y fraudes digitales",
-      "resumen": "",
-      "fuente": "El Imparcial",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVzVCRlNIRmFfa0tFSmw2MHlFNDBFUzI1TlJDYmdNdEJ4djdKQnhLM2wtVU1BU1l1dllDdjNQTloycmFDMXoxQm9NeGNyeFFKSnJ5MnlfTzZZOFFiOHhCU1hMaVl2SEhqTzlPTVdhYnhyX0V4cHhwNUJMQ3R1V3RlaU5LNjk2NGFzMnhwWVlYWVRseV95eTZFZEFn0gG0AUFVX3lxTE9fNE4zR0hVNHNqMzR6aTd4TmkxZ3hCVWVXWUZtUTZKSUlkU1l2YWNFWmIyUzdUd2tPVHQtcHo0MFZrd3h2dzBqQzk5ZVRzZEhsRWVUdGpXODA5UFFlVEdhaU9BUTkxSGVoOU9MdHM1MEEzbDlfSjJpa243U2FGQUhyaW9qcnl6a1l4bnM4WERUSzlNTHJPcVVfaFpvZVplZm1BSThBNnFETnhxWXJNMUlWVUhULQ?oc=5",
-      "enlaces": [
-        {
-          "nombre": "El Imparcial",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVzVCRlNIRmFfa0tFSmw2MHlFNDBFUzI1TlJDYmdNdEJ4djdKQnhLM2wtVU1BU1l1dllDdjNQTloycmFDMXoxQm9NeGNyeFFKSnJ5MnlfTzZZOFFiOHhCU1hMaVl2SEhqTzlPTVdhYnhyX0V4cHhwNUJMQ3R1V3RlaU5LNjk2NGFzMnhwWVlYWVRseV95eTZFZEFn0gG0AUFVX3lxTE9fNE4zR0hVNHNqMzR6aTd4TmkxZ3hCVWVXWUZtUTZKSUlkU1l2YWNFWmIyUzdUd2tPVHQtcHo0MFZrd3h2dzBqQzk5ZVRzZEhsRWVUdGpXODA5UFFlVEdhaU9BUTkxSGVoOU9MdHM1MEEzbDlfSjJpa243U2FGQUhyaW9qcnl6a1l4bnM4WERUSzlNTHJPcVVfaFpvZVplZm1BSThBNnFETnhxWXJNMUlWVUhULQ?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "b032fba40aa1",
-      "categoria": "reg",
-      "fecha": "2026-12-11T19:44+00:00",
-      "titulo": "Detuvieron a dos policías acusados de recibir dinero de estafas hechas desde la cárcel en Córdoba",
-      "resumen": "",
-      "fuente": "Vía País",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS3ZBbG1qN1AtdkJvRUFPWHA5YlA1cTRMYThJUXV0ZUZ2SDhRMXVYZTNjRk1kLUVHVktZTFN0TnlHam9adTBVZGRQbl92TEtYT01LdmlWUWFXd3h4cmFJdWl1R3M3NTAxdHRLcUdFa1VZVmRZSGY1OVcxdG51dGR3OWtINFQ1eHNyeEtLbmpJcEZIMklCYXM0VGJmWnVlSkE1Ym81eERjQmF2QVh6eGFScWhZbExaRFdDSDh6U01faw?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Vía País",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS3ZBbG1qN1AtdkJvRUFPWHA5YlA1cTRMYThJUXV0ZUZ2SDhRMXVYZTNjRk1kLUVHVktZTFN0TnlHam9adTBVZGRQbl92TEtYT01LdmlWUWFXd3h4cmFJdWl1R3M3NTAxdHRLcUdFa1VZVmRZSGY1OVcxdG51dGR3OWtINFQ1eHNyeEtLbmpJcEZIMklCYXM0VGJmWnVlSkE1Ym81eERjQmF2QVh6eGFScWhZbExaRFdDSDh6U01faw?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "a9cf90a4c94f",
-      "categoria": "emp",
-      "fecha": "2026-12-11T19:28+00:00",
-      "titulo": "LOS CLIENTES DE TODAS LAS TARJETAS AMERICAN EXPRESS YA PUEDEN REALIZAR PAGOS SIN CONTACTO EN EL SUBTE DE BUENOS AIRES",
-      "resumen": "",
-      "fuente": "Marcela Fittipaldi Magazine",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWkt2MDc1RTcwNTNWVnRvVUlFVkJzckpDdnpyYVBpMVpjSEtXZzdrMXVCNlBUSmRHUDNjV0JxSThPamlEX19qU0xqYXh4UGlpYkx2djExMUx6Zl93QVl4SmFvMzVwbnE2dEQ0YjJ1UHQ0QTlVMzhVRGl3SUx6dm9IOFVXTXBFVldvMDlRM0VYSU9JOEM0VnZWMWJQLWRHQVpDYl9QQzBDdXczUGZLakl5alpSVklINk9mOWFNdmhDb2FrUWpTWkxNZkw1SWp6bUFMT3ZuN2dHbE9KNVZIYnJFM00wN0RKb0VwelZTUlNieGg?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Marcela Fittipaldi Magazine",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWkt2MDc1RTcwNTNWVnRvVUlFVkJzckpDdnpyYVBpMVpjSEtXZzdrMXVCNlBUSmRHUDNjV0JxSThPamlEX19qU0xqYXh4UGlpYkx2djExMUx6Zl93QVl4SmFvMzVwbnE2dEQ0YjJ1UHQ0QTlVMzhVRGl3SUx6dm9IOFVXTXBFVldvMDlRM0VYSU9JOEM0VnZWMWJQLWRHQVpDYl9QQzBDdXczUGZLakl5alpSVklINk9mOWFNdmhDb2FrUWpTWkxNZkw1SWp6bUFMT3ZuN2dHbE9KNVZIYnJFM00wN0RKb0VwelZTUlNieGg?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "4334cf17659b",
-      "categoria": "reg",
-      "fecha": "2026-12-11T16:38+00:00",
-      "titulo": "San Guillermo: la PDI realizó un allanamiento por estafa contra un hombre de 71 años en Chaco",
-      "resumen": "",
-      "fuente": "Morteros",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tWGJKQ3hWX280clZCaC11MnpSbFJzRkVBRzl0aDh1YjdNWE5pYlVvTU5KdmxNX183OE5CZkdoZUcxTXBTSUk1ZG5idjRkdnlpWlZQOThhNEo4UE93dUZPa1d3?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Morteros",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tWGJKQ3hWX280clZCaC11MnpSbFJzRkVBRzl0aDh1YjdNWE5pYlVvTU5KdmxNX183OE5CZkdoZUcxTXBTSUk1ZG5idjRkdnlpWlZQOThhNEo4UE93dUZPa1d3?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "9f04a178a7d2",
-      "categoria": "emp",
-      "fecha": "2026-12-11T15:56+00:00",
-      "titulo": "El Banco Nación aumentó el límite de extracción en sus cajeros automáticos: ¿cuánto se puede sacar?",
-      "resumen": "",
-      "fuente": "Ciudadano News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdm5OOXVDd0J3ZXY2dXNWclFQTVRwMlpiTk5HeTliMjVFa05Qd0ZxY180NE9iSmtOenU1el85T1lfMXI0V1RHSklTZ2pJcEcxbXpOaDNtUFNXOHpmRzFZalFWcjBTYzNiNEotS0NINEpxcERmRWVoSGlSNnFZQ2R3Rl9UQ0pKU05zRG5yQWpqTk1OQmZDakVBME9JYkVnZW01N2ViR3NfRXZrU0NfSkJEYU9ZTUFIYm4xU0lHUHA4X3jSAcYBQVVfeXFMTmxybmU3T1VYYUpQMUtxVEItRko0NUhLbkU5SkczbV9YQlV4cXcyZXRObkR5NzA4VzhQSV9mYlZtMjdJdWdBSVR0d2ZlV1dndE1aZUpJalhEY055Rll6SHAzek1nOHZKQksyQ21xbjNURzJ6WE04ZzkxV3ZxZ29HMk5CS2J4Q2dSSElhREt6amhOYVlPU1JpSVg3bGlRV1F4SUZycms5U3RGLTFIYjdsamNnU3VyaTRvaVNaMUIxODJ1TS1mS3ZB?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Ciudadano News",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdm5OOXVDd0J3ZXY2dXNWclFQTVRwMlpiTk5HeTliMjVFa05Qd0ZxY180NE9iSmtOenU1el85T1lfMXI0V1RHSklTZ2pJcEcxbXpOaDNtUFNXOHpmRzFZalFWcjBTYzNiNEotS0NINEpxcERmRWVoSGlSNnFZQ2R3Rl9UQ0pKU05zRG5yQWpqTk1OQmZDakVBME9JYkVnZW01N2ViR3NfRXZrU0NfSkJEYU9ZTUFIYm4xU0lHUHA4X3jSAcYBQVVfeXFMTmxybmU3T1VYYUpQMUtxVEItRko0NUhLbkU5SkczbV9YQlV4cXcyZXRObkR5NzA4VzhQSV9mYlZtMjdJdWdBSVR0d2ZlV1dndE1aZUpJalhEY055Rll6SHAzek1nOHZKQksyQ21xbjNURzJ6WE04ZzkxV3ZxZ29HMk5CS2J4Q2dSSElhREt6amhOYVlPU1JpSVg3bGlRV1F4SUZycms5U3RGLTFIYjdsamNnU3VyaTRvaVNaMUIxODJ1TS1mS3ZB?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "dc749a717b7a",
-      "categoria": "emp",
-      "fecha": "2026-12-11T15:54+00:00",
-      "titulo": "Depay permitirá pagar en el exterior con pesos y QR desde las apps bancarias",
-      "resumen": "",
-      "fuente": "iProUP",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTlVZYnllNERwUWluUzRKS1c5dy1lN0tSVUVpWlkteHBzWm95UFYwQnFLT2dGWjhfaEJJUXNRbm1acnFCdkpoUi1ZZFIwdE93MHh5RFMtaWhyT3luUzltbU0xaXV3bHJQMGE5U2R4LUJhZHhiSmtPYTZ6cDEzckRLdXZlYmlOLTN0LWlvMjNDajQzdGdvanRuTnktSmdGYzFsd0dHdHFLc0ZOSGk2ZzZaTUxDSUfSAboBQVVfeXFMT2thVnhsbHlKLTJ6MXNXRVgyVjhYUF9zSjVNLVhhb3EzOXdRMGNqMzV6V1FuWEFXSmtDN2ljM3VuWldxVEVUMkMtTTBJdURMRE9FLWhBRGRNVjAwdkZIaEo4cTVLanhuLXU2SERFTWI2VkR2RVdMbXJKOElRWlJ4WktmdWRGYnMwUHl6Z1FmMWVrYmV3V3g0Z2ZsbF9RZHJoa1FlNEhSRXA0V3ZUT2tZV1dtczUzRG10WHhR?oc=5",
-      "enlaces": [
-        {
-          "nombre": "iProUP",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTlVZYnllNERwUWluUzRKS1c5dy1lN0tSVUVpWlkteHBzWm95UFYwQnFLT2dGWjhfaEJJUXNRbm1acnFCdkpoUi1ZZFIwdE93MHh5RFMtaWhyT3luUzltbU0xaXV3bHJQMGE5U2R4LUJhZHhiSmtPYTZ6cDEzckRLdXZlYmlOLTN0LWlvMjNDajQzdGdvanRuTnktSmdGYzFsd0dHdHFLc0ZOSGk2ZzZaTUxDSUfSAboBQVVfeXFMT2thVnhsbHlKLTJ6MXNXRVgyVjhYUF9zSjVNLVhhb3EzOXdRMGNqMzV6V1FuWEFXSmtDN2ljM3VuWldxVEVUMkMtTTBJdURMRE9FLWhBRGRNVjAwdkZIaEo4cTVLanhuLXU2SERFTWI2VkR2RVdMbXJKOElRWlJ4WktmdWRGYnMwUHl6Z1FmMWVrYmV3V3g0Z2ZsbF9RZHJoa1FlNEhSRXA0V3ZUT2tZV1dtczUzRG10WHhR?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "6e8a54531a2d",
-      "categoria": "reg",
-      "fecha": "2026-12-11T15:25+00:00",
-      "titulo": "Aguinaldo, transferencias e inversiones: qué controla ARCA en diciembre",
-      "resumen": "",
-      "fuente": "iProUP",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMkhjdGx2TlUzcXVfdFNnWllFT2VSV2dPUVV6NzdwWk83R0t2aXoyOUY2aUJkbG91ZkRxd0oyME0xM3lFalFYNDdkNUR2NzExRmhpaXgwQzlFalpYWDAzVWVUdWFEOEZOektiUzFFZ3hCV1VJRkF4bU8zell2TTEtRHczblFiMURPNUhjZldKSVdLUkt5bmlUcG93Smt3UzF5eFRtMG9BVHVidS1PU1NJMXlXbHE4SlpO0gG-AUFVX3lxTE5YSUp2YjdRT0NhcHpLMnpTNzF4c3FReXRzYjRqdkhZdkFYVFBuV2s5N3FLUkNPR19RekpKeUxFNGJZMlJETldiRE05cTBFMXVWRklhbkxiOXNHdl9YamZEbE0zX2E0aXMxbGxSSk1YMjg5VHoxZlVidlhVUXN5X3BkYXFocDcyTUVFMno3THdSdjExZWxOaG90b2hudHJzVkllaDQ2YjNWZ01Dc1UydkV2VTJWZTU5MTROV0M3T3c?oc=5",
-      "enlaces": [
-        {
-          "nombre": "iProUP",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMkhjdGx2TlUzcXVfdFNnWllFT2VSV2dPUVV6NzdwWk83R0t2aXoyOUY2aUJkbG91ZkRxd0oyME0xM3lFalFYNDdkNUR2NzExRmhpaXgwQzlFalpYWDAzVWVUdWFEOEZOektiUzFFZ3hCV1VJRkF4bU8zell2TTEtRHczblFiMURPNUhjZldKSVdLUkt5bmlUcG93Smt3UzF5eFRtMG9BVHVidS1PU1NJMXlXbHE4SlpO0gG-AUFVX3lxTE5YSUp2YjdRT0NhcHpLMnpTNzF4c3FReXRzYjRqdkhZdkFYVFBuV2s5N3FLUkNPR19RekpKeUxFNGJZMlJETldiRE05cTBFMXVWRklhbkxiOXNHdl9YamZEbE0zX2E0aXMxbGxSSk1YMjg5VHoxZlVidlhVUXN5X3BkYXFocDcyTUVFMno3THdSdjExZWxOaG90b2hudHJzVkllaDQ2YjNWZ01Dc1UydkV2VTJWZTU5MTROV0M3T3c?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
     }
   ],
   "estado": [
@@ -4763,7 +4791,7 @@
       "crudas": [
         3,
         200,
-        "CAOS BANCARIO EN TODO EL PAÍS: SE CAYÓ EL SISTEMA DE CASI 30"
+        "Melella deja el aguinaldo para el 23 y Tierra del Fuego qued"
       ]
     },
     {
@@ -4779,9 +4807,9 @@
     {
       "fuente": "MODO e integraciones (Google Noticias)",
       "ok": true,
-      "noticias": 5,
+      "noticias": 4,
       "crudas": [
-        32,
+        30,
         200,
         "Bancos lanzan descuentos del 35% y reintegros de hasta $75.0"
       ]
@@ -4789,22 +4817,17 @@
     {
       "fuente": "Competencia: Banelco, Prisma, Coelsa (Google Noticias)",
       "ok": true,
-      "noticias": 7,
+      "noticias": 8,
       "crudas": [
-        29,
+        28,
         200,
         "David Vinograd asume como CISO de Payway Argentina - Portal "
       ]
     },
     {
       "fuente": "Cajeros automáticos (Google Noticias)",
-      "ok": true,
-      "noticias": 11,
-      "crudas": [
-        17,
-        200,
-        "Cómo obtener el Libre Deuda Inmobiliario por internet - PREN"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Clientes Red Link: bancos públicos y provinciales (Google Noticias)",
@@ -4813,7 +4836,7 @@
       "crudas": [
         77,
         200,
-        "Mastercard y Banco Provincia firman un acuerdo sin precedent"
+        "Banco Nación lanzó beneficios y financiación para viajar por"
       ]
     },
     {
@@ -4841,29 +4864,29 @@
       "ok": true,
       "noticias": 0,
       "crudas": [
-        60,
+        61,
         200,
-        "La Armada denunció una trama de corrupción interna con el pa"
+        "Salarios. El Banco Central habilitó el pago de sueldos en dó"
       ]
     },
     {
       "fuente": "BCRA: normativa de pagos (Google Noticias)",
       "ok": true,
-      "noticias": 7,
+      "noticias": 8,
       "crudas": [
-        33,
+        36,
         200,
-        "El BCRA actualizó los controles para fintech y billeteras vi"
+        "Fintech Talo recibe autorización del Banco Central de Argent"
       ]
     },
     {
       "fuente": "Fraude bancario y digital (Google Noticias)",
       "ok": true,
-      "noticias": 18,
+      "noticias": 17,
       "crudas": [
-        27,
+        26,
         200,
-        "Argentina ocupa el segundo lugar en fraude digital en Améric"
+        "“Golpe da maquininha”: cómo evitar la estafa más común que s"
       ]
     },
     {
@@ -4871,7 +4894,7 @@
       "ok": true,
       "noticias": 3,
       "crudas": [
-        8,
+        9,
         200,
         "Crece el uso de billeteras virtuales para comprar comida en "
       ]
@@ -4899,37 +4922,37 @@
     {
       "fuente": "9to5Mac",
       "ok": true,
-      "noticias": 33,
+      "noticias": 30,
       "crudas": [
         100,
         200,
-        "Apple Vision Pro takes you to the Arctic in new immersive fi"
+        "Apple now owes just $2 rather than $110.7 million in patent "
       ]
     },
     {
       "fuente": "9to5Google",
       "ok": true,
-      "noticias": 12,
+      "noticias": 11,
       "crudas": [
         100,
         200,
-        "Pixel 11a may have just been leaked by an Australian electro"
+        "Nomad is back on Android, and its Galaxy S26 Ultra leather c"
       ]
     },
     {
       "fuente": "Diseño de sistemas (Google News)",
       "ok": true,
-      "noticias": 31,
+      "noticias": 33,
       "crudas": [
-        31,
+        33,
         200,
-        "5 iOS 27 Settings to Change for an Easier-to-Read, More Priv"
+        "Google Phone app finally brings back Contacts bottom bar tab"
       ]
     },
     {
       "fuente": "Nielsen Norman Group",
       "ok": true,
-      "noticias": 2,
+      "noticias": 0,
       "crudas": [
         20,
         200,
@@ -4949,9 +4972,9 @@
     {
       "fuente": "Sistemas de diseño (Google News)",
       "ok": true,
-      "noticias": 33,
+      "noticias": 36,
       "crudas": [
-        33,
+        36,
         200,
         "Android's file picker is finally getting a Material 3 Expres"
       ]
@@ -4959,11 +4982,11 @@
     {
       "fuente": "Nuevos dispositivos y formatos (Google News)",
       "ok": true,
-      "noticias": 100,
+      "noticias": 99,
       "crudas": [
         100,
         200,
-        "iPhone Duo guide: Availability, features, app support and pr"
+        "Channels 7.5 adds iPhone Duo support and brings back tabs - "
       ]
     },
     {
@@ -4978,20 +5001,15 @@
     },
     {
       "fuente": "IA en diseño y producto (Google News)",
-      "ok": true,
-      "noticias": 44,
-      "crudas": [
-        45,
-        200,
-        "Mobisoft Infotech Launches AI Design Lab to Offer Free AI-Na"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "UX en banca y pagos (Google News)",
       "ok": true,
-      "noticias": 34,
+      "noticias": 36,
       "crudas": [
-        34,
+        36,
         200,
         "AI fintech Rogo hits $3.75bn valuation with $400m Series E -"
       ]
@@ -5018,22 +5036,17 @@
     },
     {
       "fuente": "LinkedIn: Red Link y competencia",
-      "ok": true,
-      "noticias": 0,
-      "crudas": [
-        100,
-        200,
-        "(422 vacantes) empleos de Strategic Communications en Buenos"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "LinkedIn: BCRA y pagos",
       "ok": true,
       "noticias": 1,
       "crudas": [
-        39,
+        38,
         200,
-        "Global66 Las Condes, Región Metropolitana de Santiago, Chile"
+        "🏗️ Construcción | ¿Qué cambia para cobrar el Fondo de Cese L"
       ]
     },
     {
@@ -5068,25 +5081,25 @@
       "crudas": [
         100,
         200,
-        "Analista Senior de Diseño de Producto e Inteligencia Artific"
+        "Analista de Productos de Experiencia e Interfaz de Usuario ("
       ]
     },
     {
       "fuente": "LinkedIn: tendencias de diseño",
       "ok": true,
-      "noticias": 81,
+      "noticias": 89,
       "crudas": [
         100,
         200,
-        "How Does AI Fit into a Modern Design System? - LinkedIn"
+        "\"Why use an MCP server for a design system inside a when I h"
       ]
     },
     {
       "fuente": "Diseño UX/UI en español (Google Noticias)",
       "ok": true,
-      "noticias": 8,
+      "noticias": 7,
       "crudas": [
-        38,
+        36,
         200,
         "Desbloquee el poder del modelado de sistemas con IBM Enginee"
       ]
@@ -5094,11 +5107,11 @@
     {
       "fuente": "Diseño e IA en español (Google Noticias)",
       "ok": true,
-      "noticias": 13,
+      "noticias": 14,
       "crudas": [
         63,
         200,
-        "De contadores a diseñadores: los empleos más amenazados por "
+        "OpenAI presentó Skydive, una interfaz que permite controlar "
       ]
     },
     {
@@ -5114,11 +5127,11 @@
     {
       "fuente": "LinkedIn: diseño en Latinoamérica",
       "ok": true,
-      "noticias": 8,
+      "noticias": 9,
       "crudas": [
         100,
         200,
-        "Analista Senior de Diseño de Producto e Inteligencia Artific"
+        "SMU S.A. (Unimarc, M10, Alvi, y Super10) Región Metropolitan"
       ]
     },
     {
@@ -5128,68 +5141,53 @@
       "crudas": [
         100,
         200,
-        "Cardano lanza billetera en Argentina mientras CNV acelera to"
+        "Mercado Pago lanza en Brasil la tarjeta con criptomonedas qu"
       ]
     },
     {
       "fuente": "Reclamos y caídas de servicios (Google Noticias)",
       "ok": true,
-      "noticias": 11,
+      "noticias": 16,
       "crudas": [
         67,
-        200,
-        "Haciendo Argentina: la caída del consumo, el endeudamiento d"
-      ]
-    },
-    {
-      "fuente": "Accesibilidad e inclusión financiera (Google Noticias)",
-      "ok": true,
-      "noticias": 15,
-      "crudas": [
-        56,
         200,
         "Por qué Mercado Pago puede ser el banco más grande de Argent"
       ]
     },
     {
+      "fuente": "Accesibilidad e inclusión financiera (Google Noticias)",
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
+    },
+    {
       "fuente": "Pagos digitales y QR (Google Noticias)",
       "ok": true,
-      "noticias": 16,
+      "noticias": 17,
       "crudas": [
-        31,
+        32,
         200,
         "Pequeños comerciantes en economías emergentes adoptan pagos "
       ]
     },
     {
       "fuente": "Fintech argentinas (Google Noticias)",
-      "ok": true,
-      "noticias": 9,
-      "crudas": [
-        13,
-        200,
-        "Mercado Pago contra Nubank, la batalla que llega a Argentina"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Medios especializados (Google Noticias)",
       "ok": true,
       "noticias": 22,
       "crudas": [
-        62,
+        61,
         200,
-        "Startup argentina permite automatizar cobros y pagos con IA "
+        "Mercado secundario en fintech: cómo funciona en Argentina - "
       ]
     },
     {
       "fuente": "Seguridad y estafas digitales (Google Noticias)",
-      "ok": true,
-      "noticias": 5,
-      "crudas": [
-        10,
-        200,
-        "Compras de fin de año: señales que revelan una estafa antes "
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     }
   ]
 }

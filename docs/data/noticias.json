@@ -1,6 +1,28 @@
 {
-  "actualizado": "2026-12-23T00:28+00:00",
+  "actualizado": "2026-12-23T11:28+00:00",
   "noticias": [
+    {
+      "id": "6410b97945af",
+      "categoria": "ten",
+      "fecha": "2026-12-23T00:45+00:00",
+      "titulo": "High frequency: Inside the ever-evolving world of *Wuthering Waves*",
+      "resumen": "With combat that’s a symphony of perfectly timed dodges, parries, and lightning-quick character swaps, *Wuthering Waves* is a game fine-tuned for speed.",
+      "fuente": "Apple Developer News",
+      "url": "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves",
+      "enlaces": [
+        {
+          "nombre": "Apple Developer News",
+          "url": "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves",
+          "tipo": "nota"
+        },
+        {
+          "nombre": "Browse all developer stories",
+          "url": "https://developer.apple.com/developer-stories/",
+          "tipo": "oficial"
+        }
+      ],
+      "region": "global"
+    },
     {
       "id": "575ed4351835",
       "categoria": "ten",
@@ -33,6 +55,11 @@
           "nombre": "Vietnam.vn",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWdFaFBNLV9OYjdCUnM1YWFmSnA1cGdWa0lsekFNVU5CTWR4VWpsdFUzVW4ybk9yTnZTaGQ4ZnlZa1h0cUMtanRrdjFWR0pDNDhJMHVfNzhpazVXNWRXd2dRX05pOExIT3otT1pLWW1YbWljdkZFLUxIZmY5a3lFV0pJVjk3blZ0QjdkTjVPRVRqV2lIdktfN1BR?oc=5",
           "tipo": "nota"
+        },
+        {
+          "nombre": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3ZGVkJMQVpSNWxnSXpvbjJmQnNMQmd5bFE1cEpWbkRGdDdGMlU2WFRkeGtSWGxNbDBNSnFkVTRYUGJ3S2k1LTJZOElEb3dFUHpjejhRSGtod09ubl9zUkp3TGg4MUN3cmJpTENYNWxGc0JnWEpzZW94U3ZJU1AzdWx5Y21zdzlEdXp2Z0VNMkRNSEhZZzYta3BB?oc=5",
+          "tipo": "nota"
         }
       ],
       "region": "global",
@@ -55,23 +82,6 @@
         }
       ],
       "region": "ar"
-    },
-    {
-      "id": "fa6f0eb4215a",
-      "categoria": "ten",
-      "fecha": "2026-12-22T22:58+00:00",
-      "titulo": "La gran renovación del iPhone de Apple en 2027: ¿iPhone 20 renovado, iPhone plegable con Face ID?",
-      "resumen": "",
-      "fuente": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3ZGVkJMQVpSNWxnSXpvbjJmQnNMQmd5bFE1cEpWbkRGdDdGMlU2WFRkeGtSWGxNbDBNSnFkVTRYUGJ3S2k1LTJZOElEb3dFUHpjejhRSGtod09ubl9zUkp3TGg4MUN3cmJpTENYNWxGc0JnWEpzZW94U3ZJU1AzdWx5Y21zdzlEdXp2Z0VNMkRNSEhZZzYta3BB?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3ZGVkJMQVpSNWxnSXpvbjJmQnNMQmd5bFE1cEpWbkRGdDdGMlU2WFRkeGtSWGxNbDBNSnFkVTRYUGJ3S2k1LTJZOElEb3dFUHpjejhRSGtod09ubl9zUkp3TGg4MUN3cmJpTENYNWxGc0JnWEpzZW94U3ZJU1AzdWx5Y21zdzlEdXp2Z0VNMkRNSEhZZzYta3BB?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global"
     },
     {
       "id": "f5b2eb7fefb8",
@@ -118,8 +128,8 @@
       "id": "0cf745e71d41",
       "categoria": "ten",
       "fecha": "2026-12-22T22:26+00:00",
-      "titulo": "Cómo conseguir que se apruebe un diseño que aún se conserva dos semanas después",
-      "resumen": "Continuar leyendo en UX Collective »",
+      "titulo": "How to get an design approved that still holds two weeks later",
+      "resumen": "Continue reading on UX Collective »",
       "fuente": "UX Collective",
       "url": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4",
       "enlaces": [
@@ -129,16 +139,14 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "How to get an design approved that still holds two weeks later",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "4c07fc04dae2",
       "categoria": "ten",
       "fecha": "2026-12-22T22:25+00:00",
-      "titulo": "Cómo sobrevivir (y prosperar) en contenido en 2027",
-      "resumen": "Convertirse en un escritor más exitoso el próximo año tendrá poco que ver con la escritura. Aquí tienes un plan y un poco de ayuda de Aristóteles. Continuar leyendo en UX Collective »",
+      "titulo": "How to survive (and thrive) in content in 2027",
+      "resumen": "Becoming a more successful writer next year will have little to do with writing. Here’s a plan, and a little help from Aristotle. Continue reading on UX Collective »",
       "fuente": "UX Collective",
       "url": "https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4",
       "enlaces": [
@@ -148,16 +156,14 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "How to survive (and thrive) in content in 2027",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "dde128df4b48",
       "categoria": "ten",
       "fecha": "2026-12-22T22:23+00:00",
-      "titulo": "Adiós arco",
-      "resumen": "Por qué los pequeños detalles hicieron que Arc se sintiera mío The Browser Company anunció que Arc para Mac y Windows dejará de funcionar hoy, 22 de diciembre de 2026. Comencé a usar Arc hace 4 años. Cuando me senté...",
+      "titulo": "Goodbye Arc",
+      "resumen": "Why the little details made Arc feel like mine The Browser Company announced that Arc for Mac and Windows will stop working on today, 22 December 2026. I started using Arc 4 years ago. When I sat…",
       "fuente": "UX Collective",
       "url": "https://uxdesign.cc/goodbye-arc-069510a6d25a?source=rss----138adf9c44c---4",
       "enlaces": [
@@ -167,16 +173,14 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "Goodbye Arc",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "cf31f69f0be8",
       "categoria": "ten",
       "fecha": "2026-12-22T22:00+00:00",
-      "titulo": "Apple expande las alertas de seguridad mejoradas a Canadá con iOS 27.3",
-      "resumen": "Apple ha ampliado las alertas de seguridad mejoradas a los usuarios de iPhone en Canadá con iOS 27.3. La función le permite a Apple advertirle sobre emergencias como terremotos e inundaciones a través de Wi-Fi o datos móviles. más…",
+      "titulo": "Apple expands Enhanced Safety Alerts to Canada with iOS 27.3",
+      "resumen": "Apple has expanded Enhanced Safety Alerts to iPhone users in Canada with iOS 27.3 . The feature lets Apple warn you about emergencies like earthquakes and floods over Wi-Fi or cellular data. more…",
       "fuente": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada/",
       "enlaces": [
@@ -186,9 +190,7 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "Apple expands Enhanced Safety Alerts to Canada with iOS 27.3",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "88203d87d728",
@@ -266,8 +268,8 @@
       "id": "132c70e8bb7e",
       "categoria": "ten",
       "fecha": "2026-12-22T21:43+00:00",
-      "titulo": "iOS 27.3.1 corrige una falla del iPhone vinculada a un \"ataque extremadamente sofisticado\"",
-      "resumen": "Apple dice que una falla en la copia de seguridad del iPhone puede haber sido utilizada en un “ataque extremadamente sofisticado” contra individuos específicos. La solución llegó ayer con iOS 27.3.1 y iPadOS 27.3.1. más…",
+      "titulo": "iOS 27.3.1 fixes iPhone flaw linked to ‘extremely sophisticated attack’",
+      "resumen": "Apple says an iPhone backup flaw may have been used in an “extremely sophisticated attack” against specific individuals. The fix arrived yesterday with iOS 27.3.1 and iPadOS 27.3.1. more…",
       "fuente": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/",
       "enlaces": [
@@ -277,9 +279,7 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "iOS 27.3.1 fixes iPhone flaw linked to ‘extremely sophisticated attack’",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "0024acbf60cf",
@@ -336,8 +336,8 @@
       "id": "9d4e77db3cf4",
       "categoria": "ten",
       "fecha": "2026-12-22T20:21+00:00",
-      "titulo": "iOS 27 te permite usar dos iPhone con el mismo número de teléfono",
-      "resumen": "9to5Mac es presentado por Tello Mobile. Cambiar a Tello Mobile puede reducir el costo de su plan a tan solo $5 al mes, o un plan ilimitado por solo $25 al mes, todo en Estados Unidos...",
+      "titulo": "iOS 27 lets you use two iPhones with the same phone number",
+      "resumen": "9to5Mac is brought to you by Tello Mobile. Switching to Tello Mobile can bring the cost of your plan down to as little as $5 a month, or an unlimited plan for just $25 a month, all on America’s…",
       "fuente": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/",
       "enlaces": [
@@ -347,16 +347,14 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "iOS 27 lets you use two iPhones with the same phone number",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "c996b3683f33",
       "categoria": "ten",
       "fecha": "2026-12-22T20:20+00:00",
-      "titulo": "Apple ordenó reconocer públicamente las violaciones de la App Store en Corea del Sur",
-      "resumen": "Tras un reciente fallo del regulador de telecomunicaciones de Corea del Sur que resultó en una multa de 15,5 millones de dólares, Apple ha publicado una divulgación obligatoria de las violaciones de su App Store en su sitio web.…",
+      "titulo": "Apple ordered to publicly acknowledge App Store violations in South Korea",
+      "resumen": "Following a recent ruling by South Korea’s telecommunications regulator that resulted in a $15.5 million fine, Apple has published a mandatory disclosure of its App Store violations on its website.…",
       "fuente": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/22/apple-ordered-to-publicly-acknowledge-app-store-violations-in-south-korea/",
       "enlaces": [
@@ -366,9 +364,7 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "Apple ordered to publicly acknowledge App Store violations in South Korea",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "c1aad378cfcb",
@@ -444,8 +440,8 @@
       "id": "a9f7c86abb51",
       "categoria": "ten",
       "fecha": "2026-12-22T19:15+00:00",
-      "titulo": "iOS 27.3 hace que Apple Photos sea más transparente sobre la IA, estas son las novedades",
-      "resumen": "La aplicación Fotos de Apple comenzó recientemente a usar marcas de agua SynthID para contenido editado con IA, pero ahora con iOS 27.3 hay otro cambio clave para una mayor transparencia de la IA. más…",
+      "titulo": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new",
+      "resumen": "Apple’s Photos app recently started using SynthID watermarks for AI-edited content, but now with iOS 27.3 there’s another key change for greater AI transparency. more…",
       "fuente": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/",
       "enlaces": [
@@ -455,9 +451,7 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "7571d1145d42",
@@ -499,8 +493,8 @@
       "id": "e2e6a80c4a4a",
       "categoria": "ten",
       "fecha": "2026-12-22T18:57+00:00",
-      "titulo": "Apple lanza macOS 27.4 beta 1 actualizado, además de nuevas versiones beta para versiones anteriores de macOS",
-      "resumen": "En un movimiento algo poco común, Apple está lanzando versiones actualizadas de macOS 27.4 beta 1 y sus contrapartes para desarrolladores y probadores beta públicos, en lugar de lanzar una segunda versión beta. Aquí están los…",
+      "titulo": "Apple rolls out updated macOS 27.4 beta 1, plus new betas for older macOS versions",
+      "resumen": "In a somewhat rare move, Apple is rolling out updated builds of macOS 27.4 beta 1 and its counterparts to developers and public beta testers, rather than releasing a second beta. Here are the…",
       "fuente": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/22/apple-rolls-out-updated-macos-27-4-beta-1-plus-new-betas-for-older-macos-versions/",
       "enlaces": [
@@ -510,9 +504,7 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "Apple rolls out updated macOS 27.4 beta 1, plus new betas for older macOS versions",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "286680e41de4",
@@ -552,8 +544,8 @@
       "id": "19e3f635f2ec",
       "categoria": "ten",
       "fecha": "2026-12-22T18:44+00:00",
-      "titulo": "Apple lanza iOS 27.4 beta 1 revisada para iPhone y más",
-      "resumen": "Apple acaba de lanzar una revisión de iOS 27.4 beta 1 y una variedad de actualizaciones relacionadas. Esto es lo que sabemos hasta ahora. más…",
+      "titulo": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more",
+      "resumen": "Apple has just released a revision to iOS 27.4 beta 1 and a variety of related updates. Here’s what we know so far. more…",
       "fuente": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/",
       "enlaces": [
@@ -563,9 +555,7 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "59e6d3b291b1",
@@ -852,25 +842,6 @@
       "idioma_original": "en"
     },
     {
-      "id": "bdd135787bae",
-      "categoria": "ten",
-      "fecha": "2026-12-22T16:25+00:00",
-      "titulo": "Desarrollador BI (Power BI & Diseño UX/UI) - Trabajo Remoto",
-      "resumen": "",
-      "fuente": "LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbm1ueG42aHFNbXJuUHBsbF9LYXYzd0JUSVFWYjNSaU9xUG9QcUk5UTJnRTdoZF95ek9makF5Rzh2WHRseGFtSUEtU09VM1dmc2oxQlR3cG80a3ljeUlRNDNZbXRFbjJxSWxRYkZhUDE1RG1senlZSTlrckNmdWM4WHp5UkNaaDNQaVVBclhhQTR2d3FubnFqYWpLeERvSkdlYkw1ZmhVYw?oc=5",
-      "enlaces": [
-        {
-          "nombre": "LinkedIn",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbm1ueG42aHFNbXJuUHBsbF9LYXYzd0JUSVFWYjNSaU9xUG9QcUk5UTJnRTdoZF95ek9makF5Rzh2WHRseGFtSUEtU09VM1dmc2oxQlR3cG80a3ljeUlRNDNZbXRFbjJxSWxRYkZhUDE1RG1senlZSTlrckNmdWM4WHp5UkNaaDNQaVVBclhhQTR2d3FubnFqYWpLeERvSkdlYkw1ZmhVYw?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "BI Developer (Power BI & UX/UI Design) - Remote Work",
-      "idioma_original": "en"
-    },
-    {
       "id": "3e8d53ff1b81",
       "categoria": "ux",
       "fecha": "2026-12-22T16:17+00:00",
@@ -929,8 +900,8 @@
       "id": "8764274ad6f7",
       "categoria": "ten",
       "fecha": "2026-12-22T15:58+00:00",
-      "titulo": "Apple Health sigue evolucionando: estas son las novedades y las próximas novedades",
-      "resumen": "Las aplicaciones de salud y fitness de Apple acaban de recibir importantes actualizaciones en iOS 27.3 y hay más mejoras en camino. Esto es lo nuevo y lo que estará disponible próximamente. más…",
+      "titulo": "Apple Health keeps evolving, here’s what’s new and coming next",
+      "resumen": "Apple’s Health and Fitness apps just got some big upgrades in iOS 27.3, and more improvements are on the way. Here’s what’s new and coming soon. more…",
       "fuente": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/22/apple-health-keeps-evolving-heres-whats-new-and-coming-next/",
       "enlaces": [
@@ -940,9 +911,7 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "Apple Health keeps evolving, here’s what’s new and coming next",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "38a89fcda575",
@@ -1001,8 +970,8 @@
       "id": "798c206744e2",
       "categoria": "ten",
       "fecha": "2026-12-22T15:20+00:00",
-      "titulo": "Cambios multitarea en iOS 28, rumores de renovación de Apple Watch, Ask9to5Mac",
-      "resumen": "Benjamin y Chance regresan para el penúltimo episodio del año, con un gran segmento de Ask9to5Mac que cubre sus preguntas sobre el futuro de Apple, la inteligencia artificial, las aplicaciones meteorológicas y mucho más. También,…",
+      "titulo": "iOS 28 multitasking changes, Apple Watch revamp rumors, Ask9to5Mac",
+      "resumen": "Benjamin and Chance return for the penultimate episode of the year, with a big Ask9to5Mac segment covering your questions, about the future of Apple, AI, weather apps, and so much more. Also,…",
       "fuente": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/22/happy-hour-622/",
       "enlaces": [
@@ -1012,9 +981,7 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "iOS 28 multitasking changes, Apple Watch revamp rumors, Ask9to5Mac",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "99a7782cd307",
@@ -1118,6 +1085,11 @@
           "nombre": "Press Trust of India",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQU4xeVU5aklDN3FuS1Izd1d3YWFEQUlfRWVuN1RCMWNiMkZCcEdiRFpkaG1NNXpLN0N5T09OVnpOcHJFd0R4Rk11NlRGdUJIdXFRU280LXd5ZEpKZVgxN3FiR1RDbmVsbmdYMGswNkZDd0x6OHdueG9tdlZPWHdJUGFqVUVwSjFMcFFTTEJRaDBielpBeHpLWWVRU1BtZFBub3RkVHNvTktzSUpTZmhCMXFXWnJoZE9EcHRHNGdCNS1OdkV4Snh6ajl0YmdBdXBsX2Mw?oc=5",
           "tipo": "nota"
+        },
+        {
+          "nombre": "India's News.Net",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT3ZCem41SGhMWFJrQmFvbE00d1N2ZHJXY3RvTFF1OHdfNklDNGVPc2NjYXNqQnNvM0w4Z1FUMTVMZ3pLMWV0c2F3OW1ORmlkakNVbkVOUk9yOTlpYVUzYW5lMWo2WGJZTTNXWFdDWWtXZnl6OHF3d0hDeFRGdUhYUE8tZXAtUWh6TVVZNDI4RHM1WmMwd0FubVRlOUxST1REMDFyQ3dadkFxR25veUY1M2lEa0g2ejZVZ3QzcXd5LUFtM3ZUanpYa0lueDVKQQ?oc=5",
+          "tipo": "nota"
         }
       ],
       "region": "global",
@@ -1128,8 +1100,8 @@
       "id": "e40710e83981",
       "categoria": "ten",
       "fecha": "2026-12-22T14:40+00:00",
-      "titulo": "El rediseño StandBy de iOS 27.3 deja a los usuarios sin estas esferas de reloj",
-      "resumen": "iOS 27.3 lleva la experiencia StandBy rediseñada del iPhone Duo a otros iPhones. Pero para algunos usuarios, el cambio más notable es lo que falta. más…",
+      "titulo": "iOS 27.3’s StandBy redesign leaves users missing these clock faces",
+      "resumen": "iOS 27.3 brings the redesigned StandBy experience from iPhone Duo to other iPhones. But for some users, the most noticeable change is what’s missing. more…",
       "fuente": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces/",
       "enlaces": [
@@ -1139,9 +1111,7 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "iOS 27.3’s StandBy redesign leaves users missing these clock faces",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "e05d4f770c0b",
@@ -1367,8 +1337,8 @@
       "id": "c1aa7547044a",
       "categoria": "ten",
       "fecha": "2026-12-22T13:00+00:00",
-      "titulo": "Diseño de recomendaciones de IA que los usuarios pueden poseer",
-      "resumen": "Las recomendaciones de IA funcionan mejor cuando la interfaz brinda a las personas lo que necesitan para tomar decisiones informadas y apropiarse de sus próximos pasos. Este artículo presenta un diagnóstico de cinco preguntas que...",
+      "titulo": "Designing AI Recommendations Users Can Own",
+      "resumen": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that…",
       "fuente": "Smashing Magazine",
       "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
       "enlaces": [
@@ -1383,9 +1353,7 @@
           "tipo": "oficial"
         }
       ],
-      "region": "global",
-      "titulo_original": "Designing AI Recommendations Users Can Own",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "f15d51d0ebdf",
@@ -1399,6 +1367,11 @@
         {
           "nombre": "iPhone in Canada",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdkVtRnhmNGVwRFF6aFZGUnRmMXZ3NFBEQmxtQkxMbXA1dHh3bnN4NE5pWmc1bXYwT3ZkRUlMMGJ3X2U3dktNdjhNdTY3OXF2TXJ4V3NpNUthYXN5OUJybmFHR0wwbkRLZHN0TWR5ZklmT0RrTWpUVkY0TFpTYUloZVdLLWRQNkx3VTRCTFJ3?oc=5",
+          "tipo": "nota"
+        },
+        {
+          "nombre": "9to5Mac",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DNVdjREJCRmRBUjktS3hKa2oxMTJoSHFqTUtJRHd0NjNCQlc0UlB4RGd1bVdPbTNvaTNtS1lQZlJQYTI1LUI0TVhIblA0WHJWcE1PX1hiZnVqd3NDVl9UNlQyWQ?oc=5",
           "tipo": "nota"
         }
       ],
@@ -1427,8 +1400,8 @@
       "id": "8822f48a8c7a",
       "categoria": "ten",
       "fecha": "2026-12-22T12:44+00:00",
-      "titulo": "iOS 27 ejecutándose en un Samsung Galaxy S26 sin emulador",
-      "resumen": "El trabajo de codificación asistido por IA está produciendo resultados impresionantes y a veces sorprendentes, entre ellos, lograr que iOS 27 se ejecute en un teléfono Android. Para ser claros, esto no es un emulador, es el...",
+      "titulo": "iOS 27 running on a Samsung Galaxy S26 without an emulator",
+      "resumen": "AI-assisted coding work is producing some impressive and sometimes surprising results – among them, managing to get iOS 27 running on an Android phone. To be clear, this isn’t an emulator, it’s the…",
       "fuente": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator/",
       "enlaces": [
@@ -1438,9 +1411,7 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "iOS 27 running on a Samsung Galaxy S26 without an emulator",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "0e40ba2d7a79",
@@ -1700,25 +1671,6 @@
       ],
       "region": "global",
       "titulo_original": "Give your parents' Android phone a makeover with these easy settings and widgets",
-      "idioma_original": "en"
-    },
-    {
-      "id": "0aa87693d938",
-      "categoria": "ten",
-      "fecha": "2026-12-22T10:49+00:00",
-      "titulo": "Crompton hace que el cuidado de la ropa sea más cómodo con su nuevo vaporizador plegable Fabriwizz",
-      "resumen": "",
-      "fuente": "India's News.Net",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT3ZCem41SGhMWFJrQmFvbE00d1N2ZHJXY3RvTFF1OHdfNklDNGVPc2NjYXNqQnNvM0w4Z1FUMTVMZ3pLMWV0c2F3OW1ORmlkakNVbkVOUk9yOTlpYVUzYW5lMWo2WGJZTTNXWFdDWWtXZnl6OHF3d0hDeFRGdUhYUE8tZXAtUWh6TVVZNDI4RHM1WmMwd0FubVRlOUxST1REMDFyQ3dadkFxR25veUY1M2lEa0g2ejZVZ3QzcXd5LUFtM3ZUanpYa0lueDVKQQ?oc=5",
-      "enlaces": [
-        {
-          "nombre": "India's News.Net",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT3ZCem41SGhMWFJrQmFvbE00d1N2ZHJXY3RvTFF1OHdfNklDNGVPc2NjYXNqQnNvM0w4Z1FUMTVMZ3pLMWV0c2F3OW1ORmlkakNVbkVOUk9yOTlpYVUzYW5lMWo2WGJZTTNXWFdDWWtXZnl6OHF3d0hDeFRGdUhYUE8tZXAtUWh6TVVZNDI4RHM1WmMwd0FubVRlOUxST1REMDFyQ3dadkFxR25veUY1M2lEa0g2ejZVZ3QzcXd5LUFtM3ZUanpYa0lueDVKQQ?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "Crompton Makes Garment Care More Convenient with its New Fabriwizz Foldable Garment Steamer",
       "idioma_original": "en"
     },
     {
@@ -2324,8 +2276,8 @@
       "id": "4b535f9964a9",
       "categoria": "ten",
       "fecha": "2026-12-21T23:45+00:00",
-      "titulo": "Novedades de las actualizaciones del sistema Google de diciembre de 2026 de Android [U: Emparejamiento transitivo]",
-      "resumen": "Las \"Notas de la versión del sistema de Google\" mensuales detallan principalmente las novedades de los servicios Play, Play Store y la actualización del sistema Play en teléfonos/tabletas Android, Wear OS, Google/Android TV, Auto y PC....",
+      "titulo": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
+      "resumen": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC.…",
       "fuente": "9to5Google",
       "url": "https://9to5google.com/2026/12/21/december-2026-google-system-updates/",
       "enlaces": [
@@ -2335,9 +2287,7 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "547eafd5ae2b",
@@ -2352,21 +2302,7 @@
           "nombre": "아시아경제",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yTnhQZWxDRng0dmFMSVBvZTVYWVpKbGprRF9tQ2RBZzVQSHM1QnI1Sk12SnhLbjVRYkZwd1liLV9LR2tWcG9HdVltM2xJcWVTbkt4V055d095ZnF5RUUyZGFDRE8?oc=5",
           "tipo": "nota"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "CJ OnStyle Implements UI/UX Tailored for Foldable Phones",
-      "idioma_original": "en"
-    },
-    {
-      "id": "6e80833ca544",
-      "categoria": "ten",
-      "fecha": "2026-12-21T23:43+00:00",
-      "titulo": "CJ OnStyle implementa UI/UX adaptada a teléfonos plegables",
-      "resumen": "",
-      "fuente": "아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45cXI5N1BiV1dqYVZHS0gzNHBXd1RsLVdtT0tyei01M0s1ekhfbGszTjFXSndUeDJiak5QekR1aVdBUXY3eHNlU21WRW1pZllHWDcyVENnVU5ybDdmcmxERUozYnhjVDUtTUExYnZCdlhxZG91WVE?oc=5",
-      "enlaces": [
+        },
         {
           "nombre": "아시아경제",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45cXI5N1BiV1dqYVZHS0gzNHBXd1RsLVdtT0tyei01M0s1ekhfbGszTjFXSndUeDJiak5QekR1aVdBUXY3eHNlU21WRW1pZllHWDcyVENnVU5ybDdmcmxERUozYnhjVDUtTUExYnZCdlhxZG91WVE?oc=5",
@@ -2487,8 +2423,8 @@
       "id": "b58641b77560",
       "categoria": "ten",
       "fecha": "2026-12-21T22:01+00:00",
-      "titulo": "Por qué los diseñadores de moda dibujan en tela, no en píxeles",
-      "resumen": "El medio en el que se crea el prototipo da forma a las soluciones que se pueden imaginar. El estudio de drapeado de moda lo sabe. El diseño de producto se está poniendo al día. Tela plisada en forma de vestido. Estructura el boceto nunca…",
+      "titulo": "Why fashion designers sketch in fabric, not pixels",
+      "resumen": "The medium you prototype in shapes the solutions you can imagine. Fashion’s draping studio knows this. Product design is catching up. Pleated fabric on a dress form. Structure the sketch never…",
       "fuente": "UX Collective",
       "url": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4",
       "enlaces": [
@@ -2498,9 +2434,24 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "Why fashion designers sketch in fabric, not pixels",
-      "idioma_original": "en"
+      "region": "global"
+    },
+    {
+      "id": "2ad39cd1bf6f",
+      "categoria": "ten",
+      "fecha": "2026-12-21T22:00+00:00",
+      "titulo": "Ego, not AI, will be the downfall of the designer",
+      "resumen": "How artificial intelligence is exposing a problem the design profession has long ignored Image source: Getty Images Much of the criticism surrounding generative AI within the design community centers…",
+      "fuente": "UX Collective",
+      "url": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4",
+      "enlaces": [
+        {
+          "nombre": "UX Collective",
+          "url": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global"
     },
     {
       "id": "4223800ef256",
@@ -2518,25 +2469,6 @@
         }
       ],
       "region": "ar"
-    },
-    {
-      "id": "2ad39cd1bf6f",
-      "categoria": "ten",
-      "fecha": "2026-12-21T22:00+00:00",
-      "titulo": "El ego, no la IA, será la perdición del diseñador",
-      "resumen": "Cómo la inteligencia artificial está exponiendo un problema que la profesión del diseño ha ignorado durante mucho tiempo Fuente de la imagen: Getty Images Gran parte de las críticas en torno a la IA generativa dentro de la comunidad de diseño se centran...",
-      "fuente": "UX Collective",
-      "url": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4",
-      "enlaces": [
-        {
-          "nombre": "UX Collective",
-          "url": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "Ego, not AI, will be the downfall of the designer",
-      "idioma_original": "en"
     },
     {
       "id": "61bfc92cc2bc",
@@ -2597,8 +2529,8 @@
       "id": "179e5e84de36",
       "categoria": "ten",
       "fecha": "2026-12-21T21:22+00:00",
-      "titulo": "La aplicación Find My de iOS 27 agrega una función conveniente que he deseado durante mucho tiempo",
-      "resumen": "iOS 27 está repleto de nuevas funciones, incluidas varias para la aplicación Find My. Una actualización a Find My (duraciones de uso compartido personalizadas) otorga una solicitud de función que he tenido durante años. más…",
+      "titulo": "iOS 27’s Find My app adds convenient feature I’ve long wished for",
+      "resumen": "iOS 27 is packed with new features, including several for the Find My app . One upgrade to Find My—custom sharing durations—grants a feature request I’ve had for years. more…",
       "fuente": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for/",
       "enlaces": [
@@ -2608,9 +2540,7 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "iOS 27’s Find My app adds convenient feature I’ve long wished for",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "c4da921d15dd",
@@ -2628,25 +2558,6 @@
         }
       ],
       "region": "ar"
-    },
-    {
-      "id": "bf1245772013",
-      "categoria": "ten",
-      "fecha": "2026-12-21T21:11+00:00",
-      "titulo": "X lanza Liquid Glass para todos los usuarios de iPhone",
-      "resumen": "",
-      "fuente": "9to5Mac",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DNVdjREJCRmRBUjktS3hKa2oxMTJoSHFqTUtJRHd0NjNCQlc0UlB4RGd1bVdPbTNvaTNtS1lQZlJQYTI1LUI0TVhIblA0WHJWcE1PX1hiZnVqd3NDVl9UNlQyWQ?oc=5",
-      "enlaces": [
-        {
-          "nombre": "9to5Mac",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DNVdjREJCRmRBUjktS3hKa2oxMTJoSHFqTUtJRHd0NjNCQlc0UlB4RGd1bVdPbTNvaTNtS1lQZlJQYTI1LUI0TVhIblA0WHJWcE1PX1hiZnVqd3NDVl9UNlQyWQ?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "X rolls out Liquid Glass to everyone on iPhone",
-      "idioma_original": "en"
     },
     {
       "id": "1dc0e4b357cd",
@@ -2936,8 +2847,8 @@
       "id": "51a803947f48",
       "categoria": "ten",
       "fecha": "2026-12-21T18:39+00:00",
-      "titulo": "Apple lanza iOS 27.3.1 para iPhone, estas son las novedades",
-      "resumen": "Apple ha lanzado hoy una nueva actualización de software para usuarios de iPhone: iOS 27.3.1. Esto es lo nuevo. más…",
+      "titulo": "Apple releases iOS 27.3.1 for iPhone, here’s what’s new",
+      "resumen": "Apple has released a new software update for iPhone users today: iOS 27.3.1. Here’s what’s new. more…",
       "fuente": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new/",
       "enlaces": [
@@ -2947,9 +2858,7 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "Apple releases iOS 27.3.1 for iPhone, here’s what’s new",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "782ff958f08c",
@@ -3200,6 +3109,11 @@
           "nombre": "SamMobile",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYVpjWkttb0tSemstMFRlZGhhWksxYjNQaVo2T1F5ck1HTWNEOHhYMzNYQkd3TEdGYVNicTdna3lfWkRwSUlFdkVlWldORVAyZEN5UkNMenZscFRjTFRVTjlvOFAwaDVJMDBQbHFrNlJFS0RrX0ZiNVhNRG5RQjl5Mmx4OTU5VTMxMkZUcGlVRm9kdw?oc=5",
           "tipo": "nota"
+        },
+        {
+          "nombre": "Meteora Web",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWmtFZk9jSzRQcE96ejZySWF4MTZwbWR3MnlQblhBVm9kSkM5dEFubkVtdU90Z08zUGF3QVZzZnRQUnhtTzk1dzBuNnhCdEl6SG9ybDNyYTF5SzY4RTNYakFHWXlqYTRNUkhPNmdnNkV0dkRwUnZkMHNTX24wdFpxMHJhSDFiYXN6QVhBZkhaRGlEZzYxRXNVRl9TNFkteFdaUzhGekRxVEU2QWdpZUh6Q0NabXlVLW9qMWFN?oc=5",
+          "tipo": "nota"
         }
       ],
       "region": "global",
@@ -3282,8 +3196,8 @@
       "id": "a29f83f41ee7",
       "categoria": "ten",
       "fecha": "2026-12-21T15:20+00:00",
-      "titulo": "Messages obtuvo dos actualizaciones de funciones que realmente necesitaba en iOS 27",
-      "resumen": "iOS 27 introdujo una amplia variedad de funciones nuevas en muchas aplicaciones de Apple, incluida Mensajes. Aquí hay dos actualizaciones recientes de Mensajes que la aplicación realmente necesitaba. más…",
+      "titulo": "Messages got two feature upgrades it really needed in iOS 27",
+      "resumen": "iOS 27 introduced a wide variety of new features across many Apple apps, including Messages . Here are two recent upgrades for Messages that the app really needed. more…",
       "fuente": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/21/messages-got-two-feature-upgrades-it-really-needed-in-ios-27/",
       "enlaces": [
@@ -3293,9 +3207,7 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "Messages got two feature upgrades it really needed in iOS 27",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "d52c28bf4f07",
@@ -3356,8 +3268,8 @@
       "id": "04f509d7dcb6",
       "categoria": "ten",
       "fecha": "2026-12-21T14:30+00:00",
-      "titulo": "Apple Photos pronto podría recibir otro rediseño de la aplicación, así es como se ve",
-      "resumen": "Apple Photos recibió un gran rediseño por última vez en iOS 18 y resultó controvertido. Ahora el filtrador pdfu ha encontrado evidencia en el código de iOS 27 de otro gran cambio de diseño en proceso para la aplicación Fotos. más…",
+      "titulo": "Apple Photos could soon get another app redesign, here’s what it looks like",
+      "resumen": "Apple Photos last got a big redesign in iOS 18, and it proved controversial. Now leaker pdfu has found evidence in iOS 27 code of another big design change in the works for the Photos app. more…",
       "fuente": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/21/apple-photos-could-soon-get-another-app-redesign-heres-what-it-looks-like/",
       "enlaces": [
@@ -3367,9 +3279,7 @@
           "tipo": "nota"
         }
       ],
-      "region": "global",
-      "titulo_original": "Apple Photos could soon get another app redesign, here’s what it looks like",
-      "idioma_original": "en"
+      "region": "global"
     },
     {
       "id": "11352a33efc4",
@@ -3492,21 +3402,7 @@
           "nombre": "India TV News",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZEg0SUE3M1B4YVVnSldpVmtFS2oxMTFCV2hETlZtUEZyTmhmNXdOLXcyTVFhQmZ5U2NrV002andFcTZ4NjZ1NFVfX0FsTnpybGNyUDlfdTVvb21yVUx3b2xRb2ZsaDBwWmU1S1Y0N0lfeGZ4QVd0bmZudXFYbmdZMTZQd2NXczRWcVdoVjlFUmFiaUNueVkzd28xSmROZkRVMHlENFotN1hRMzVpZDRFa0U2dXpjRU5vRWpoZFZwbHlXNEU4cDJlMVhoN3B3R0tuQTB1dG1jcFZfdWFBTzJNRmRiRdIB6AFBVV95cUxQVDYzWVFJMkVkaHB6QU40LXM4RV9JNE03WmR3bjJuQm5weWVCM2hEcUgzUFhuUzcxVWpYamxPTmxvOEZ3NDFpSHJXUHBKTmRkcEx4U3ZoMXl1UE82MkFCSjZ5TnF0RjltVnNOaXNKUldJTnUzR3VjWEw4ZGRuNFlwa3I0S0xaWGFtQ0Y2LXNLdWxyMWlfS3ZEY1lKOXJSb09DSDRYN3BkTTFSa2Z4aG9pZmdndXVxVG83OVJOY1BXZkc5Y3FOQnYxN05qSnQwNXVlX2p5aG9zVk9STXdZLXhBZnFZbk5RX0xl?oc=5",
           "tipo": "nota"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "WhatsApp Beta for iPhone gets new Chat Bar with wider text box and redesigned controls",
-      "idioma_original": "en"
-    },
-    {
-      "id": "9d90a13af454",
-      "categoria": "ten",
-      "fecha": "2026-12-21T13:38+00:00",
-      "titulo": "WhatsApp Beta para iPhone obtiene una nueva barra de chat con un cuadro de texto más amplio y controles rediseñados",
-      "resumen": "",
-      "fuente": "India TV News",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZEg0SUE3M1B4YVVnSldpVmtFS2oxMTFCV2hETlZtUEZyTmhmNXdOLXcyTVFhQmZ5U2NrV002andFcTZ4NjZ1NFVfX0FsTnpybGNyUDlfdTVvb21yVUx3b2xRb2ZsaDBwWmU1S1Y0N0lfeGZ4QVd0bmZudXFYbmdZMTZQd2NXczRWcVdoVjlFUmFiaUNueVkzd28xSmROZkRVMHlENFotN1hRMzVpZDRFa0U2dXpjRU5vRWpoZFZwbHlXNEU4cDJlMVhoN3B3R0tuQTB1dG1jcFZfdWFBTzJNRmRiRQ?oc=5",
-      "enlaces": [
+        },
         {
           "nombre": "India TV News",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZEg0SUE3M1B4YVVnSldpVmtFS2oxMTFCV2hETlZtUEZyTmhmNXdOLXcyTVFhQmZ5U2NrV002andFcTZ4NjZ1NFVfX0FsTnpybGNyUDlfdTVvb21yVUx3b2xRb2ZsaDBwWmU1S1Y0N0lfeGZ4QVd0bmZudXFYbmdZMTZQd2NXczRWcVdoVjlFUmFiaUNueVkzd28xSmROZkRVMHlENFotN1hRMzVpZDRFa0U2dXpjRU5vRWpoZFZwbHlXNEU4cDJlMVhoN3B3R0tuQTB1dG1jcFZfdWFBTzJNRmRiRQ?oc=5",
@@ -3516,23 +3412,6 @@
       "region": "global",
       "titulo_original": "WhatsApp Beta for iPhone gets new Chat Bar with wider text box and redesigned controls",
       "idioma_original": "en"
-    },
-    {
-      "id": "59c145d07995",
-      "categoria": "ten",
-      "fecha": "2026-12-21T13:37+00:00",
-      "titulo": "One UI 9 Watch en Galaxy Watch 7 LTE y Watch Ultra, actualización estable en distribución",
-      "resumen": "",
-      "fuente": "Meteora Web",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWmtFZk9jSzRQcE96ejZySWF4MTZwbWR3MnlQblhBVm9kSkM5dEFubkVtdU90Z08zUGF3QVZzZnRQUnhtTzk1dzBuNnhCdEl6SG9ybDNyYTF5SzY4RTNYakFHWXlqYTRNUkhPNmdnNkV0dkRwUnZkMHNTX24wdFpxMHJhSDFiYXN6QVhBZkhaRGlEZzYxRXNVRl9TNFkteFdaUzhGekRxVEU2QWdpZUh6Q0NabXlVLW9qMWFN?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Meteora Web",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWmtFZk9jSzRQcE96ejZySWF4MTZwbWR3MnlQblhBVm9kSkM5dEFubkVtdU90Z08zUGF3QVZzZnRQUnhtTzk1dzBuNnhCdEl6SG9ybDNyYTF5SzY4RTNYakFHWXlqYTRNUkhPNmdnNkV0dkRwUnZkMHNTX24wdFpxMHJhSDFiYXN6QVhBZkhaRGlEZzYxRXNVRl9TNFkteFdaUzhGekRxVEU2QWdpZUh6Q0NabXlVLW9qMWFN?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "global"
     },
     {
       "id": "4ebbae9b3efb",
@@ -3550,6 +3429,40 @@
         }
       ],
       "region": "ar"
+    },
+    {
+      "id": "266ccf8be5ca",
+      "categoria": "ten",
+      "fecha": "2026-12-21T12:21+00:00",
+      "titulo": "Halide developer weighs in on whether the iPhone Duo cameras are good enough",
+      "resumen": "One of the biggest compromises you have to make when choosing the iPhone Duo over the iPhone 18 Pro are the photographic ones. You’d expect the developer of Halide to be particularly critical of…",
+      "fuente": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/21/halide-developer-weighs-in-on-whether-the-iphone-duo-cameras-are-good-enough/",
+      "enlaces": [
+        {
+          "nombre": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/21/halide-developer-weighs-in-on-whether-the-iphone-duo-cameras-are-good-enough/",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global"
+    },
+    {
+      "id": "13f1859ac739",
+      "categoria": "ten",
+      "fecha": "2026-12-21T12:07+00:00",
+      "titulo": "Human in the loop, GTA VI, Your idea sucks",
+      "resumen": "Weekly curated resources for designers — thinkers and makers. “Human-in-the-loop refers to human oversight of what AI does. However, from what I’m seeing, the weak link in this process is,…",
+      "fuente": "UX Collective",
+      "url": "https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3?source=rss----138adf9c44c---4",
+      "enlaces": [
+        {
+          "nombre": "UX Collective",
+          "url": "https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3?source=rss----138adf9c44c---4",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global"
     },
     {
       "id": "245bed51ad5e",
@@ -3727,6 +3640,40 @@
       "region": "ar"
     },
     {
+      "id": "5e5f47cbb4de",
+      "categoria": "ten",
+      "fecha": "2026-12-21T07:56+00:00",
+      "titulo": "How to engineer brand visual design",
+      "resumen": "When the branding rules live inside a generator, anyone can make something new that still belongs to the brand Continue reading on UX Collective »",
+      "fuente": "UX Collective",
+      "url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
+      "enlaces": [
+        {
+          "nombre": "UX Collective",
+          "url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global"
+    },
+    {
+      "id": "b74f84fb46dd",
+      "categoria": "ten",
+      "fecha": "2026-12-21T07:55+00:00",
+      "titulo": "Speech is the next major frontier for UX and design",
+      "resumen": "Why UIs may be shifting away from something you touch to something you talk to. Continue reading on UX Collective »",
+      "fuente": "UX Collective",
+      "url": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
+      "enlaces": [
+        {
+          "nombre": "UX Collective",
+          "url": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global"
+    },
+    {
       "id": "f6c92956d50c",
       "categoria": "emp",
       "fecha": "2026-12-21T05:05+00:00",
@@ -3798,6 +3745,40 @@
         }
       ],
       "region": "ar"
+    },
+    {
+      "id": "e10338613c9a",
+      "categoria": "ten",
+      "fecha": "2026-12-20T23:40+00:00",
+      "titulo": "Hands-on: Belkin’s leather iPhone Duo MagSafe wallet has a kickstand, fits 4 cards",
+      "resumen": "iPhone Duo, because of its shorter form factor, doesn’t work with most MagSafe accessories on the market. Belkin, along with many other accessory makers, have started producing accessories made for…",
+      "fuente": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/20/belkin-magsafe-wallet-made-for-iphone-duo-hands-on/",
+      "enlaces": [
+        {
+          "nombre": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/20/belkin-magsafe-wallet-made-for-iphone-duo-hands-on/",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global"
+    },
+    {
+      "id": "1a9faabe9ff7",
+      "categoria": "ten",
+      "fecha": "2026-12-20T17:17+00:00",
+      "titulo": "iPhone Duo: Three iPad-inspired improvements I’d like to see with iOS 28",
+      "resumen": "iPhone Duo has been a wonderful phone to use , but that doesn’t mean it’s perfect. Hardware wise, I’m actually quite happy with it – except for a lack of face unlock on the inner display. On the…",
+      "fuente": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad/",
+      "enlaces": [
+        {
+          "nombre": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad/",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global"
     },
     {
       "id": "0cc8bcab68cd",
@@ -5974,346 +5955,77 @@
         }
       ],
       "region": "ar"
-    },
-    {
-      "id": "00e18f8e1ca8",
-      "categoria": "ux",
-      "fecha": "2026-12-16T11:24+00:00",
-      "titulo": "Argentina: la ANSES cierra los pagos a jubilados mínimos y sigue con las asignaciones familiares",
-      "resumen": "",
-      "fuente": "Prensa Mercosur",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORGw0YzVrRHZzcXpmcm42OFBXQy1vSTNRYW5aUXdXZ1BUeWRfaG9uMnU2ZkkxODQyVVh1c2YybGR2RFdVX2YxaU1udDA2djdPclNnSURwa3RXZjFzc3kwWlRvQ2U1THJBdllnUGN2TUtMQlhab3llakU0eXRGTWNJR0xhY0oyT3J0NTRna3BRMDN5ejB0UTBOVXNWRU1Sc1BYcS01QnlKWjdRc1hlT1Rjdi1RdFoxdE1Na3FUOVVXRld0YmJ4NmRHUnpmRzZPY1E?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Prensa Mercosur",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORGw0YzVrRHZzcXpmcm42OFBXQy1vSTNRYW5aUXdXZ1BUeWRfaG9uMnU2ZkkxODQyVVh1c2YybGR2RFdVX2YxaU1udDA2djdPclNnSURwa3RXZjFzc3kwWlRvQ2U1THJBdllnUGN2TUtMQlhab3llakU0eXRGTWNJR0xhY0oyT3J0NTRna3BRMDN5ejB0UTBOVXNWRU1Sc1BYcS01QnlKWjdRc1hlT1Rjdi1RdFoxdE1Na3FUOVVXRld0YmJ4NmRHUnpmRzZPY1E?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "42bb827a2b34",
-      "categoria": "reg",
-      "fecha": "2026-12-16T10:56+00:00",
-      "titulo": "Home banking Macro y MacroChat: así funciona su nueva banca digital",
-      "resumen": "",
-      "fuente": "Rosario3",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc05OT01EWDNwTXg2Zngydjd5VzViSEhwMDJZSW1XZmFER21TcU84VWxOT1FUMW9UWDROREVJNDJQNTJ3ZHQxQUs5QmVUMnpaVGVPa011OFdEOElTVG44X3JaOGFrOURtRnc4WHVMZ1NpMDluc0VhRGJvQU15SGNEQ0FSTVN5VjdKWVlaYnM2MGhsMkIyeFJObUwxQVhTUERqUHJaWF85OGJwell2aWVMX2lxb3JZS0RNbWRPd0ZvbW1wMWJDdnc?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Rosario3",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc05OT01EWDNwTXg2Zngydjd5VzViSEhwMDJZSW1XZmFER21TcU84VWxOT1FUMW9UWDROREVJNDJQNTJ3ZHQxQUs5QmVUMnpaVGVPa011OFdEOElTVG44X3JaOGFrOURtRnc4WHVMZ1NpMDluc0VhRGJvQU15SGNEQ0FSTVN5VjdKWVlaYnM2MGhsMkIyeFJObUwxQVhTUERqUHJaWF85OGJwell2aWVMX2lxb3JZS0RNbWRPd0ZvbW1wMWJDdnc?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "7d5828d84264",
-      "categoria": "reg",
-      "fecha": "2026-12-16T09:07+00:00",
-      "titulo": "Mercado Pago ya es banco y más billeteras irán por la licencia en 2027",
-      "resumen": "",
-      "fuente": "iProUP",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSWM3QmVYd0szNFB0amdBNHVpQTZXblRFVG9SZTJMamNJX2VEQkROWkdXbXUwN29jd2pibWIyMVR1ZEt2TWpRMWpfVlBXYkx3YkpkSUtlN1g0Q0IzS3c4enNqUVhKZVBkMmJKQkF0ZUtKUHVYTnAwVm04ZzhRalBvVmRSNXpicDEwdkR1MURKb3RNWllXV1JHNjFRSm9HUUFUUmM5R0ZtajZ0TmpZNjUxQ3dKWkzSAboBQVVfeXFMT3hCNnR3bTM4TkN4alhnZUppQXR0YThObkdjZDlDSXpaY0l4LW1ISXRVZWdiV2l0dnBCMFBLU1JwSXJmVnZrY2xHQl9UYXFGZ1JETDFiam8tc0VvRXNzbUxaUkxkWlZlY3pMWG5nelhGYndqaUpwWDZVRy1kTF9MZkQyZXRyUjRSSmRfSDBBdzJmam0tbkZZb05nRmpfWDlYRlhKcXF2RzQyNndNbGl5d1h4aVl0NDZTSXpR?oc=5",
-      "enlaces": [
-        {
-          "nombre": "iProUP",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSWM3QmVYd0szNFB0amdBNHVpQTZXblRFVG9SZTJMamNJX2VEQkROWkdXbXUwN29jd2pibWIyMVR1ZEt2TWpRMWpfVlBXYkx3YkpkSUtlN1g0Q0IzS3c4enNqUVhKZVBkMmJKQkF0ZUtKUHVYTnAwVm04ZzhRalBvVmRSNXpicDEwdkR1MURKb3RNWllXV1JHNjFRSm9HUUFUUmM5R0ZtajZ0TmpZNjUxQ3dKWkzSAboBQVVfeXFMT3hCNnR3bTM4TkN4alhnZUppQXR0YThObkdjZDlDSXpaY0l4LW1ISXRVZWdiV2l0dnBCMFBLU1JwSXJmVnZrY2xHQl9UYXFGZ1JETDFiam8tc0VvRXNzbUxaUkxkWlZlY3pMWG5nelhGYndqaUpwWDZVRy1kTF9MZkQyZXRyUjRSSmRfSDBBdzJmam0tbkZZb05nRmpfWDlYRlhKcXF2RzQyNndNbGl5d1h4aVl0NDZTSXpR?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "214ea081cd49",
-      "categoria": "reg",
-      "fecha": "2026-12-16T09:07+00:00",
-      "titulo": "Más billeteras van por la licencia bancaria, pero no todas podrán seguir a Mercado Pago",
-      "resumen": "",
-      "fuente": "Rosario Finanzas",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSWxORnh6NWQ3NFZzRVN2S3V2ZmNHN0VfSDU0TXRsaksxblVxT3UzYjhDc3N3endTS1N5Sk5Ua1pUaldkQ1hSS0ctS2xCU2xETndUMmc0Z05rV3EyS3VHc1RkZ3d6SExMbjZLRGJSQ3V0MUxEY2l1aHNWTVlEVWNveklEdng4ZGlkWjh0WV9EVWxZelFNSEF0R0k4UXVzZHRNaDN6cGVRNnpOZEpWb25LdkFYVjl4U0kwbmpVSkJrTQ?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Rosario Finanzas",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSWxORnh6NWQ3NFZzRVN2S3V2ZmNHN0VfSDU0TXRsaksxblVxT3UzYjhDc3N3endTS1N5Sk5Ua1pUaldkQ1hSS0ctS2xCU2xETndUMmc0Z05rV3EyS3VHc1RkZ3d6SExMbjZLRGJSQ3V0MUxEY2l1aHNWTVlEVWNveklEdng4ZGlkWjh0WV9EVWxZelFNSEF0R0k4UXVzZHRNaDN6cGVRNnpOZEpWb25LdkFYVjl4U0kwbmpVSkJrTQ?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "0dd626e7a07a",
-      "categoria": "reg",
-      "fecha": "2026-12-16T08:27+00:00",
-      "titulo": "Cómo evitar estafas cripto: claves de LABITCONF 2026",
-      "resumen": "",
-      "fuente": "iProfesional",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeFJ6eUMzM2RzOWh5UXpQVDFra3VubkJacEpmOTFEWktBaW1VUDltZDY0VXg0N1lTbVpvUjNfUkxiekpVOF9WV3g2a19Ib2p1OG1MMHp6ZW5qMDBjNmJhSmUwTDVlUE45Slp3NkY3dmU1czd5TWR3NnNTNHFZSDJtRVFjX2JwMzQtb0ZiSHR1WkZpeDBoOWNoOEhB0gGfAUFVX3lxTE5TNTNNZEhIU210WkNHdGtrWmd3SmowbFJKUjBRSmMxdjFQWmRZUWFHMGZtalNIU2NDMG84NkVkZGQxZ2RadElPT2k3RHZmbTJNdG51aWhxYnFYWEdpYXZvMnhCRDBRX1FVdFRvUUVqOE04RFRxYk9IRi1WN3NFSTRkSVpVcXBOWVdhMkowb3I4T3JzaFBPekFBaEhFX2xHTQ?oc=5",
-      "enlaces": [
-        {
-          "nombre": "iProfesional",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeFJ6eUMzM2RzOWh5UXpQVDFra3VubkJacEpmOTFEWktBaW1VUDltZDY0VXg0N1lTbVpvUjNfUkxiekpVOF9WV3g2a19Ib2p1OG1MMHp6ZW5qMDBjNmJhSmUwTDVlUE45Slp3NkY3dmU1czd5TWR3NnNTNHFZSDJtRVFjX2JwMzQtb0ZiSHR1WkZpeDBoOWNoOEhB0gGfAUFVX3lxTE5TNTNNZEhIU210WkNHdGtrWmd3SmowbFJKUjBRSmMxdjFQWmRZUWFHMGZtalNIU2NDMG84NkVkZGQxZ2RadElPT2k3RHZmbTJNdG51aWhxYnFYWEdpYXZvMnhCRDBRX1FVdFRvUUVqOE04RFRxYk9IRi1WN3NFSTRkSVpVcXBOWVdhMkowb3I4T3JzaFBPekFBaEhFX2xHTQ?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "9604c2df38b7",
-      "categoria": "emp",
-      "fecha": "2026-12-16T05:06+00:00",
-      "titulo": "El efectivo va desapareciendo y más localidades se quedan sin cajeros automáticos",
-      "resumen": "",
-      "fuente": "LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcEg3YjZyNzBqdXBkMlppYTh1ZGRnTjduMG9mczExYU1pQ241VHFlRVdLU2JfZzkyT0k3bi1wbUJvbjMxck5nWGhYM1Z4Nno5VkdzQXIxcXc1X1pvVkZlVjBkQzBnNkh5THRneUxEYTNRbE84eTJwenRyaE0wdmdkMjRDcFBxdHlpZktPRlY4cTEwZ29KcDJSaVhaMHN4NXRBXzVvUWZUc1UwRXgxRDE2eUhJMHVWWVlZeDlJbFNVRjAtSU0yekdkWEtmQmZUZw?oc=5",
-      "enlaces": [
-        {
-          "nombre": "LinkedIn",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcEg3YjZyNzBqdXBkMlppYTh1ZGRnTjduMG9mczExYU1pQ241VHFlRVdLU2JfZzkyT0k3bi1wbUJvbjMxck5nWGhYM1Z4Nno5VkdzQXIxcXc1X1pvVkZlVjBkQzBnNkh5THRneUxEYTNRbE84eTJwenRyaE0wdmdkMjRDcFBxdHlpZktPRlY4cTEwZ29KcDJSaVhaMHN4NXRBXzVvUWZUc1UwRXgxRDE2eUhJMHVWWVlZeDlJbFNVRjAtSU0yekdkWEtmQmZUZw?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "d85980287582",
-      "categoria": "reg",
-      "fecha": "2026-12-16T04:50+00:00",
-      "titulo": "melanie samudio - Empleado en Pago Fácil - Western Union",
-      "resumen": "",
-      "fuente": "LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwSDliZWtQcUdoSXdwbDRId3h0dEd2MXN2Z0dyRWZHZFdVeHF5M3F0dXNDTVVHd1hOTG5HV0J2Z1lna3ctamdxVUw1a1M0X3I5d1hVaXFVbkdQaWxLZGJ4X3pB?oc=5",
-      "enlaces": [
-        {
-          "nombre": "LinkedIn",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwSDliZWtQcUdoSXdwbDRId3h0dEd2MXN2Z0dyRWZHZFdVeHF5M3F0dXNDTVVHd1hOTG5HV0J2Z1lna3ctamdxVUw1a1M0X3I5d1hVaXFVbkdQaWxLZGJ4X3pB?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "675aae0ec459",
-      "categoria": "ux",
-      "fecha": "2026-12-16T03:08+00:00",
-      "titulo": "Aguinaldo de diciembre 2026: el IPS confirmó la fecha de pago y algunos jubilados cobrarán antes",
-      "resumen": "",
-      "fuente": "Perfil",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ3I3MEliMXhnM2ZLcHk2SUJ1a002YmsyamVsRkhVRzVsdlVsamhCSTJGSFowNkRIQzJkekc0TmhHSGJlakF1anJoZVU1R05YVkwtdmFSRUw5MDlRbWNOSWZMVF9FRTVsWVV3S1F1M0UxZ0JHa25DaDlQc1F2SUhweHRrazdEMl84cVlibENnRjJGcjFoUGtMZEdLejFjY3JRd3N1U1o4UHdzSFlNUFJpc2J6N2lfaGRCOGQ5cDc2N1dJQXhQ?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Perfil",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ3I3MEliMXhnM2ZLcHk2SUJ1a002YmsyamVsRkhVRzVsdlVsamhCSTJGSFowNkRIQzJkekc0TmhHSGJlakF1anJoZVU1R05YVkwtdmFSRUw5MDlRbWNOSWZMVF9FRTVsWVV3S1F1M0UxZ0JHa25DaDlQc1F2SUhweHRrazdEMl84cVlibENnRjJGcjFoUGtMZEdLejFjY3JRd3N1U1o4UHdzSFlNUFJpc2J6N2lfaGRCOGQ5cDc2N1dJQXhQ?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "71b057e792af",
-      "categoria": "reg",
-      "fecha": "2026-12-16T02:44+00:00",
-      "titulo": "Georgina Barbarossa sufrió un intento de estafa virtual con inteligencia artificial: cómo descubrió el engaño",
-      "resumen": "",
-      "fuente": "Elonce.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeldhUjRKX3RNXzcxbmJGRWMtVFpMZThqQWFoYldzWWNJcTcyTTlNRzUwRHVMTlVSbVpoa1JROUhNYUpFS0FaSmxIc2VWbW5QUlhta3FDLWNRZWJVZmVjT3ZoVkwydFhrYWcya0Y5X3JDZy1ta2ppVGc0Z3ZJekpjU002aWpWSHZMZmoyNVNVTkNUZllIdzVpQ1VHNF9jVGU5ZDJETmxBWlREd9IBngFBVV95cUxNSE9EZzdOdDF0M1ZyX0RUWGNEWHdWbENJWS1wX2laa2lXTUc4NFFxcThPUmZfbXBWRnBpajJPOVBQMEdEQjRWODRzUWltQ0R2Mi02QVFPSXYzNGxHUDNnVXJmaktPbjNtZVFWUTZOOUZpUTBHSDhvQi1Hd1JLdklYMnM2MGZvZzF3U0xlMko3SmVvelhkbURETVA2R3d0dw?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Elonce.com",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeldhUjRKX3RNXzcxbmJGRWMtVFpMZThqQWFoYldzWWNJcTcyTTlNRzUwRHVMTlVSbVpoa1JROUhNYUpFS0FaSmxIc2VWbW5QUlhta3FDLWNRZWJVZmVjT3ZoVkwydFhrYWcya0Y5X3JDZy1ta2ppVGc0Z3ZJekpjU002aWpWSHZMZmoyNVNVTkNUZllIdzVpQ1VHNF9jVGU5ZDJETmxBWlREd9IBngFBVV95cUxNSE9EZzdOdDF0M1ZyX0RUWGNEWHdWbENJWS1wX2laa2lXTUc4NFFxcThPUmZfbXBWRnBpajJPOVBQMEdEQjRWODRzUWltQ0R2Mi02QVFPSXYzNGxHUDNnVXJmaktPbjNtZVFWUTZOOUZpUTBHSDhvQi1Hd1JLdklYMnM2MGZvZzF3U0xlMko3SmVvelhkbURETVA2R3d0dw?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "a3e7bb9f4de5",
-      "categoria": "reg",
-      "fecha": "2026-12-16T02:02+00:00",
-      "titulo": "Intentaron estafar a Georgina Barbarossa: el sofisticado método con IA que casi la hace caer",
-      "resumen": "",
-      "fuente": "Radiocanal",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSTlqX0Fzanl4WVp3MmF4ZTlTazRka3ltNlNyZnhZcDRKa2ZKeHRjMG1PS01RRi1mSERsLU8ycGxaY2lmenVMTl9UUWxtTklwSVFUZ0drR0tKYTlzMnVEOTZzQlFUbGcyUWlRenFjSjNDOTNfTnZkNVRvQnh4ZHh0Vk1GaFJxR2hLYUZEX3JJVHJudmMxQ3ByT3Jad3hkT1lGVWJGX2kxYk9oUHM3Q2lBb1BtMmxjamxNY1NvcllXMVg5czFYdmlkMkxOVzFyQjVKNUE?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Radiocanal",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSTlqX0Fzanl4WVp3MmF4ZTlTazRka3ltNlNyZnhZcDRKa2ZKeHRjMG1PS01RRi1mSERsLU8ycGxaY2lmenVMTl9UUWxtTklwSVFUZ0drR0tKYTlzMnVEOTZzQlFUbGcyUWlRenFjSjNDOTNfTnZkNVRvQnh4ZHh0Vk1GaFJxR2hLYUZEX3JJVHJudmMxQ3ByT3Jad3hkT1lGVWJGX2kxYk9oUHM3Q2lBb1BtMmxjamxNY1NvcllXMVg5czFYdmlkMkxOVzFyQjVKNUE?oc=5",
-          "tipo": "nota"
-        },
-        {
-          "nombre": "Radiocanal",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPT3AtMkVFTU4tbkdVbTJTejdoUTZnSXFLc3gwSDF5eTAtc0UxV25XSlA2WXl2b0hrSHVTTE5iQnFjR0RIRUZ6Mk1UbEJ1ZUlreTdST2t0dmZobzJ4RXlOUGx4OFlvVS1oTlBiM0Z0WGtXc1hKNC1BVy1jRjRfOHJVZlBkZGxMQU5INW1QS2F6bF9WYnh5ckozamJYNGZ5a1l4YjNXR3hqYmNpZEpvMFludFNUMzRKRDVCUHk3MEtvdTBWMXpVZ1pOQXFjUWg2V0Vs?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "4d5bb63fab03",
-      "categoria": "ux",
-      "fecha": "2026-12-16T01:30+00:00",
-      "titulo": "El 95% de los adolescentes utiliza billeteras virtuales: cómo abordar la educación financiera desde casa",
-      "resumen": "",
-      "fuente": "El Chorrillero",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOX01ock1od0JuelI3NVVaTmZHMmZ0VzZfZUxKZVlxZmN1V3lUT0xxQS1SRjhHcEJBRlNYaFFaRDU2cm91eHJDSzBIaUlWeHFvRFg0RmpWUWczMVhVZkdnRDBlNEtha0xDSVFlUTF3UkRtOHJLVGRQd0ZQTGx5ZXF6S3RLdmpkNmtrV0xIQ2dtZXlReWlxSGxlN2UySmFWVkpzV0k2SXRSS3ZfWVFIMktDazZseW5LTFNsaUVpcHdEMWptc2tBMHdFOURBNGJOQlhYUk1YTkV3NnpfQlJESm9SUUhUSHF3cUR4LUlScNIB7AFBVV95cUxOX01ock1od0JuelI3NVVaTmZHMmZ0VzZfZUxKZVlxZmN1V3lUT0xxQS1SRjhHcEJBRlNYaFFaRDU2cm91eHJDSzBIaUlWeHFvRFg0RmpWUWczMVhVZkdnRDBlNEtha0xDSVFlUTF3UkRtOHJLVGRQd0ZQTGx5ZXF6S3RLdmpkNmtrV0xIQ2dtZXlReWlxSGxlN2UySmFWVkpzV0k2SXRSS3ZfWVFIMktDazZseW5LTFNsaUVpcHdEMWptc2tBMHdFOURBNGJOQlhYUk1YTkV3NnpfQlJESm9SUUhUSHF3cUR4LUlScA?oc=5",
-      "enlaces": [
-        {
-          "nombre": "El Chorrillero",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOX01ock1od0JuelI3NVVaTmZHMmZ0VzZfZUxKZVlxZmN1V3lUT0xxQS1SRjhHcEJBRlNYaFFaRDU2cm91eHJDSzBIaUlWeHFvRFg0RmpWUWczMVhVZkdnRDBlNEtha0xDSVFlUTF3UkRtOHJLVGRQd0ZQTGx5ZXF6S3RLdmpkNmtrV0xIQ2dtZXlReWlxSGxlN2UySmFWVkpzV0k2SXRSS3ZfWVFIMktDazZseW5LTFNsaUVpcHdEMWptc2tBMHdFOURBNGJOQlhYUk1YTkV3NnpfQlJESm9SUUhUSHF3cUR4LUlScNIB7AFBVV95cUxOX01ock1od0JuelI3NVVaTmZHMmZ0VzZfZUxKZVlxZmN1V3lUT0xxQS1SRjhHcEJBRlNYaFFaRDU2cm91eHJDSzBIaUlWeHFvRFg0RmpWUWczMVhVZkdnRDBlNEtha0xDSVFlUTF3UkRtOHJLVGRQd0ZQTGx5ZXF6S3RLdmpkNmtrV0xIQ2dtZXlReWlxSGxlN2UySmFWVkpzV0k2SXRSS3ZfWVFIMktDazZseW5LTFNsaUVpcHdEMWptc2tBMHdFOURBNGJOQlhYUk1YTkV3NnpfQlJESm9SUUhUSHF3cUR4LUlScA?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "a9ddf03332fd",
-      "categoria": "emp",
-      "fecha": "2026-12-16T01:05+00:00",
-      "titulo": "Por qué los bancos cierran cada vez más sucursales y pierden terreno frente a Mercado Pago",
-      "resumen": "",
-      "fuente": "Urgente24",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZWV0NDU4bWRXa2ZuRllVTDV2Z1NGTC0xdGd0Q3pldlpxZjl1R3E2b2x1eG1Rczdud2hRS1ppaTJxc3lnQnM1RGRNRWd1d0tjdlJ3MkJNdnpHaDktT2Nya1N6N2p3M29UZWR5SXViTlFhUDBwOHZTdDFUandvczJyMGZWN2tyR3VJTlRUeV9zMkxDMlNFOGJ3enozbGhFUWJZTUlUXzFfcUtDZ3VMcHRDXzRXYjhQRTNubUkteTRqUGhsZ9IBxwFBVV95cUxPVlBwa0sxR3ZETm1Xdml5Z2drU0VDUkEwV1ZLekhpN0R0bFoxTzhhRXIyYWlsN2hfVE1NNmtVbWduVnpiYTFSR2VYTlRCeEkwLUw5X3A2bDlQWlloNDFrWVRScm43TllYeVJtSmtFWEs5ZWJSeWFwY1c3RlUyaVZwR3RQNF9qSUI4VmNXWGF5bmZaTUU1eHJ4ZU9QMFIwOVByX2xoRmZaY0w2X29xLVgxVW5kVGhKbXFsOFFMal9RODJFU0pwWUNz?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Urgente24",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZWV0NDU4bWRXa2ZuRllVTDV2Z1NGTC0xdGd0Q3pldlpxZjl1R3E2b2x1eG1Rczdud2hRS1ppaTJxc3lnQnM1RGRNRWd1d0tjdlJ3MkJNdnpHaDktT2Nya1N6N2p3M29UZWR5SXViTlFhUDBwOHZTdDFUandvczJyMGZWN2tyR3VJTlRUeV9zMkxDMlNFOGJ3enozbGhFUWJZTUlUXzFfcUtDZ3VMcHRDXzRXYjhQRTNubUkteTRqUGhsZ9IBxwFBVV95cUxPVlBwa0sxR3ZETm1Xdml5Z2drU0VDUkEwV1ZLekhpN0R0bFoxTzhhRXIyYWlsN2hfVE1NNmtVbWduVnpiYTFSR2VYTlRCeEkwLUw5X3A2bDlQWlloNDFrWVRScm43TllYeVJtSmtFWEs5ZWJSeWFwY1c3RlUyaVZwR3RQNF9qSUI4VmNXWGF5bmZaTUU1eHJ4ZU9QMFIwOVByX2xoRmZaY0w2X29xLVgxVW5kVGhKbXFsOFFMal9RODJFU0pwWUNz?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
     }
   ],
   "estado": [
     {
       "fuente": "Red Link: fallas e incidentes (Google Noticias)",
-      "ok": true,
-      "noticias": 0,
-      "crudas": [
-        5,
-        200,
-        "¿Abren los bancos el 24 y el 31 en Mar del Plata? El mapa de"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Red Link (Google Noticias)",
-      "ok": true,
-      "noticias": 4,
-      "crudas": [
-        4,
-        200,
-        "¿Abren los bancos el 24 y el 31 en Mar del Plata? El mapa de"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "MODO e integraciones (Google Noticias)",
-      "ok": true,
-      "noticias": 13,
-      "crudas": [
-        40,
-        200,
-        "Navidad 2026: todas las promociones y descuentos de bancos y"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Competencia: Banelco, Prisma, Coelsa (Google Noticias)",
-      "ok": true,
-      "noticias": 6,
-      "crudas": [
-        30,
-        200,
-        "Prisma Art Prize | 21.ª edición. Convocatoria de pintura, di"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Cajeros automáticos (Google Noticias)",
-      "ok": true,
-      "noticias": 16,
-      "crudas": [
-        53,
-        200,
-        "Cómo reconocer una llamada falsa del banco antes de que vací"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Clientes Red Link: bancos públicos y provinciales (Google Noticias)",
-      "ok": true,
-      "noticias": 1,
-      "crudas": [
-        78,
-        200,
-        "Mastercard y Banco Provincia firman un acuerdo sin precedent"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Bancos privados (Banelco) (Google Noticias)",
-      "ok": true,
-      "noticias": 0,
-      "crudas": [
-        74,
-        200,
-        "Banco Galicia recibirá el Premio Platino por su plataforma d"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Billeteras y proveedores (Google Noticias)",
-      "ok": true,
-      "noticias": 1,
-      "crudas": [
-        100,
-        200,
-        "Pago con QR: YPF compite con Mercado Pago y MODO en 2026 - M"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Banca empresas (Google Noticias)",
-      "ok": true,
-      "noticias": 0,
-      "crudas": [
-        59,
-        200,
-        "Haciendo Argentina: cómo el Banco Nación busca adaptar el cr"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "BCRA: normativa de pagos (Google Noticias)",
-      "ok": true,
-      "noticias": 26,
-      "crudas": [
-        51,
-        200,
-        "Bancos: BCRA definió horarios de transferencias y operacione"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Fraude bancario y digital (Google Noticias)",
-      "ok": true,
-      "noticias": 31,
-      "crudas": [
-        38,
-        200,
-        "Del efectivo a los pagos inteligentes: cómo está evolucionan"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Experiencia en apps bancarias (Google Noticias)",
-      "ok": true,
-      "noticias": 7,
-      "crudas": [
-        20,
-        200,
-        "Más opciones de pago en las siete líneas de trenes del AMBA "
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Apple Developer News",
       "ok": true,
-      "noticias": 1,
+      "noticias": 2,
       "crudas": [
-        149,
+        150,
         301,
-        "Dive into agentic coding"
+        "High frequency: Inside the ever-evolving world of *Wuthering"
       ]
     },
     {
@@ -6333,28 +6045,23 @@
       "crudas": [
         100,
         200,
-        "Anyone can buy your home address right now – here’s how to f"
+        "This free Mac app lets you fling snow off your Dock and wind"
       ]
     },
     {
       "fuente": "9to5Google",
       "ok": true,
-      "noticias": 7,
+      "noticias": 6,
       "crudas": [
         100,
         200,
-        "How to enable Gemini’s deeper Google Messages integration on"
+        "Pixel Now Playing app rolling out ‘Tap to explore this song’"
       ]
     },
     {
       "fuente": "Diseño de sistemas (Google News)",
-      "ok": true,
-      "noticias": 35,
-      "crudas": [
-        35,
-        200,
-        "X rolls out Liquid Glass to everyone on iPhone - 9to5Mac"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Nielsen Norman Group",
@@ -6378,53 +6085,28 @@
     },
     {
       "fuente": "Sistemas de diseño (Google News)",
-      "ok": true,
-      "noticias": 51,
-      "crudas": [
-        51,
-        200,
-        "X rolls out Liquid Glass to everyone on iPhone - 9to5Mac"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Nuevos dispositivos y formatos (Google News)",
-      "ok": true,
-      "noticias": 99,
-      "crudas": [
-        100,
-        200,
-        "Smart glasses vs. other wearable tech: Biggest differences t"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Patrones de interfaz (Google News)",
-      "ok": true,
-      "noticias": 59,
-      "crudas": [
-        59,
-        200,
-        "I Used Claude to Build the iPhone Widgets I've Always Wanted"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "IA en diseño y producto (Google News)",
-      "ok": true,
-      "noticias": 33,
-      "crudas": [
-        34,
-        200,
-        "Mobisoft Infotech Launches AI Design Lab to Offer Free AI-Na"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "UX en banca y pagos (Google News)",
-      "ok": true,
-      "noticias": 48,
-      "crudas": [
-        50,
-        200,
-        "Harel moves to acquire fintech Cover in deal valued at up to"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "UX Collective",
@@ -6448,73 +6130,38 @@
     },
     {
       "fuente": "LinkedIn: Red Link y competencia",
-      "ok": true,
-      "noticias": 2,
-      "crudas": [
-        100,
-        200,
-        "(11,000+ vacantes) empleos de 重庆璧山区内部群 微 184 6989 6659 黑 en "
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "LinkedIn: BCRA y pagos",
-      "ok": true,
-      "noticias": 1,
-      "crudas": [
-        25,
-        200,
-        "Analista de Customer Care – Turno noche (contrato a plazo fi"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "LinkedIn: cajeros y canales",
-      "ok": true,
-      "noticias": 1,
-      "crudas": [
-        44,
-        200,
-        "Salimos a buscar US$ 10 millones. Recibimos ofertas por casi"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "LinkedIn: banca empresas",
-      "ok": true,
-      "noticias": 0,
-      "crudas": [
-        67,
-        200,
-        "(9,000+ vacantes) empleos de 南岸区靠谱资源分享 微 184 6989 6659 己 en "
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "LinkedIn: billeteras y fintech AR",
-      "ok": true,
-      "noticias": 2,
-      "crudas": [
-        100,
-        200,
-        "Ualá Buenos Aires, Provincia de Buenos Aires, Argentina - Li"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "LinkedIn: UX/UI en banca",
-      "ok": true,
-      "noticias": 9,
-      "crudas": [
-        100,
-        200,
-        "Analista de Productos de Experiencia e Interfaz de Usuario ("
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "LinkedIn: tendencias de diseño",
-      "ok": true,
-      "noticias": 71,
-      "crudas": [
-        100,
-        200,
-        "8 Developer-Centric Examples for Design System Development -"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Diseño UX/UI en español (Google Noticias)",
@@ -6523,103 +6170,53 @@
     },
     {
       "fuente": "Diseño e IA en español (Google Noticias)",
-      "ok": true,
-      "noticias": 14,
-      "crudas": [
-        62,
-        200,
-        "CPCE BOT PRO se renueva: una nueva interfaz para simplificar"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Dispositivos e interfaces nuevas (Google Noticias)",
-      "ok": true,
-      "noticias": 38,
-      "crudas": [
-        64,
-        200,
-        "Se filtraron fotos del nuevo celular plegable de Motorola y "
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "LinkedIn: diseño en Latinoamérica",
-      "ok": true,
-      "noticias": 7,
-      "crudas": [
-        100,
-        200,
-        "SMU S.A. (Unimarc, M10, Alvi, y Super10) Región Metropolitan"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Lanzamientos de apps bancarias (Google Noticias)",
-      "ok": true,
-      "noticias": 0,
-      "crudas": [
-        100,
-        200,
-        "Cardano lanza billetera en Argentina mientras CNV acelera to"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Reclamos y caídas de servicios (Google Noticias)",
-      "ok": true,
-      "noticias": 26,
-      "crudas": [
-        63,
-        200,
-        "MODO abre el comercio argentino a los agentes de inteligenci"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Accesibilidad e inclusión financiera (Google Noticias)",
-      "ok": true,
-      "noticias": 12,
-      "crudas": [
-        55,
-        200,
-        "Se confirmaron los créditos para jubilados de $50 millones -"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Pagos digitales y QR (Google Noticias)",
-      "ok": true,
-      "noticias": 23,
-      "crudas": [
-        36,
-        200,
-        "El avance de los pagos digitales en Argentina: más de 32 ope"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Fintech argentinas (Google Noticias)",
-      "ok": true,
-      "noticias": 8,
-      "crudas": [
-        11,
-        200,
-        "Mercado Pago contra Nubank, la batalla que llega a Argentina"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Medios especializados (Google Noticias)",
-      "ok": true,
-      "noticias": 16,
-      "crudas": [
-        62,
-        200,
-        "Fintech argentina automatiza pagos con IA, crece 400% y lleg"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Seguridad y estafas digitales (Google Noticias)",
-      "ok": true,
-      "noticias": 15,
-      "crudas": [
-        23,
-        200,
-        "Cómo reconocer una llamada falsa del banco antes de que vací"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     }
   ]
 }

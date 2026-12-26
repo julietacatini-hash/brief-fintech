@@ -1,6 +1,25 @@
 {
-  "actualizado": "2026-12-26T20:07+00:00",
+  "actualizado": "2026-12-26T23:39+00:00",
   "noticias": [
+    {
+      "id": "d10a6cd116a9",
+      "categoria": "ten",
+      "fecha": "2026-12-26T20:30+00:00",
+      "titulo": "Indie App Spotlight: 'Viaduct' traslada sus extensiones de Chrome a Safari con facilidad",
+      "resumen": "Bienvenido a Indie App Spotlight. Esta es una serie semanal de 9to5Mac donde mostramos las últimas aplicaciones en el mundo de las aplicaciones independientes. Si es desarrollador y desea que se presente su aplicación, póngase en contacto. Si…",
+      "fuente": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/",
+      "enlaces": [
+        {
+          "nombre": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/",
+          "tipo": "nota"
+        }
+      ],
+      "region": "global",
+      "titulo_original": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
+      "idioma_original": "en"
+    },
     {
       "id": "1f09f54d32ec",
       "categoria": "ten",
@@ -228,21 +247,7 @@
           "nombre": "Yahoo Autos",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWHZxNjJJS3ZNSjdpeXZnQ0l1bkdHZ09Lck1DYUNKYjZvQU5mczltUUFfR3JZZ3YxU2o1WXY0Q05fS0xHRXF6VXZ1OTVoS29DMUhXaWpYT1hIOW9QbWlTdlZlNm5ZMmN0Xzdna1dRWlBvTE5ScUdwUmZyZV9hS0FJcmVjNWpJeGgyRklMX1p1T0FmbHZYVk9ZT1RVVnE?oc=5",
           "tipo": "nota"
-        }
-      ],
-      "region": "global",
-      "titulo_original": "Why Android Auto's New Widgets May Not Work For You (Regardless Of Vehicle)",
-      "idioma_original": "en"
-    },
-    {
-      "id": "9e36e6b9f1a2",
-      "categoria": "ten",
-      "fecha": "2026-12-26T14:15+00:00",
-      "titulo": "Por qué es posible que los nuevos widgets de Android Auto no funcionen para usted (independientemente del vehículo)",
-      "resumen": "",
-      "fuente": "SlashGear",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRHEycEpGd21iRkdYaU1nSDc5SjE0RC14Ukl1NHB2d204cDVWR1lQU09pclpHWUhuVUNuZnRrMGoxbGJqRzNXWmFMdFQwYU01czZpa1lUcmtRTzhwaE12SE4zM2FnMVYyTHppT09oM3Z6THFxc2xXVUFtS1NTRE1mbi1UbFkyRi13ekhBcmY5OA?oc=5",
-      "enlaces": [
+        },
         {
           "nombre": "SlashGear",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRHEycEpGd21iRkdYaU1nSDc5SjE0RC14Ukl1NHB2d204cDVWR1lQU09pclpHWUhuVUNuZnRrMGoxbGJqRzNXWmFMdFQwYU01czZpa1lUcmtRTzhwaE12SE4zM2FnMVYyTHppT09oM3Z6THFxc2xXVUFtS1NTRE1mbi1UbFkyRi13ekhBcmY5OA?oc=5",
@@ -5760,247 +5765,68 @@
         }
       ],
       "region": "ar"
-    },
-    {
-      "id": "828f0afd4ef4",
-      "categoria": "emp",
-      "fecha": "2026-12-19T22:45+00:00",
-      "titulo": "¿Abren los bancos el 24 y 31 en Necochea? Cajeros y transferencias",
-      "resumen": "",
-      "fuente": "TSN Necochea",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMk1FTWxYb3BPZHlPNFNpNFh0dzVEQ0NWb0xrYjNIM3NUem5Md091QmQ1QmMyM2xBdUpVVEJhMkFGMW92T0NycmNUckhQUE9SRGhXOU0yNGdZRDdSU1NxeldXYUxVeU1PUlZRRnRqU2N1T3VEMFV5cUphNHZfRHBCaTRraFVpWENtOHg4YldCTkQwV2h5Qm5CUnduOHNHZw?oc=5",
-      "enlaces": [
-        {
-          "nombre": "TSN Necochea",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMk1FTWxYb3BPZHlPNFNpNFh0dzVEQ0NWb0xrYjNIM3NUem5Md091QmQ1QmMyM2xBdUpVVEJhMkFGMW92T0NycmNUckhQUE9SRGhXOU0yNGdZRDdSU1NxeldXYUxVeU1PUlZRRnRqU2N1T3VEMFV5cUphNHZfRHBCaTRraFVpWENtOHg4YldCTkQwV2h5Qm5CUnduOHNHZw?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "3b38e94a00f3",
-      "categoria": "ux",
-      "fecha": "2026-12-19T21:40+00:00",
-      "titulo": "CAOS BANCARIO EN TODO EL PAÍS: SE CAYÓ EL SISTEMA DE CASI 30 BANCOS Y MILLONES DE USUARIOS NO PUDIERON OPERAR",
-      "resumen": "",
-      "fuente": "Oeste Noticias",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR2I0eHNwRnJlLWx2N3hWcHd1ZERraThoa1VWSG9tZUJZRXY4R3FObldIQkl2YkJ0Z1A5eC00N29DUDhBaUtRNk9VcEFJUElXN0FueDdqYkxPcUJsN1J6bjg3b25iaDZJOG9zZDZXQmFKeEU4Zm1XVnlUcWtpT3RsR3NXNENDUzZSYVFNdHVwNzIxZHBfal8wUXM1cWkySGxOcEZBbWVQeTF1X3g2X1NiSWRZQlM5Skx4T1cyTEtfZVFiQ25ISklDVkpDeklqM0JjUlVTVUNtOHpMTEFjZGRV?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Oeste Noticias",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR2I0eHNwRnJlLWx2N3hWcHd1ZERraThoa1VWSG9tZUJZRXY4R3FObldIQkl2YkJ0Z1A5eC00N29DUDhBaUtRNk9VcEFJUElXN0FueDdqYkxPcUJsN1J6bjg3b25iaDZJOG9zZDZXQmFKeEU4Zm1XVnlUcWtpT3RsR3NXNENDUzZSYVFNdHVwNzIxZHBfal8wUXM1cWkySGxOcEZBbWVQeTF1X3g2X1NiSWRZQlM5Skx4T1cyTEtfZVFiQ25ISklDVkpDeklqM0JjUlVTVUNtOHpMTEFjZGRV?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "f9947be15670",
-      "categoria": "ux",
-      "fecha": "2026-12-19T21:09+00:00",
-      "titulo": "Autos usados: las transferencias serán 100% online y más baratas desde 2027 | MendoVoz",
-      "resumen": "",
-      "fuente": "Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1EMnU3Q2hYNG1MR0ZhNkNXTjNPSUZ0bG1sT2tuZ3VQUmdkSXlkV1VtMGJneGVYeHBLLVBR?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1EMnU3Q2hYNG1MR0ZhNkNXTjNPSUZ0bG1sT2tuZ3VQUmdkSXlkV1VtMGJneGVYeHBLLVBR?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "3e7419749ffe",
-      "categoria": "ux",
-      "fecha": "2026-12-19T21:01+00:00",
-      "titulo": "Entendiendo las retenciones de dinero en Mercado Pago y cómo solucionarlas",
-      "resumen": "",
-      "fuente": "Diario Panorama",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWHppMmJVcEpMYVNoelBHSmJnTEhXTy1Tam1JTkdNTG01Y2pxRERtakFKMG9zNFpoTmNocEdUSE9pcThBSHZHRExZUmctY0RuRnBGUktlQ2h3c1FNeHBLOGdrazIwWnJrWEVlRWFwdVFPS3E1ZEVJUFNYazR1OEJGSnVRMGZtUUdCZGoxNExCbDEwNUNSTndmZHRlR3QzS3pCOUllZ0VSUlVvYzN1?oc=5",
-      "enlaces": [
-        {
-          "nombre": "Diario Panorama",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWHppMmJVcEpMYVNoelBHSmJnTEhXTy1Tam1JTkdNTG01Y2pxRERtakFKMG9zNFpoTmNocEdUSE9pcThBSHZHRExZUmctY0RuRnBGUktlQ2h3c1FNeHBLOGdrazIwWnJrWEVlRWFwdVFPS3E1ZEVJUFNYazR1OEJGSnVRMGZtUUdCZGoxNExCbDEwNUNSTndmZHRlR3QzS3pCOUllZ0VSUlVvYzN1?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "e25e1ea279e8",
-      "categoria": "reg",
-      "fecha": "2026-12-19T20:37+00:00",
-      "titulo": "Se hicieron pasar por personal de IOMA para estafar a una jubilada de La Plata y le robaron más de $4 millones",
-      "resumen": "",
-      "fuente": "0221",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaGgyVVQ5TVM1VlpudmZDMFVlZlZkTXZuZ2NyYmd2RUk5dmo5R0ExQWRMR01PQU12VmJLUUw1bER0VGhHVHlHaVhXWEZGSXVkaGhRNi01NkIxOEZIUk53TkhoYzRoZjJUVUlnU2lXSHhLc2d2TjJ3bUk1Z0FoSzNpY2d0SFFjam44SWlMYlY5a1BYbDBjZDZmUjdUVFBXS0k0WE9JUGx0VE1hQ0dweW9KRlBwUmNIeHl2SjdXNkphNHA2cTUtel9Z0gHMAUFVX3lxTFA2UEJkWDA2NXdRSF9TMUVMXzhOQi1KQWtXd0lINWwyRVJtNTBPSHdJeVhFd0pPLUJvMEk1ZmloNmNNS3FzMDBrcnBfbHpNRzAxMW5fSmdBTzVTRlRfZzVremlxZS1sWXloN2sxV3JNMTNBeWlhTWxxQWw5UkphMTEtVUI3Q1FpUExQWXlwZF9uYW5va0NaakpHNHh3X2hYZ2Q1bGp2MjA5UFB0THZHRS1FdmFMT1NfYW1aMFR4NG5ISnFhOUxJT3ZqdkYyUA?oc=5",
-      "enlaces": [
-        {
-          "nombre": "0221",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaGgyVVQ5TVM1VlpudmZDMFVlZlZkTXZuZ2NyYmd2RUk5dmo5R0ExQWRMR01PQU12VmJLUUw1bER0VGhHVHlHaVhXWEZGSXVkaGhRNi01NkIxOEZIUk53TkhoYzRoZjJUVUlnU2lXSHhLc2d2TjJ3bUk1Z0FoSzNpY2d0SFFjam44SWlMYlY5a1BYbDBjZDZmUjdUVFBXS0k0WE9JUGx0VE1hQ0dweW9KRlBwUmNIeHl2SjdXNkphNHA2cTUtel9Z0gHMAUFVX3lxTFA2UEJkWDA2NXdRSF9TMUVMXzhOQi1KQWtXd0lINWwyRVJtNTBPSHdJeVhFd0pPLUJvMEk1ZmloNmNNS3FzMDBrcnBfbHpNRzAxMW5fSmdBTzVTRlRfZzVremlxZS1sWXloN2sxV3JNMTNBeWlhTWxxQWw5UkphMTEtVUI3Q1FpUExQWXlwZF9uYW5va0NaakpHNHh3X2hYZ2Q1bGp2MjA5UFB0THZHRS1FdmFMT1NfYW1aMFR4NG5ISnFhOUxJT3ZqdkYyUA?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "199821ddcee8",
-      "categoria": "reg",
-      "fecha": "2026-12-19T20:24+00:00",
-      "titulo": "Ricardo Alfonsín cuestionó al Banco Central por la morosidad: «No dice la verdad»",
-      "resumen": "",
-      "fuente": "El Intransigente",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDZOaGlVQklDNmdKUVAwdWY3aGNRa2d4dzBaSURmUUxPbnBZcU9TQ0YwNHhuOTc3dDNWQjZfQjlEdm9EZlZUM3J0eXkyaGV0VEFDQkRadTJURGd5aGc5TXZ2aENSUjIxQ24tald2T1JfUU5oWk1rYzFIRmNQRjJIaXEtVWFfaGFvblBhX3lmR1VvYlJUQV9RLTFoVXBKSmJjd1pfZnlTeGk?oc=5",
-      "enlaces": [
-        {
-          "nombre": "El Intransigente",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDZOaGlVQklDNmdKUVAwdWY3aGNRa2d4dzBaSURmUUxPbnBZcU9TQ0YwNHhuOTc3dDNWQjZfQjlEdm9EZlZUM3J0eXkyaGV0VEFDQkRadTJURGd5aGc5TXZ2aENSUjIxQ24tald2T1JfUU5oWk1rYzFIRmNQRjJIaXEtVWFfaGFvblBhX3lmR1VvYlJUQV9RLTFoVXBKSmJjd1pfZnlTeGk?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
-    },
-    {
-      "id": "9940b821764b",
-      "categoria": "ux",
-      "fecha": "2026-12-19T20:20+00:00",
-      "titulo": "Banco Azteca reconoce falla: qué pasa con tus transferencias",
-      "resumen": "",
-      "fuente": "La Verdad Noticias",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWmo3YVpvZHZaaTlLRkJDTzNBRmRVeFBLbnMyR1poRVFUMzFxYUwwYUduQmRYWGttWHRFVmNWYWhNbDRNcHpZM2N5QmpJNElwanNtVzAtLUFFeEhLTjdMM19WYTZZdFhBMUlZQS1wQ2syeGtKUTFjZS1ZaE9NdUFhRGJ1ci1MX3pJUlJHQVYxRENuN1hhVkZaUTFkTEFkT2tGZ1HSAaoBQVVfeXFMTXhoNkt2MmxxaW83ZlQ1MGVTM09oNENYNk5jX2pUU0IzT2twWmhaak5HdkpXNExUYVlqRWltTnJCdmxoSHFWS3kzZWpxZUtBZERNUm9yRWtXOWNaYVE0RmZieHBxbUpPNTB1Q3IzSW5wUnpSbUNWVldRRUlSN1A5YzAtcHloUDhmV3lfUHpRYW5aS2JYcm5GT0VrV1BjcUZGaDQyWGtOblVFWnc?oc=5",
-      "enlaces": [
-        {
-          "nombre": "La Verdad Noticias",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWmo3YVpvZHZaaTlLRkJDTzNBRmRVeFBLbnMyR1poRVFUMzFxYUwwYUduQmRYWGttWHRFVmNWYWhNbDRNcHpZM2N5QmpJNElwanNtVzAtLUFFeEhLTjdMM19WYTZZdFhBMUlZQS1wQ2syeGtKUTFjZS1ZaE9NdUFhRGJ1ci1MX3pJUlJHQVYxRENuN1hhVkZaUTFkTEFkT2tGZ1HSAaoBQVVfeXFMTXhoNkt2MmxxaW83ZlQ1MGVTM09oNENYNk5jX2pUU0IzT2twWmhaak5HdkpXNExUYVlqRWltTnJCdmxoSHFWS3kzZWpxZUtBZERNUm9yRWtXOWNaYVE0RmZieHBxbUpPNTB1Q3IzSW5wUnpSbUNWVldRRUlSN1A5YzAtcHloUDhmV3lfUHpRYW5aS2JYcm5GT0VrV1BjcUZGaDQyWGtOblVFWnc?oc=5",
-          "tipo": "nota"
-        }
-      ],
-      "region": "ar"
     }
   ],
   "estado": [
     {
       "fuente": "Red Link: fallas e incidentes (Google Noticias)",
-      "ok": true,
-      "noticias": 0,
-      "crudas": [
-        2,
-        200,
-        "CAOS BANCARIO EN TODO EL PAÍS: SE CAYÓ EL SISTEMA DE CASI 30"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Red Link (Google Noticias)",
-      "ok": true,
-      "noticias": 5,
-      "crudas": [
-        5,
-        200,
-        "Estafas en las fiestas: el Banco del Chubut encendió las ala"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "MODO e integraciones (Google Noticias)",
-      "ok": true,
-      "noticias": 17,
-      "crudas": [
-        44,
-        200,
-        "YPF va por el negocio de Mercado Pago: el cambio en su app q"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Competencia: Banelco, Prisma, Coelsa (Google Noticias)",
-      "ok": true,
-      "noticias": 2,
-      "crudas": [
-        26,
-        200,
-        "Confiar en Argentina es invertir en su futuro - Fortuna/Perf"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Cajeros automáticos (Google Noticias)",
-      "ok": true,
-      "noticias": 21,
-      "crudas": [
-        44,
-        200,
-        "Cómo retirar efectivo durante las fiestas y con los bancos c"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Clientes Red Link: bancos públicos y provinciales (Google Noticias)",
-      "ok": true,
-      "noticias": 0,
-      "crudas": [
-        78,
-        200,
-        "Banco Nación lanzó beneficios y financiación para viajar por"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Bancos privados (Banelco) (Google Noticias)",
-      "ok": true,
-      "noticias": 0,
-      "crudas": [
-        77,
-        200,
-        "Allende & Brea asesoró a Santander Argentina en la ampliació"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Billeteras y proveedores (Google Noticias)",
-      "ok": true,
-      "noticias": 0,
-      "crudas": [
-        100,
-        200,
-        "Por qué Mercado Pago tiene más servicios en Brasil que en Ar"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Banca empresas (Google Noticias)",
-      "ok": true,
-      "noticias": 1,
-      "crudas": [
-        67,
-        200,
-        "Banco Macro inaugura su Centro de Inteligencia Artificial y "
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "BCRA: normativa de pagos (Google Noticias)",
-      "ok": true,
-      "noticias": 28,
-      "crudas": [
-        46,
-        200,
-        "Bancos: BCRA definió horarios de transferencias y operacione"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Fraude bancario y digital (Google Noticias)",
-      "ok": true,
-      "noticias": 26,
-      "crudas": [
-        37,
-        200,
-        "Seguridad digital: una guía para reconocer los ataques infor"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Experiencia en apps bancarias (Google Noticias)",
-      "ok": true,
-      "noticias": 5,
-      "crudas": [
-        25,
-        200,
-        "El salario mínimo registró una caída del 41 por ciento del p"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Apple Developer News",
@@ -6025,11 +5851,11 @@
     {
       "fuente": "9to5Mac",
       "ok": true,
-      "noticias": 25,
+      "noticias": 24,
       "crudas": [
         100,
         200,
-        "Remembering ‘Project Bongo’: Could solid-state buttons final"
+        "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to g"
       ]
     },
     {
@@ -6039,18 +5865,13 @@
       "crudas": [
         100,
         200,
-        "You should 100% change these Android settings right now [Vid"
+        "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sal"
       ]
     },
     {
       "fuente": "Diseño de sistemas (Google News)",
-      "ok": true,
-      "noticias": 28,
-      "crudas": [
-        28,
-        200,
-        "X rolls out Liquid Glass to everyone on iPhone - 9to5Mac"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Nielsen Norman Group",
@@ -6074,53 +5895,28 @@
     },
     {
       "fuente": "Sistemas de diseño (Google News)",
-      "ok": true,
-      "noticias": 47,
-      "crudas": [
-        47,
-        200,
-        "X rolls out Liquid Glass to everyone on iPhone - 9to5Mac"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Nuevos dispositivos y formatos (Google News)",
-      "ok": true,
-      "noticias": 100,
-      "crudas": [
-        100,
-        200,
-        "Leaks Reveal New iPhone Duo 2 and iPhone 20 Pro Design Chang"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Patrones de interfaz (Google News)",
-      "ok": true,
-      "noticias": 53,
-      "crudas": [
-        53,
-        200,
-        "Android Auto Is Finally Getting Widgets — Here's What We Kno"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "IA en diseño y producto (Google News)",
-      "ok": true,
-      "noticias": 35,
-      "crudas": [
-        36,
-        200,
-        "When agents write the code: Lessons from rebuilding Microsof"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "UX en banca y pagos (Google News)",
-      "ok": true,
-      "noticias": 46,
-      "crudas": [
-        48,
-        200,
-        "Harel moves to acquire fintech Cover in deal valued at up to"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "UX Collective",
@@ -6144,183 +5940,93 @@
     },
     {
       "fuente": "LinkedIn: Red Link y competencia",
-      "ok": true,
-      "noticias": 1,
-      "crudas": [
-        100,
-        200,
-        "Emprendedor inmobiliario asociado - Agente RE/MAX MODO - Lin"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "LinkedIn: BCRA y pagos",
-      "ok": true,
-      "noticias": 3,
-      "crudas": [
-        34,
-        200,
-        "El banco que mueve el dinero, pero pierde el negocio - Linke"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "LinkedIn: cajeros y canales",
-      "ok": true,
-      "noticias": 0,
-      "crudas": [
-        44,
-        200,
-        "(2,000+ vacantes) empleos de 上海松江空降包夜服务 微 184 6989 6659 芥 en"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "LinkedIn: banca empresas",
-      "ok": true,
-      "noticias": 0,
-      "crudas": [
-        100,
-        200,
-        "(9,000+ vacantes) empleos de 南岸区靠谱资源分享 微 184 6989 6659 己 en "
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "LinkedIn: billeteras y fintech AR",
-      "ok": true,
-      "noticias": 0,
-      "crudas": [
-        100,
-        200,
-        "Ualá Buenos Aires, Provincia de Buenos Aires, Argentina - Li"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "LinkedIn: UX/UI en banca",
-      "ok": true,
-      "noticias": 16,
-      "crudas": [
-        100,
-        200,
-        "Solicitar empleo de ON - 361 - 2026 UX-UI EXPERIENCIA (AMPLI"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "LinkedIn: tendencias de diseño",
-      "ok": true,
-      "noticias": 55,
-      "crudas": [
-        100,
-        200,
-        "Design system foundations for the AI era - LinkedIn"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Diseño UX/UI en español (Google Noticias)",
-      "ok": true,
-      "noticias": 4,
-      "crudas": [
-        24,
-        200,
-        "Navidad 2026: seguí en vivo el recorrido de Papá Noel y cuán"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Diseño e IA en español (Google Noticias)",
-      "ok": true,
-      "noticias": 24,
-      "crudas": [
-        67,
-        200,
-        "CPCE BOT PRO se renueva: una nueva interfaz para simplificar"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Dispositivos e interfaces nuevas (Google Noticias)",
-      "ok": true,
-      "noticias": 49,
-      "crudas": [
-        67,
-        200,
-        "El gran problema del iPhone Duo: las aplicaciones son un cao"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "LinkedIn: diseño en Latinoamérica",
-      "ok": true,
-      "noticias": 6,
-      "crudas": [
-        100,
-        200,
-        "Práctica Profesional – Diseño UX/UI (Cencosud Media) - Linke"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Lanzamientos de apps bancarias (Google Noticias)",
-      "ok": true,
-      "noticias": 0,
-      "crudas": [
-        100,
-        200,
-        "Cardano lanza billetera en Argentina mientras CNV acelera to"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Reclamos y caídas de servicios (Google Noticias)",
-      "ok": true,
-      "noticias": 25,
-      "crudas": [
-        56,
-        200,
-        "Tras el reclamo de la Asociación Bancaria, el Banco Central "
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Accesibilidad e inclusión financiera (Google Noticias)",
-      "ok": true,
-      "noticias": 9,
-      "crudas": [
-        33,
-        200,
-        "Se confirmaron los créditos para jubilados de $50 millones -"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Pagos digitales y QR (Google Noticias)",
-      "ok": true,
-      "noticias": 23,
-      "crudas": [
-        31,
-        200,
-        "YPF habilitó los pagos con QR en comercios de todo el país d"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Fintech argentinas (Google Noticias)",
-      "ok": true,
-      "noticias": 6,
-      "crudas": [
-        10,
-        200,
-        "Brubank estudia captar capital ante la creciente competencia"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Medios especializados (Google Noticias)",
-      "ok": true,
-      "noticias": 21,
-      "crudas": [
-        60,
-        200,
-        "Fintech argentina automatiza pagos con IA, crece 400% y lleg"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "fuente": "Seguridad y estafas digitales (Google Noticias)",
-      "ok": true,
-      "noticias": 7,
-      "crudas": [
-        15,
-        200,
-        "Cómo reconocer una llamada falsa del banco antes de que vací"
-      ]
+      "ok": false,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     }
   ]
 }
